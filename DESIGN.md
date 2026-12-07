@@ -81,3 +81,12 @@ Accent colour goes on actions, progress and the route, never on plain surfaces.
   files credited with author and licence, and a project's own README or social images for the open-source pick. No news
   photos, no images of real people, nothing without a clear licence.
 - An image that fails to load removes its figure, so text never sits next to a broken image.
+
+## Audio
+
+- Each edition is recorded by `tools/publish_audio.sh` with the open-source Kokoro voice (`af_heart`, Apache-2.0 model).
+- Recordings live on the `audio` branch as `audio/<date>/<card-id>.mp3`, plus `manifest.json` holding paragraph timestamps.
+  The branch is rebuilt as one commit each day and keeps 14 days, so the repo doesn't grow.
+- The app streams them from raw.githubusercontent.com: play/pause, seek, speed, next stop, auto-advance, the paragraph
+  being read highlighted (tap a paragraph to jump to it), and lock-screen controls through the Media Session API.
+- An edition without audio, or a file that fails to load, falls back to the device's built-in voice.

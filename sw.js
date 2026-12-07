@@ -1,5 +1,5 @@
 // Network-first: always fresh when online, last copy when offline.
-const C='waypoint-v2';
+const C='waypoint-v3';
 self.addEventListener('install',e=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',e=>{

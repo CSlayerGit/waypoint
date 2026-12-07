@@ -3,6 +3,13 @@
     "date": "2026-12-07",
     "title": "Cracked codes, a fallen prize, and how to stay warm",
     "file": "feed/2026-12-07.json",
-    "lessons": ["Minimum Description Length", "Post-quantum cryptography / LWE", "The 98% vocabulary rule (Zipf)", "C.O.L.D. winter layering", "Hands-only CPR"]
+    "lessons": [
+      "Minimum Description Length",
+      "Post-quantum cryptography / LWE",
+      "The 98% vocabulary rule (Zipf)",
+      "C.O.L.D. winter layering",
+      "Hands-only CPR"
+    ],
+    "audio": true
   }
 ]
