@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Waypoint</title>
+<meta name="theme-color" content="#fbfbf2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1c24" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Waypoint">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm trail companion, brisk and plain, 10 minutes a day
+   IDEA: a surveyor's field map; each card is a waypoint on today's route
+   PICTURE: contour-lined route strip with waypoints that fill in as you read
+   COLOUR and TYPE: land #fbfbf2, sea #bfe3ee, contour brown, route magenta; Overpass 800 + Overpass
+   LAYOUT: compact header, route, one card at a time (snap deck), library below */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e6eee9);--mut:light-dark(#53636b,#9fb1b6);--sea:light-dark(#bfe3ee,#123544);--con:light-dark(#a8551b,#d58a4f);--rt:light-dark(#d6127e,#ff5fae);--card:light-dark(#ffffff,#112630);--line:light-dark(#dcdccf,#24414d);--teal:light-dark(#0b6470,#63c6d1);--moss:light-dark(#3f6a2f,#8cc276)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.1;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--rt);outline-offset:2px}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+code{font:500 .88em "Overpass Mono",monospace;background:var(--sea);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{padding:20px 0 6px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.brand{font:800 14px Overpass,system-ui,sans-serif;color:var(--con);letter-spacing:.02em}
+.top h1{font-size:clamp(26px,6vw,36px);margin-top:4px}
+.meta{color:var(--mut);font-size:14px;margin-top:6px}
+.stats{display:flex;gap:8px;flex-wrap:wrap}
+.pill{border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;background:var(--card);white-space:nowrap}
+.pill b{color:var(--rt)}
+.btn{min-height:44px;border-radius:12px;border:1.5px solid var(--ink);background:transparent;padding:8px 14px;font-weight:600;font-size:15px}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn[hidden]{display:none}
+.sync{cursor:pointer;min-height:36px}.sync[data-k=ok]{border-color:var(--moss);color:var(--moss)}.sync[data-k=err]{border-color:var(--rt);color:var(--rt)}.sync[data-k=busy]{color:var(--mut)}
+.top{padding-top:max(20px,env(safe-area-inset-top))}
+</style>
+<header class="wrap top">
+  <div>
+    <div class="brand">Waypoint</div>
+    <h1 id="ed-title">Loading today's route…</h1>
+    <div class="meta" id="ed-meta">&nbsp;</div>
+  </div>
+  <div class="stats">
+    <span class="pill">Streak <b id="streak">0</b> days</span>
+    <span class="pill"><b id="readc">0</b>/<span id="totc">0</span> read</span>
+    <button class="pill sync" id="prefbtn">Interests</button>
+    <button class="pill sync" id="syncbtn" data-k="off">Sync: off</button>
+    <button class="btn solid" id="playall" hidden>Listen to all</button>
+  </div>
+</header>
+
+<style>
+.route{position:relative;contain:paint;height:96px;margin:10px 0 4px;border-radius:16px;overflow:hidden;background:var(--sea)}
+.route svg{position:absolute;inset:0;width:100%;height:100%}
+.wp{cursor:pointer}
+</style>
+<div class="wrap"><div class="route" id="route" aria-label="Today's cards as waypoints"><svg id="routesvg"></svg></div></div>
+
+<style>
+.deck{touch-action:pan-y;scroll-margin-top:12px}
+.card{display:none;background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:22px 20px 18px;margin:8px 0}
+.card.cur{display:block;animation:slide .22s ease-out}
+.deck[data-dir=back] .card.cur{animation-name:slideb}
+@keyframes slide{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+@keyframes slideb{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+.cat{font:800 13px Overpass,system-ui,sans-serif;display:inline-flex;align-items:center;gap:8px;color:var(--c)}
+.cat::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
+.card h2{font-size:clamp(24px,5.4vw,32px);margin:10px 0 8px}
+.dek{color:var(--mut);margin:0 0 14px;font-size:16px}
+.card p{margin:0 0 12px}
+.key{border-left:4px solid var(--c);background:color-mix(in srgb,var(--c) 9%,transparent);padding:10px 14px;border-radius:0 10px 10px 0;margin:16px 0 12px;font-weight:600}
+.src{font-size:14px;color:var(--mut);display:flex;flex-wrap:wrap;gap:4px 14px}
+.src a{color:var(--teal)}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;padding-top:14px;border-top:1.5px dashed var(--line)}
+.acts .btn{border-width:1.5px;border-color:var(--line)}
+.acts .on{border-color:var(--rt);color:var(--rt)}
+.q{margin:14px 0 18px}
+.q b{display:block;margin-bottom:8px}
+.opt{display:block;width:100%;text-align:left;min-height:44px;margin:6px 0;padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:transparent}
+.opt.right{border-color:var(--moss);background:color-mix(in srgb,var(--moss) 14%,transparent)}
+.opt.wrong{border-color:var(--rt);background:color-mix(in srgb,var(--rt) 10%,transparent)}
+.why{font-size:15px;color:var(--mut)}
+.err{padding:24px;color:var(--mut)}
+</style>
+<main class="wrap">
+  <div class="deck" id="deck" tabindex="0" aria-label="Cards. Use left and right arrow keys."></div>
+</main>
+
+<style>
+.nav{position:sticky;bottom:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-top:1.5px solid var(--line);padding:8px 0 max(8px,env(safe-area-inset-bottom))}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.count{font:600 15px Overpass,system-ui,sans-serif;color:var(--mut)}
+</style>
+<nav class="nav"><div class="wrap">
+  <button class="btn" id="prev">‹ Prev</button>
+  <span class="count" id="count">–</span>
+  <button class="btn solid" id="next">Next ›</button>
+</div></nav>
+
+<style>
+.lib{padding:28px 16px 48px}
+.lib h3{font-size:20px;margin:0 0 10px}
+.lib section{margin-bottom:28px}
+.list{list-style:none;margin:0;padding:0}
+.list li{border-bottom:1.5px solid var(--line);padding:10px 0;display:flex;flex-wrap:wrap;column-gap:12px;justify-content:space-between;gap:12px;align-items:center}
+.list button.link{background:none;border:0;padding:6px 0;text-align:left;font-weight:600;min-height:44px}
+.list .d{color:var(--mut);font-size:14px}
+.empty{color:var(--mut);font-size:15px}
+.note{color:var(--mut);font-size:13px}
+</style>
+<div class="wrap lib">
+  <section><h3>Saved cards</h3><ul class="list" id="saved"></ul></section>
+  <section><h3>Past editions</h3><ul class="list" id="eds"></ul></section>
+  <p class="note">A new edition arrives every morning. Use Sync to keep progress, saved cards and your streak the same on every device.</p>
+</div>
+
+<style>
+.sheet{position:fixed;inset:0;background:rgb(0 0 0/.45);display:grid;grid-template-columns:minmax(0,1fr);align-items:end;justify-items:center;z-index:10;overflow-y:auto}
+.sheet[hidden]{display:none}
+.panel{background:var(--bg);width:100%;max-width:560px;border-radius:20px 20px 0 0;padding:22px 20px max(22px,env(safe-area-inset-bottom));border-top:1.5px solid var(--line)}
+@media(min-width:600px){.sheet{align-items:center}.panel{border-radius:20px;border:1.5px solid var(--line)}}
+.panel h3{font-size:22px;margin-bottom:6px}
+.panel label{display:block;font-weight:600;font-size:15px;margin:14px 0 6px}
+.panel input{width:100%;font:16px Overpass,system-ui,sans-serif;padding:12px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.panel .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.panel small{color:var(--mut);display:block;margin-top:6px;font-size:13px}
+#syncmsg{min-height:1.4em;margin-top:12px;font-size:15px}
+</style>
+<div class="sheet" id="sheet" hidden><form class="panel" id="syncform" autocomplete="off">
+  <h3>Sync across devices</h3>
+  <p class="dek" style="margin:0">Stores your read cards, saved cards and streak in a private GitHub repo.</p>
+  <label for="repo">Sync repo</label><input id="repo" placeholder="owner/waypoint-sync" spellcheck="false" autocapitalize="off">
+  <label for="token">GitHub token</label><input id="token" type="password" placeholder="github_pat_…" spellcheck="false" autocapitalize="off">
+  <small>Fine-grained token with Contents read and write on the sync repo only. It's stored only in this browser.</small>
+  <div id="syncmsg"></div>
+  <div class="row"><button class="btn solid" type="submit">Connect</button><button class="btn" type="button" id="disconnect">Disconnect</button><button class="btn" type="button" id="closesheet">Close</button></div>
+</form></div>
+
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.chip{display:inline-flex;align-items:center;border-radius:999px;border:1.5px dashed var(--line);color:var(--mut);background:transparent}
+.chip .lv{border:0;background:none;padding:8px 4px 8px 14px;min-height:40px;font-size:15px;text-align:left}
+.chip .x{border:0;background:none;padding:8px 12px 8px 6px;min-height:40px;color:inherit;font-size:16px;line-height:1}
+.chip[data-l="1"]{border-style:solid;border-color:var(--ink);color:var(--ink)}
+.chip[data-l="2"]{border-style:solid;border-color:var(--rt);background:var(--rt);color:#fff}
+.chip.avoid{border-style:solid;border-color:var(--con);color:var(--con)}
+.chip.avoid .lv{padding-left:14px}
+.addrow{display:flex;gap:8px}.addrow input{flex:1}
+.legend{font-size:13px;color:var(--mut);margin:4px 0 0}
+.panel input[type=range]{padding:0;border:0;background:none;accent-color:var(--rt);height:44px}
+.panel{max-height:92dvh;overflow-y:auto}
+</style>
+<div class="sheet" id="prefsheet" hidden><form class="panel" id="prefform" autocomplete="off">
+  <h3>Your interests</h3>
+  <p class="dek" style="margin:0">Tap a topic to switch between Off, On and More. Tomorrow's edition is built from this list.</p>
+  <div class="chips" id="ints"></div>
+  <p class="legend">Dashed = off · outlined = on · filled = more of this</p>
+  <label for="newint">Add an interest</label>
+  <div class="addrow"><input id="newint" placeholder="e.g. Rust, astronomy, Japanese" maxlength="60"><button class="btn" type="button" id="addint">Add</button></div>
+  <label for="newavoid">Topics to avoid</label>
+  <div class="addrow"><input id="newavoid" placeholder="e.g. crypto prices" maxlength="60"><button class="btn" type="button" id="addavoid">Add</button></div>
+  <div class="chips" id="avoids"></div>
+  <label for="mins">Daily reading time: <span id="minsv"></span></label>
+  <input type="range" id="mins" min="5" max="25" step="1">
+  <div id="prefmsg" class="why"></div>
+  <div class="row"><button class="btn solid" type="submit">Done</button></div>
+</form></div>
+
+<script>
+{
+const CATS={news:'--rt',robotics:'--rt',oss:'--con',theory:'--teal',concept:'--teal',language:'--teal',field:'--moss',useful:'--moss',quiz:'--ink'};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rich=s=>esc(s).replace(/`([^`]+)`/g,'<code>$1</code>');
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:null;
+const ls={get(k,d){try{const v=localStorage.getItem('wp.'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('wp.'+k,JSON.stringify(v))}catch(e){}}};
+const localDate=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const fmtDate=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})};
+
+/* ---------- progress state: merges cleanly across devices ---------- */
+let state=ls.get('state',null)||{read:{},saved:{},days:{}};
+function mergeState(a,b){const out={read:{...a.read},saved:{...a.saved},days:{...a.days,...(b.days||{})}};
+  for(const[k,v]of Object.entries(b.read||{}))if(!(k in out.read)||Math.abs(v)>Math.abs(out.read[k]))out.read[k]=v;
+  for(const[k,v]of Object.entries(b.saved||{}))if(!(k in out.saved)||(v.t||0)>(out.saved[k].t||0))out.saved[k]=v;
+  const pa=a.prefs,pb=b.prefs;if(pa||pb)out.prefs=(!pa||((pb&&pb.t)||0)>(pa.t||0))?pb:pa;
+  return out}
+function commit(){ls.set('state',state);schedulePush()}
+
+let editions=[],ed=null,cards=[],cur=0,dwell=null;
+const deck=$('#deck'),svg=$('#routesvg');
+const K=id=>ed.date+'|'+id;
+const isRead=id=>(state.read[K(id)]||0)>0;
+const isSaved=id=>{const s=state.saved[K(id)];return !!(s&&!s.del)};
+function setRead(id,on){if(isRead(id)===on)return;state.read[K(id)]=on?Date.now():-Date.now();if(on)state.days[localDate()]=1;commit();refreshStats();drawRoute();syncButtons()}
+function markRead(id){setRead(id,true)}
+function toggleSave(c){const s=isSaved(c.id);state.saved[K(c.id)]={date:ed.date,id:c.id,title:c.title,label:c.label,t:Date.now(),del:s};commit();syncButtons();renderLib()}
+function readCount(){return cards.filter(c=>isRead(c.id)).length}
+function streak(){const days=state.days;let n=0;const d=new Date();if(!days[localDate(d)])d.setDate(d.getDate()-1);while(days[localDate(d)]){n++;d.setDate(d.getDate()-1)}return n}
+function refreshStats(){$('#streak').textContent=streak();$('#readc').textContent=readCount();$('#totc').textContent=cards.length}
+
+/* ---------- GitHub sync ---------- */
+let cfg=ls.get('sync',{repo:'CSlayerGit/waypoint-sync',token:''}),pushT=null,busy=false,again=false;
+const b64e=s=>btoa(unescape(encodeURIComponent(s))),b64d=s=>decodeURIComponent(escape(atob(s.replace(/\s/g,''))));
+function setStatus(t,kind){const el=$('#syncbtn');el.textContent=t;el.dataset.k=kind||''}
+const api=(path,opt={})=>fetch(`https://api.github.com/repos/${cfg.repo}/contents/${path}`,{cache:'no-store',...opt,headers:{Authorization:'Bearer '+cfg.token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(opt.headers||{})}});
+async function pull(){const r=await api('state.json?ts='+Date.now());if(r.status===404)return null;if(!r.ok)throw new Error(r.status===401?'Token rejected':r.status===403?'Token lacks access':'GitHub error '+r.status);
+  const j=await r.json();try{state=mergeState(state,JSON.parse(b64d(j.content)))}catch(e){}ls.set('state',state);return j.sha}
+async function sync(){if(!cfg.token){setStatus('Sync: off','off');return}if(busy){again=true;return}busy=true;setStatus('Syncing…','busy');
+  try{for(let attempt=0;attempt<3;attempt++){const sha=await pull();
+      const r=await api('state.json',{method:'PUT',body:JSON.stringify({message:'Update progress',content:b64e(JSON.stringify(state)),...(sha?{sha}:{})})});
+      if(r.ok)break;if(r.status!==409&&r.status!==422)throw new Error('GitHub error '+r.status);if(attempt===2)throw new Error('Conflict, try again')}
+    setStatus('Synced','ok');refreshStats();syncButtons();renderLib();drawRoute()}
+  catch(e){setStatus('Sync error','err');$('#syncmsg').textContent=e.message}
+  finally{busy=false;if(again){again=false;sync()}}}
+function schedulePush(){if(!cfg.token)return;clearTimeout(pushT);setStatus('Unsaved…','busy');pushT=setTimeout(sync,1500)}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')sync();else if(pushT){clearTimeout(pushT);sync()}});
+
+const sheet=$('#sheet');
+$('#syncbtn').onclick=()=>{$('#repo').value=cfg.repo;$('#token').value=cfg.token?'••••••••':'';$('#syncmsg').textContent=cfg.token?'Connected. Progress syncs automatically.':'Not connected yet.';sheet.hidden=false;$('#repo').focus()};
+$('#closesheet').onclick=()=>sheet.hidden=true;
+sheet.addEventListener('click',e=>{if(e.target===sheet)sheet.hidden=true});
+$('#syncform').addEventListener('submit',async e=>{e.preventDefault();const repo=$('#repo').value.trim().replace(/^https:\/\/github\.com\//,'').replace(/\/$/,''),tok=$('#token').value.trim();
+  if(!/^[\w.-]+\/[\w.-]+$/.test(repo)){$('#syncmsg').textContent='Repo should look like owner/name.';return}
+  cfg={repo,token:tok.startsWith('••')?cfg.token:tok};if(!cfg.token){$('#syncmsg').textContent='Paste your token first.';return}
+  ls.set('sync',cfg);$('#syncmsg').textContent='Connecting…';await sync();if($('#syncbtn').dataset.k==='ok'){$('#syncmsg').textContent='Connected. Progress syncs automatically.';setTimeout(()=>sheet.hidden=true,900)}});
+$('#disconnect').onclick=()=>{cfg={repo:cfg.repo,token:''};ls.set('sync',cfg);setStatus('Sync: off','off');$('#token').value='';$('#syncmsg').textContent='Disconnected on this device. Your progress stays here and on GitHub.'};
+
+
+/* ---------- interests ---------- */
+const DEFAULT_INTS=['Tech & AI news','Open-source projects','Robotics','Theoretical AI','Concept lessons (CS, maths, science)','Languages','Bushcraft, hiking & outdoors','Useful life skills'];
+function prefs(){if(!state.prefs)state.prefs={t:0,interests:DEFAULT_INTS.map(name=>({name,level:1})),avoid:[],minutes:12};return state.prefs}
+function savePrefs(){prefs().t=Date.now();commit();renderPrefs()}
+const LV=['Off','On','More'];
+function renderPrefs(){const pr=prefs();
+  $('#ints').innerHTML=pr.interests.map((x,i)=>`<span class="chip" data-l="${+x.level||0}"><button type="button" class="lv" data-i="${i}" aria-label="${esc(x.name)}: ${LV[+x.level||0]}. Tap to change">${esc(x.name)}${x.level==2?' +':''}</button><button type="button" class="x" data-rm="${i}" aria-label="Remove ${esc(x.name)}">×</button></span>`).join('')||'<span class="legend">No interests yet. Add one below.</span>';
+  $('#avoids').innerHTML=pr.avoid.map((a,i)=>`<span class="chip avoid"><span class="lv">${esc(a)}</span><button type="button" class="x" data-av="${i}" aria-label="Stop avoiding ${esc(a)}">×</button></span>`).join('');
+  $('#mins').value=pr.minutes;$('#minsv').textContent=`about ${pr.minutes} min`;
+  $('#prefmsg').textContent=cfg.token?'Saved and synced. The next morning edition will follow these.':'Turn on Sync so the daily update can see these. Until then they only stay on this device.'}
+$('#prefbtn').onclick=()=>{renderPrefs();$('#prefsheet').hidden=false};
+$('#prefsheet').addEventListener('click',e=>{if(e.target.id==='prefsheet'){$('#prefsheet').hidden=true;return}
+  const b=e.target.closest('button');if(!b)return;const pr=prefs();
+  if(b.dataset.i!=null){const x=pr.interests[+b.dataset.i];x.level=((+x.level||0)+1)%3;savePrefs()}
+  else if(b.dataset.rm!=null){pr.interests.splice(+b.dataset.rm,1);savePrefs()}
+  else if(b.dataset.av!=null){pr.avoid.splice(+b.dataset.av,1);savePrefs()}});
+function addFrom(input,list,mk){const v=input.value.trim().slice(0,60);if(!v)return;if(!list.some(x=>(x.name||x).toLowerCase()===v.toLowerCase()))list.push(mk(v));input.value='';savePrefs();input.focus()}
+$('#addint').onclick=()=>addFrom($('#newint'),prefs().interests,v=>({name:v,level:1}));
+$('#addavoid').onclick=()=>addFrom($('#newavoid'),prefs().avoid,v=>v);
+$('#newint').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('#addint').click()}});
+$('#newavoid').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('#addavoid').click()}});
+$('#mins').addEventListener('input',()=>{$('#minsv').textContent=`about ${$('#mins').value} min`});
+$('#mins').addEventListener('change',()=>{prefs().minutes=+$('#mins').value;savePrefs()});
+$('#prefform').addEventListener('submit',e=>{e.preventDefault();$('#prefsheet').hidden=true});
+
+/* ---------- cards ---------- */
+function cardHTML(c,i){
+  const col=`var(${CATS[c.cat]||'--ink'})`;
+  let inner=`<span class="cat" style="--c:${col}">${esc(c.label)} · ${esc(c.minutes)} min</span><h2>${esc(c.title)}</h2><p class="dek">${esc(c.dek)}</p>`;
+  if(c.quiz){inner+=c.quiz.map((q,qi)=>`<div class="q"><b>${qi+1}. ${esc(q.q)}</b>${q.options.map((o,oi)=>`<button class="opt" data-q="${qi}" data-o="${oi}">${esc(o)}</button>`).join('')}<div class="why" id="why-${qi}"></div></div>`).join('')}
+  else{inner+=(c.body||[]).map(p=>`<p>${rich(p)}</p>`).join('');if(c.key)inner+=`<div class="key" style="--c:${col}">${rich(c.key)}</div>`}
+  const links=[c.source,c.more].filter(x=>x&&safeUrl(x.url)).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)} ↗</a>`).join('');
+  if(links)inner+=`<div class="src">${links}</div>`;
+  inner+=`<div class="acts">${c.quiz||!canSpeak?'':`<button class="btn listen" data-i="${i}">Listen</button>`}<button class="btn save" data-i="${i}">Save</button><button class="btn done" data-i="${i}">Mark read</button></div>`;
+  return `<article class="card" id="card-${i}" style="--c:${col}" aria-label="Card ${i+1} of ${cards.length}">${inner}</article>`;
+}
+function render(){
+  $('#ed-title').textContent=ed.title;document.title='Waypoint · '+ed.title;
+  const mins=Math.round(cards.reduce((a,c)=>a+(+c.minutes||1),0));
+  $('#ed-meta').textContent=`${fmtDate(ed.date)} · ${cards.length} cards · about ${mins} min`;
+  deck.innerHTML=cards.map(cardHTML).join('');
+  syncButtons();refreshStats();go(0,true);
+}
+function syncButtons(){
+  document.querySelectorAll('.done').forEach(b=>{const on=isRead(cards[b.dataset.i].id);b.classList.toggle('on',on);b.textContent=on?'Read ✓':'Mark read'});
+  document.querySelectorAll('.save').forEach(b=>{const on=isSaved(cards[b.dataset.i].id);b.classList.toggle('on',on);b.textContent=on?'Saved':'Save'})}
+
+function drawRoute(){
+  if(!cards.length)return;const W=svg.clientWidth,H=svg.clientHeight,n=cards.length;
+  const pad=W<420?18:28,pts=cards.map((c,i)=>[pad+(W-2*pad)*i/Math.max(1,n-1),H/2+Math.sin(i*1.3)*H*0.22]);
+  let contours='';for(let k=0;k<5;k++){let d=`M0 ${H*(0.1+k*0.2)}`;for(let x=0;x<W-1;x+=W/6)d+=` Q${x+W/12} ${H*(0.05+k*0.2)+Math.sin(x/70+k)*10} ${x+W/6} ${H*(0.1+k*0.2)}`;contours+=`<path d="${d}" fill="none" stroke="var(--con)" stroke-opacity=".28" stroke-width="1.2"/>`}
+  const path='M'+pts.map(p=>p.join(' ')).join(' L');
+  const dots=pts.map((p,i)=>{const done=isRead(cards[i].id),isCur=i===cur;return `<g class="wp" data-i="${i}" role="button" tabindex="0" aria-label="Go to card ${i+1}"><circle cx="${p[0]}" cy="${p[1]}" r="20" fill="transparent"/>${isCur?`<circle cx="${p[0]}" cy="${p[1]}" r="13" fill="none" stroke="var(--rt)" stroke-width="2.5"/>`:''}<circle cx="${p[0]}" cy="${p[1]}" r="${W<420?6:7.5}" fill="${done?'var(--rt)':'var(--bg)'}" stroke="${done?'var(--rt)':'var(--ink)'}" stroke-width="2"/></g>`}).join('');
+  const flag=pts[n-1];
+  svg.innerHTML=`${contours}<path d="${path}" fill="none" stroke="var(--rt)" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round"/><path d="M${flag[0]} ${flag[1]-10} v-22 l14 6 -14 6" fill="var(--rt)" stroke="var(--ink)" stroke-width="1.5"/>${dots}`;
+}
+const ro=new ResizeObserver(()=>drawRoute());ro.observe(svg);
+
+function go(i,first){if(!cards.length)return;i=Math.max(0,Math.min(cards.length-1,i));if(i===cur&&!first)return;
+  deck.dataset.dir=i<cur?'back':'fwd';cur=i;
+  document.querySelectorAll('.card').forEach((c,k)=>c.classList.toggle('cur',k===i));
+  setCurrent();
+  if(!first){const top=$('#route').getBoundingClientRect().top;if(top<0)$('#route').scrollIntoView({behavior:'smooth',block:'start'})}}
+let sx=0,sy=0,st=0;
+deck.addEventListener('touchstart',e=>{const t=e.touches[0];sx=t.clientX;sy=t.clientY;st=Date.now()},{passive:true});
+deck.addEventListener('touchend',e=>{const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;
+  if(Math.abs(dx)>70&&Math.abs(dx)>2.5*Math.abs(dy)&&Date.now()-st<800){dx<0?$('#next').click():go(cur-1)}},{passive:true});
+function setCurrent(){$('#count').textContent=`${cur+1} / ${cards.length}`;$('#prev').disabled=cur===0;$('#next').textContent=cur===cards.length-1?'Done':'Next ›';drawRoute();
+  clearTimeout(dwell);const id=cards[cur].id;if(cards[cur].cat!=='quiz')dwell=setTimeout(()=>markRead(id),6000)}
+
+deck.addEventListener('click',e=>{
+  const o=e.target.closest('.opt');if(o){const ci=+o.closest('.card').id.split('-')[1],q=cards[ci].quiz[+o.dataset.q];const right=+o.dataset.o===q.a;
+    o.parentElement.querySelectorAll('.opt').forEach(b=>{b.disabled=true;if(+b.dataset.o===q.a)b.classList.add('right')});if(!right)o.classList.add('wrong');
+    document.getElementById('why-'+o.dataset.q).textContent=(right?'Right. ':'Not quite. ')+q.why;
+    if([...o.closest('.card').querySelectorAll('.why')].every(w=>w.textContent))markRead(cards[ci].id);return}
+  const b=e.target.closest('button');if(!b||b.dataset.i==null)return;const c=cards[+b.dataset.i];
+  if(b.classList.contains('done'))setRead(c.id,!isRead(c.id));
+  if(b.classList.contains('save'))toggleSave(c);
+  if(b.classList.contains('listen'))speakFrom(+b.dataset.i,false);
+});
+svg.addEventListener('click',e=>{const g=e.target.closest('.wp');if(g)go(+g.dataset.i)});
+svg.addEventListener('keydown',e=>{const g=e.target.closest('.wp');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();go(+g.dataset.i)}});
+$('#prev').onclick=()=>go(cur-1);
+$('#next').onclick=()=>{if(cards[cur].cat!=='quiz')markRead(cards[cur].id);if(cur===cards.length-1)document.querySelector('.lib').scrollIntoView({behavior:'smooth'});else go(cur+1)};
+document.addEventListener('keydown',e=>{if(e.target.matches('input,textarea')||!sheet.hidden||!$('#prefsheet').hidden)return;if(e.key==='ArrowRight'){e.preventDefault();$('#next').click()}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+
+/* ---------- listening (device voice) ---------- */
+const canSpeak='speechSynthesis' in window;let playing=false,voice=null;
+function pickVoice(){const vs=speechSynthesis.getVoices();voice=vs.find(v=>/en-GB/i.test(v.lang)&&/natural|enhanced|premium|google/i.test(v.name))||vs.find(v=>/^en/i.test(v.lang)&&/natural|enhanced|premium|google/i.test(v.name))||vs.find(v=>/^en/i.test(v.lang))||null}
+function setPlaying(p){playing=p;$('#playall').textContent=p?'Stop':'Listen to all';document.querySelectorAll('.listen').forEach(b=>b.textContent=p?'Stop':'Listen')}
+function linesFor(i){const c=cards[i];return [`${c.label}. ${c.title}. ${c.dek}`,...(c.body||[]).map(p=>p.replace(/`/g,'')),c.key?('Key idea. '+c.key.replace(/`/g,'')):null].filter(Boolean)}
+function speakFrom(i,all){if(!canSpeak)return;if(playing){speechSynthesis.cancel();setPlaying(false);return}
+  if(!voice)pickVoice();const q=[];for(let k=i;k<(all?cards.length:i+1);k++)if(!cards[k].quiz)linesFor(k).forEach((t,li)=>q.push({t,k,first:li===0}));
+  if(!q.length)return;setPlaying(true);
+  q.forEach((item,n)=>{const u=new SpeechSynthesisUtterance(item.t);if(voice){u.voice=voice;u.lang=voice.lang}else u.lang='en-GB';u.rate=1;
+    if(item.first)u.onstart=()=>{if(item.k!==cur){markRead(cards[cur].id);go(item.k)}};
+    if(n===q.length-1)u.onend=()=>{markRead(cards[item.k].id);setPlaying(false)};
+    u.onerror=()=>{if(n===q.length-1)setPlaying(false)};speechSynthesis.speak(u)})}
+if(canSpeak){$('#playall').hidden=false;speechSynthesis.onvoiceschanged=pickVoice;pickVoice()}
+$('#playall').onclick=()=>speakFrom(cur,true);
+
+/* ---------- library ---------- */
+function renderLib(){
+  const sv=Object.values(state.saved).filter(s=>!s.del).sort((a,b)=>b.t-a.t);
+  $('#saved').innerHTML=sv.length?sv.map(s=>`<li><button class="link" data-date="${esc(s.date)}" data-id="${esc(s.id)}">${esc(s.title)}</button><span class="d">${esc(s.label)} · ${esc(String(s.date).slice(5).replace('-','/'))}</span></li>`).join(''):'<li class="empty">Tap Save on any card to keep it here.</li>';
+  $('#eds').innerHTML=editions.map(e=>`<li><button class="link" data-date="${esc(e.date)}">${esc(e.title)}</button><span class="d">${esc(fmtDate(e.date))}${ed&&e.date===ed.date?' · open':''}</span></li>`).join('');
+}
+document.querySelector('.lib').addEventListener('click',async e=>{const b=e.target.closest('button.link');if(!b)return;await openEdition(b.dataset.date);
+  if(b.dataset.id){const i=cards.findIndex(c=>c.id===b.dataset.id);if(i>=0)go(i)}window.scrollTo({top:0,behavior:'smooth'})});
+
+async function openEdition(date){const e=editions.find(x=>x.date===date)||editions[0];if(ed&&e.date===ed.date)return;
+  try{const r=await fetch(e.file+'?v='+Date.now());ed=await r.json();cards=ed.cards||[];cur=0;render();renderLib()}catch(err){deck.innerHTML='<div class="err">Couldn\'t load this edition. Try reloading.</div>'}}
+
+(async()=>{try{const r=await fetch('feed/editions.json?v='+Date.now());editions=await r.json();editions.sort((a,b)=>b.date.localeCompare(a.date));await openEdition(editions[0].date)}
+  catch(err){$('#ed-title').textContent='No edition yet';deck.innerHTML='<div class="err">Couldn\'t load the feed. Try reloading in a moment.</div>'}
+  sync()})();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
