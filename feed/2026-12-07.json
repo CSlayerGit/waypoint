@@ -15,8 +15,14 @@
         "Their response: move their own systems to post-quantum cryptography by the first half of 2027, restrict access to the results, and add safeguards so their models won't help anyone build new attacks."
       ],
       "key": "AI is now producing new mathematical results with security consequences. This adds pressure on everyone to adopt post-quantum crypto sooner (see the concept card later in today's deck).",
-      "source": {"name": "AI.info, Dec 6", "url": "https://ai.info/news/openai-anthropic-ai-cryptography-weaknesses"},
-      "more": {"name": "OpenAI and Anthropic's joint statement", "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"}
+      "source": {
+        "name": "AI.info, Dec 6",
+        "url": "https://ai.info/news/openai-anthropic-ai-cryptography-weaknesses"
+      },
+      "more": {
+        "name": "OpenAI and Anthropic's joint statement",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+      }
     },
     {
       "id": "news-arc",
@@ -28,10 +34,13 @@
       "body": [
         "ARC-AGI-2 is a set of visual puzzles that are easy for people and hard for AI. This year, four teams scored above 85% on its private test while staying under the competition's compute limits. Yi-Chia Chen's Fields Model came first with 91.25% and won the $275k grand prize.",
         "The newer ARC-AGI-3 uses interactive games instead of static puzzles. Tufa Labs led it with 72.56%, but its $700k grand prize is still open.",
-        "The winning methods have a lot in common. Fields Model has two agents write and test solutions independently while a third compares their answers. Tufa Labs' agent builds its own emulator of each game and tries plans there before spending a real move. OPINE-World writes a Python model of each game and fixes its rules whenever a prediction turns out wrong. All winning code and papers are open source."
+        "The winning methods have a lot in common. Fields Model has two agents write and test solutions independently while a third compares their answers. Tufa Labs' agent builds its own emulator of each game and tries plans there before spending a real move. OPINE-World writes a Python model of each game and fixes its rules whenever a prediction turns out wrong. All winning code and papers are open source, and the [results write-up](https://arcprize.org/blog/arc-prize-2026-results-analysis) links to each one."
       ],
       "key": "Write the hypothesis as runnable code, test it against reality, revise. It's the scientific method as a loop, and right now it's winning.",
-      "source": {"name": "ARC Prize 2026 results", "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"}
+      "source": {
+        "name": "ARC Prize 2026 results",
+        "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+      }
     },
     {
       "id": "news-math",
@@ -46,8 +55,14 @@
         "The Clay Mathematics Institute added a caution about the Riemann Hypothesis proof that an Anthropic mathematician announced with Claude's help in November. Even with formal verification, it says, mathematicians still face a hard job actually understanding it."
       ],
       "key": "A proof checker tells you whether a proof is valid. It can't tell you whether you stated the right theorem. Checking that is now the bottleneck.",
-      "source": {"name": "Nature news", "url": "https://www.nature.com/articles/d41586-026-03994-0"},
-      "more": {"name": "Clay on the Riemann claim (AI.info)", "url": "https://ai.info/news/clay-riemann-proof-human-understanding-ai"}
+      "source": {
+        "name": "Nature news",
+        "url": "https://www.nature.com/articles/d41586-026-03994-0"
+      },
+      "more": {
+        "name": "Clay on the Riemann claim (AI.info)",
+        "url": "https://ai.info/news/clay-riemann-proof-human-understanding-ai"
+      }
     },
     {
       "id": "robot-spirit",
@@ -62,7 +77,10 @@
         "After adaptation on the company's Moz1 robot, the model succeeded on 40.4% of attempts in 66 task scenarios it had never seen (970 trials). In real homes it separated stacked paper cups, ran a coffee machine and fetched a drink from the fridge. The code is on GitHub and the weights are on Hugging Face. All numbers are the company's own."
       ],
       "key": "Robots are starved for data, so choosing what to train on, and in what mix, is becoming as important as model size.",
-      "source": {"name": "Robotics & Automation News", "url": "https://roboticsandautomationnews.com/2026/12/07/spirit-ai-releases-open-source-model-to-improve-robot-learning-efficiency/108208"}
+      "source": {
+        "name": "Robotics & Automation News",
+        "url": "https://roboticsandautomationnews.com/2026/12/07/spirit-ai-releases-open-source-model-to-improve-robot-learning-efficiency/108208"
+      }
     },
     {
       "id": "oss-strata",
@@ -78,8 +96,22 @@
         "Also trending: magnitude, a Rust engine that splits one model across GPU, RAM and SSD, and openui, a proposed open standard for generative UI."
       ],
       "key": "Try it: on an M-series Mac or an RTX card, install it and run `strata connect` to point your own tools at a model running on your machine.",
-      "source": {"name": "Niko1221/Strata on GitHub", "url": "https://github.com/Niko1221/Strata"},
-      "more": {"name": "GitHub Trending, Dec 7", "url": "https://gitstock.org/trending/2026-12-07"}
+      "source": {
+        "name": "Niko1221/Strata on GitHub",
+        "url": "https://github.com/Niko1221/Strata"
+      },
+      "more": {
+        "name": "GitHub Trending, Dec 7",
+        "url": "https://gitstock.org/trending/2026-12-07"
+      },
+      "image": {
+        "src": "https://opengraph.githubassets.com/1/Niko1221/Strata",
+        "width": 1200,
+        "height": 600,
+        "alt": "GitHub preview card for the Niko1221/Strata repository",
+        "credit": "GitHub",
+        "creditUrl": "https://github.com/Niko1221/Strata"
+      }
     },
     {
       "id": "lesson-mdl",
@@ -91,11 +123,24 @@
       "body": [
         "Say two theories explain the same data. MDL says to prefer the one that lets you write down the theory plus the data most compactly. Formally, you minimise L(H) + L(D|H): the bits needed to describe hypothesis H, plus the bits needed to describe the data once you know H.",
         "This explains overfitting. A huge model that memorises everything makes L(D|H) tiny, but L(H) becomes enormous. A model that is too simple is cheap to describe but leaves the data expensive to encode. The minimum is the model that generalises.",
+        {
+          "image": {
+            "src": "feed/img/2026-12-07/mdl.svg",
+            "kind": "diagram",
+            "width": 640,
+            "height": 300,
+            "alt": "Bar chart comparing three models. A too-simple model has a short model description but a long description of its errors. A memorising model is the reverse. The model in between has the shortest total.",
+            "caption": "Illustrative numbers. The model that generalises has the shortest total, not the shortest part."
+          }
+        },
         "The ideal version is Kolmogorov complexity: the length of the shortest program that prints the data. Solomonoff induction builds on it by weighting every possible program by 2^(−length). Neither can be computed, so real methods approximate them.",
         "Modern language models connect to this directly. Training with cross-entropy is literally learning a code, because −log₂ p(next token) is the number of bits needed to encode that token. Better prediction means better compression. The ARC winners on the second card do the same thing when they search for small programs that explain a handful of examples."
       ],
       "key": "The shortest honest explanation wins: the cost of the model plus the cost of its errors.",
-      "source": {"name": "Wikipedia: Minimum description length", "url": "https://en.wikipedia.org/wiki/Minimum_description_length"}
+      "source": {
+        "name": "Wikipedia: Minimum description length",
+        "url": "https://en.wikipedia.org/wiki/Minimum_description_length"
+      }
     },
     {
       "id": "lesson-pqc",
@@ -107,11 +152,14 @@
       "body": [
         "Today's key exchange and signatures (RSA, elliptic curves) are safe because factoring numbers and computing discrete logarithms are hard. Shor's algorithm solves both quickly on a large enough quantum computer.",
         "Post-quantum schemes rely on problems with no known quantum shortcut. The main family uses lattices, through a problem called Learning With Errors (LWE). You're given A and b = A·s + e, where e is small random noise, and you have to recover s. Without the noise, Gaussian elimination solves it in a moment. With the noise, as far as anyone knows, it's hard even for a quantum computer.",
-        "In 2024 NIST standardised ML-KEM (from Kyber, FIPS 203) for key exchange, and ML-DSA (from Dilithium, FIPS 204) and the hash-based SLH-DSA (FIPS 205) for signatures. Major browsers already use hybrid key exchange, which pairs classic X25519 with ML-KEM so you're safe if either one holds.",
+        "In 2024 NIST standardised ML-KEM (from Kyber, [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final)) for key exchange, and ML-DSA (from Dilithium, [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)) and the hash-based SLH-DSA (FIPS 205) for signatures. Major browsers already use hybrid key exchange, which pairs classic X25519 with ML-KEM so you're safe if either one holds.",
         "The reason to move now is \"harvest now, decrypt later\". Anyone can record encrypted traffic today and decrypt it whenever a working attack arrives, whether that's a quantum computer or a new mathematical result like today's news story."
       ],
       "key": "LWE is linear algebra plus a little noise, and the noise is what makes it secure.",
-      "source": {"name": "NIST: post-quantum standards", "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"}
+      "source": {
+        "name": "NIST: post-quantum standards",
+        "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+      }
     },
     {
       "id": "lang-98",
@@ -126,7 +174,10 @@
         "A practical plan: learn the 1,000 to 2,000 most frequent word families first, using spaced repetition. Then read a lot of material pitched just at your level, such as graded readers or shows whose subtitles you mostly follow. Only look up words that keep coming back."
       ],
       "key": "Try today: take any short text in your target language and count the unknown words in 100. More than about 5? Find something easier and read more of it.",
-      "source": {"name": "Hu & Nation (2000), Reading in a Foreign Language", "url": "https://nflrc.hawaii.edu/rfl/item/112"}
+      "source": {
+        "name": "Hu & Nation (2000), Reading in a Foreign Language",
+        "url": "https://nflrc.hawaii.edu/rfl/item/112"
+      }
     },
     {
       "id": "field-cold",
@@ -141,7 +192,10 @@
         "Watch your group for early hypothermia, known as 'the umbles': stumbles, mumbles, fumbles, grumbles. Get the person out of the wind and into dry layers. Give warm, sweet drinks only if they're fully alert. Call for help (112 in Europe) if they get worse or stop shivering while still cold."
       ],
       "key": "Manage sweat, not just cold: vent early, and put on the puffy the moment you stop.",
-      "source": {"name": "Wikipedia: Hypothermia", "url": "https://en.wikipedia.org/wiki/Hypothermia"}
+      "source": {
+        "name": "Wikipedia: Hypothermia",
+        "url": "https://en.wikipedia.org/wiki/Hypothermia"
+      }
     },
     {
       "id": "useful-cpr",
@@ -158,7 +212,10 @@
         "5. Don't stop until the AED arrives (switch it on and follow its voice), professionals take over, or the person starts breathing normally. If someone else can help, swap every two minutes, because compressions get weaker fast."
       ],
       "key": "Unresponsive and not breathing normally: call 112, push hard and fast, get the AED. A one-day first-aid course makes this automatic.",
-      "source": {"name": "European Resuscitation Council", "url": "https://www.erc.edu/"}
+      "source": {
+        "name": "European Resuscitation Council",
+        "url": "https://www.erc.edu/"
+      }
     },
     {
       "id": "quiz",
@@ -168,11 +225,56 @@
       "title": "Lock it in: five quick questions",
       "dek": "Answering from memory is what makes today's cards stick.",
       "quiz": [
-        {"q": "In Minimum Description Length, what do you minimise?", "options": ["The number of model parameters", "Bits for the hypothesis plus bits for the data given it", "Training error only"], "a": 1, "why": "L(H) + L(D|H): the cost of the model plus the cost of what it doesn't explain."},
-        {"q": "What makes Learning With Errors hard to solve?", "options": ["Very large prime numbers", "Quantum entanglement", "Small random noise added to a linear system"], "a": 2, "why": "Without the noise e, it's plain Gaussian elimination."},
-        {"q": "Hands-only CPR: how many compressions a minute?", "options": ["100 to 120", "60 to 80", "140 to 160"], "a": 0, "why": "100 to 120 a minute, 5 to 6 cm deep, with full recoil."},
-        {"q": "What did the top ARC Prize 2026 systems have in common?", "options": ["Bigger pretraining runs", "Writing code models of the task and testing them", "Human hints at test time"], "a": 1, "why": "Hypothesis as code, then test and revise."},
-        {"q": "'Stumbles, mumbles, fumbles, grumbles' are early signs of…", "options": ["Dehydration", "Altitude sickness", "Hypothermia"], "a": 2, "why": "The 'umbles': get the person out of the wind and into dry layers."}
+        {
+          "q": "In Minimum Description Length, what do you minimise?",
+          "options": [
+            "The number of model parameters",
+            "Bits for the hypothesis plus bits for the data given it",
+            "Training error only"
+          ],
+          "a": 1,
+          "why": "L(H) + L(D|H): the cost of the model plus the cost of what it doesn't explain."
+        },
+        {
+          "q": "What makes Learning With Errors hard to solve?",
+          "options": [
+            "Very large prime numbers",
+            "Quantum entanglement",
+            "Small random noise added to a linear system"
+          ],
+          "a": 2,
+          "why": "Without the noise e, it's plain Gaussian elimination."
+        },
+        {
+          "q": "Hands-only CPR: how many compressions a minute?",
+          "options": [
+            "100 to 120",
+            "60 to 80",
+            "140 to 160"
+          ],
+          "a": 0,
+          "why": "100 to 120 a minute, 5 to 6 cm deep, with full recoil."
+        },
+        {
+          "q": "What did the top ARC Prize 2026 systems have in common?",
+          "options": [
+            "Bigger pretraining runs",
+            "Writing code models of the task and testing them",
+            "Human hints at test time"
+          ],
+          "a": 1,
+          "why": "Hypothesis as code, then test and revise."
+        },
+        {
+          "q": "'Stumbles, mumbles, fumbles, grumbles' are early signs of…",
+          "options": [
+            "Dehydration",
+            "Altitude sickness",
+            "Hypothermia"
+          ],
+          "a": 2,
+          "why": "The 'umbles': get the person out of the wind and into dry layers."
+        }
       ]
     }
   ]

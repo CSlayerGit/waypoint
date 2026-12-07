@@ -1,0 +1,83 @@
+# Waypoint design
+
+The design contract for the app. Built from four agent-oriented guideline sets:
+Vercel's Web Interface Guidelines, Anthropic's frontend-design skill,
+eaprelsky/webdesign-discipline-skill and the ui-ux-pro-max pre-delivery checklist.
+
+## Journey brief
+
+- **Primary actor:** one reader, mostly on a phone, a few minutes each morning.
+- **Entry:** the push notification or the home-screen icon.
+- **Goal:** get through today's edition (news, a project, a few lessons) and keep what matters.
+- **Top questions:** What's in today's edition? How long will it take? Where am I?
+- **Primary action:** read (or listen to) the next card.
+- **Success state:** the edition is finished and the streak goes up; you know when the next one arrives.
+- **Variants:** first run, loading, offline, feed missing, sync off, sync error, token rejected, empty saved list, old editions, reduced motion, dark mode, screen reader, keyboard.
+
+## Taste dial
+
+Standard variance, moderate motion, comfortable density (a consumer mobile reading app).
+
+## Direction
+
+Primary: **Editorial Classic**. The card is a page you read, not a SaaS tile, so there's no
+floating card and no nested boxes. Accent move: **cartography**. The edition is a route and each
+card is a stop on it, with map-legend symbols marking the kind of stop. The route strip is the one
+bold element. Everything else stays quiet.
+
+## Tokens
+
+| Role | Light | Dark (night map, retuned rather than inverted) |
+|---|---|---|
+| paper (background) | `#fbfbf2` | `#0f1a20` |
+| ink (text) | `#13242e` | `#e8ece4` |
+| ink-2 (secondary text, ≥4.5:1) | `#4a5960` | `#a9b6b8` |
+| water (route field) | `#c4e4ee` | `#16303c` |
+| contour (open source, lines) | `#a8551b` | `#d79466` |
+| route (primary accent, current/read) | `#c8106f` | `#ff6fb3` |
+| forest (outdoors, success) | `#3a6a2c` | `#8fc77a` |
+| rule (hairlines) | `#dedfd2` | `#26404b` |
+
+Accent colour goes on actions, progress and the route, never on plain surfaces.
+
+### Type
+
+- **Overpass** (descended from the Highway Gothic road-sign face): wayfinding. Used for the UI,
+  labels, card titles and navigation.
+- **Literata** (made for long-form reading on screens): reading. Used for body text and takeaways.
+- Scale: 13 / 15 / 18 / 23 / 30 px. Body is 18/1.65 Literata with a measure of 62ch or less. Titles are
+  Overpass 800 at line-height 1.1 with balanced wrapping. Sentence case throughout and no all-caps
+  labels. Numbers use tabular figures.
+
+### Legend (shape + colour, never colour alone)
+
+| Stop | Symbol | Colour |
+|---|---|---|
+| News, robotics | circle | route |
+| Open source | square | contour |
+| Lessons (theory, concept, language) | triangle | ink |
+| Outdoors, useful skills | diamond | forest |
+| Recall quiz | flag | route |
+
+## Rules applied
+
+- Native `<dialog>` for the interests and sync sheets: focus is trapped, Escape closes them, focus returns to the opener, and `overscroll-behavior: contain` stops background scrolling.
+- Toasts live in an `aria-live="polite"` region, and reversible actions get Undo (unsave, remove interest, disconnect).
+- Every gesture has a button and a key alternative (swipe, the ← → keys, Back / Next stop).
+- `touch-action: manipulation`, a deliberate tap highlight, 44 px targets, and visible `:focus-visible` rings.
+- Animate only `transform` and `opacity`, never `transition: all`, and keep a static path under reduced motion.
+- The URL reflects state: `#2026-12-07-3` opens that card and `#library` opens the library.
+- Typography: curly quotes and `…` at render time, `text-wrap: balance` on titles, `pretty` on body text.
+- Loading, empty, error and offline states are designed. The end of the route is a real success state, not a dead end.
+- Copy uses the second person and plain verbs. Buttons say what they do ("Next stop", "Save", "Connect").
+
+## Content: links and images
+
+- Inline links in `dek`, `body` and `key` use `[text](https://…)`. Only https links are rendered.
+- A card can have a lead `image`, and `body` can include `{"image": {...}}` entries between paragraphs.
+- Image fields: `src` (an https URL or a repo path under `feed/img/`), `alt` (required: what the image shows),
+  `width`, `height`, optional `caption`, `credit`, `creditUrl`, `license`, and `kind: "diagram"` (drawn on white).
+- Allowed sources: original SVG diagrams committed under `feed/img/YYYY-MM-DD/`, freely licensed Wikimedia Commons
+  files credited with author and licence, and a project's own README or social images for the open-source pick. No news
+  photos, no images of real people, nothing without a clear licence.
+- An image that fails to load removes its figure, so text never sits next to a broken image.

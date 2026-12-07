@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Overpass, Segoe UI, sans-serif">
+  <rect width="640" height="300" fill="#ffffff"/>
+  <text x="24" y="34" font-size="18" font-weight="800" fill="#13242e">Total description length = model bits + data-given-model bits</text>
+  <g font-size="15" fill="#13242e">
+    <text x="24" y="92">Too simple</text>
+    <text x="24" y="162">Just right</text>
+    <text x="24" y="232">Memoriser</text>
+  </g>
+  <!-- bars: model (ink) + data (route) -->
+  <rect x="150" y="74" width="40" height="28" fill="#13242e"/><rect x="190" y="74" width="330" height="28" fill="#c8106f"/>
+  <rect x="150" y="144" width="110" height="28" fill="#13242e"/><rect x="260" y="144" width="90" height="28" fill="#c8106f"/>
+  <rect x="150" y="214" width="380" height="28" fill="#13242e"/><rect x="530" y="214" width="20" height="28" fill="#c8106f"/>
+  <g font-size="14" fill="#4a5960">
+    <text x="530" y="93">370 bits</text>
+    <text x="360" y="163">200 bits, shortest</text>
+    <text x="560" y="233">400 bits</text>
+  </g>
+  <g font-size="13" fill="#13242e">
+    <rect x="150" y="268" width="14" height="14" fill="#13242e"/><text x="170" y="280">L(H): describing the model</text>
+    <rect x="370" y="268" width="14" height="14" fill="#c8106f"/><text x="390" y="280">L(D|H): describing what it misses</text>
+  </g>
+</svg>
