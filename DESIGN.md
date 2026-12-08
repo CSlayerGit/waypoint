@@ -62,6 +62,8 @@ Accent colour goes on actions, progress and the route, never on plain surfaces.
 ## Rules applied
 
 - Native `<dialog>` for the interests and sync sheets: focus is trapped, Escape closes them, focus returns to the opener, and `overscroll-behavior: contain` stops background scrolling.
+- Saving: a bookmark icon at the top and at the end of each stop saves the card. A small bookmark after each paragraph (and the takeaway) saves just that paragraph. Saved paragraphs show as quotes in the library and link back to the spot, which briefly highlights.
+- Settings (interests, sync) open from the gear icon in the header.
 - Toasts live in an `aria-live="polite"` region, and reversible actions get Undo (unsave, remove interest, disconnect).
 - Every gesture has a button and a key alternative (swipe, the ← → keys, Back / Next stop).
 - `touch-action: manipulation`, a deliberate tap highlight, 44 px targets, and visible `:focus-visible` rings.
