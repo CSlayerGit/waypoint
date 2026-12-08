@@ -99,3 +99,10 @@ Accent colour goes on actions, progress and the route, never on plain surfaces.
 - On each open (unless turned off in Settings → Offline, or Data Saver is on) the app saves the newest 30 editions with their
   images, and the audio for the newest 7. Older audio is pruned. Saved audio is served with byte ranges so seeking works offline.
 - The app asks the browser for persistent storage. Progress is kept locally and syncs when the connection returns.
+
+## Motion
+
+- Same-document View Transitions: cards slide in the direction of travel (the old card leaves first, the new one follows),
+  Today and Library glide sideways, the dock slides away in the Library. Panels rise in and sink out with their backdrop.
+- Small state changes ease: bookmarks fill, quiz answers, interest switches, the player bar.
+- Browsers without View Transitions keep the simple card slide. Reduced motion turns all of it off.

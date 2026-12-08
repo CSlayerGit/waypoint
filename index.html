@@ -48,6 +48,39 @@ button{cursor:pointer}
 .skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:var(--paper);padding:10px 14px;border-radius:8px;font:600 var(--s2) var(--ui);z-index:20}
 .skip:focus{top:12px}
 [hidden]{display:none!important}
+
+/* page & screen transitions (View Transitions API; plain fallbacks above) */
+@media (prefers-reduced-motion:no-preference){
+  .bar{view-transition-name:bar}
+  #dock{view-transition-name:dock}
+  ::view-transition-group(*){animation-duration:.3s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+  ::view-transition-old(root),::view-transition-new(root){animation-duration:.2s}
+  html[data-vt=fwd] #reader,html[data-vt=back] #reader{view-transition-name:stop}
+  html[data-vt=fwd]::view-transition-old(stop){animation:.16s cubic-bezier(.4,0,1,1) both vt-out-l}
+  html[data-vt=fwd]::view-transition-new(stop){animation:.28s cubic-bezier(0,0,.2,1) .11s both vt-in-r}
+  html[data-vt=back]::view-transition-old(stop){animation:.16s cubic-bezier(.4,0,1,1) both vt-out-r}
+  html[data-vt=back]::view-transition-new(stop){animation:.28s cubic-bezier(0,0,.2,1) .11s both vt-in-l}
+  html[data-vt=tolib] #today,html[data-vt=tolib] #library,html[data-vt=totoday] #today,html[data-vt=totoday] #library{view-transition-name:view}
+  html[data-vt=tolib]::view-transition-old(view){animation:.17s cubic-bezier(.4,0,1,1) both vt-out-l}
+  html[data-vt=tolib]::view-transition-new(view){animation:.3s cubic-bezier(0,0,.2,1) .13s both vt-in-r}
+  html[data-vt=totoday]::view-transition-old(view){animation:.17s cubic-bezier(.4,0,1,1) both vt-out-r}
+  html[data-vt=totoday]::view-transition-new(view){animation:.3s cubic-bezier(0,0,.2,1) .13s both vt-in-l}
+  ::view-transition-old(dock):only-child{animation:.2s ease-in both vt-down}
+  ::view-transition-new(dock):only-child{animation:.3s cubic-bezier(0,0,.2,1) both vt-up}
+  ::view-transition-old(stop),::view-transition-new(stop),::view-transition-old(view),::view-transition-new(view){mix-blend-mode:normal;height:auto}
+}
+@keyframes vt-out-l{to{opacity:0;transform:translateX(-32px)}}
+@keyframes vt-out-r{to{opacity:0;transform:translateX(32px)}}
+@keyframes vt-in-r{from{opacity:0;transform:translateX(40px)}}
+@keyframes vt-in-l{from{opacity:0;transform:translateX(-40px)}}
+@keyframes vt-down{to{transform:translateY(100%)}}
+@keyframes vt-up{from{transform:translateY(100%)}}
+/* small state changes */
+.seg3 span,.opt,.btn,.pbm,.chip{transition:background-color .18s,border-color .18s,color .18s,transform .1s}
+.bm svg path,.pbm svg path{transition:fill .18s}
+#player:not([hidden]),#navrow:not([hidden]){animation:rise .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+.why:not(:empty){animation:rise .2s ease-out}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 /* buttons */
@@ -118,6 +151,7 @@ h1{font-size:var(--s5)}
 <style>
 .reader{padding-top:26px;padding-bottom:calc(var(--dock) + 40px);outline:none}
 .stop{animation:in .24s ease-out}
+html.vt .stop{animation:none}
 .stop[data-dir=back]{animation-name:inb}
 @keyframes in{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
 @keyframes inb{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}
@@ -246,8 +280,14 @@ code{font:500 .86em/1 ui-monospace,"SF Mono",Menlo,Consolas,monospace;background
 <style>
 dialog{border:0;padding:0;background:var(--paper);color:var(--ink);width:min(560px,100%);max-width:100%;max-height:min(92dvh,900px);margin:auto auto 0;border-radius:18px 18px 0 0;overscroll-behavior:contain}
 dialog::backdrop{background:rgb(8 16 20/.5)}
-dialog[open]{animation:up .22s ease-out}
-@keyframes up{from{transform:translateY(24px);opacity:.4}to{transform:none;opacity:1}}
+dialog[open]{animation:up .26s cubic-bezier(.2,.8,.2,1)}
+dialog[open]::backdrop{animation:fade .26s ease-out}
+dialog.closing{animation:down .2s cubic-bezier(.4,0,1,1) forwards}
+dialog.closing::backdrop{animation:fadeout .2s ease-in forwards}
+@keyframes up{from{transform:translateY(28px);opacity:0}to{transform:none;opacity:1}}
+@keyframes down{to{transform:translateY(28px);opacity:0}}
+@keyframes fade{from{opacity:0}}
+@keyframes fadeout{to{opacity:0}}
 @media (min-width:640px){dialog{margin:auto;border-radius:18px}}
 .dlg{padding:22px 20px calc(20px + env(safe-area-inset-bottom));font-family:var(--ui)}
 .dlg h2{font-size:var(--s4);margin:0 0 6px}
@@ -352,6 +392,14 @@ const fLong=new Intl.DateTimeFormat('en-GB',{weekday:'long',day:'numeric',month:
 const fShort=new Intl.DateTimeFormat('en-GB',{weekday:'short',day:'numeric',month:'short'});
 const fTime=new Intl.DateTimeFormat(undefined,{hour:'numeric',minute:'2-digit'});
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const canVT=!!document.startViewTransition&&!reduced;if(canVT)document.documentElement.classList.add('vt');
+let inVT=false;
+/* run a DOM update as a view transition; returns a promise that resolves once the DOM has changed */
+function vt(fn,type){if(!canVT||inVT||document.hidden){fn();return Promise.resolve()}
+  const root=document.documentElement;root.dataset.vt=type;
+  try{const t=document.startViewTransition(()=>{inVT=true;try{fn()}finally{inVT=false}});
+    t.finished.finally(()=>{if(root.dataset.vt===type)delete root.dataset.vt});return t.updateCallbackDone.catch(()=>{})}
+  catch(e){delete root.dataset.vt;fn();return Promise.resolve()}}
 
 /* ---------- legend: shape + colour ---------- */
 const KIND={news:'news',robotics:'news',oss:'oss',theory:'lesson',concept:'lesson',language:'lesson',field:'skill',useful:'skill',quiz:'quiz'};
@@ -414,8 +462,8 @@ const dSync=$('#dSync');
 function openSync(){ $('#repo').value=cfg.repo;$('#token').value='';$('#token').placeholder=cfg.token?'Saved. Paste a new token to replace it…':'github_pat_…';
   $('#disconnect').hidden=!cfg.token;$('#connect').textContent=cfg.token?'Sync now':'Connect';
   const m=$('#syncmsg');m.className='msg'+(syncState==='err'?' bad':'');m.textContent=cfg.token?$('#syncsum').textContent:'';dSync.showModal()}
-$('#openSync').onclick=()=>{dSet.close();openSync()};$('#closeSync').onclick=()=>dSync.close();
-dSync.addEventListener('click',e=>{if(e.target===dSync)dSync.close()});
+$('#openSync').onclick=()=>closeDlg(dSet).then(openSync);$('#closeSync').onclick=()=>closeDlg(dSync);
+dSync.addEventListener('click',e=>{if(e.target===dSync)closeDlg(dSync)});
 $('#fSync').addEventListener('submit',async e=>{e.preventDefault();const m=$('#syncmsg');
   const repo=$('#repo').value.trim().replace(/^https:\/\/github\.com\//,'').replace(/\.git$|\/$/g,''),tok=$('#token').value.trim();
   if(!/^[\w.-]+\/[\w.-]+$/.test(repo)){m.className='msg bad';m.textContent='Write the repo as owner/name, for example CSlayerGit/waypoint-sync.';$('#repo').focus();return}
@@ -424,7 +472,7 @@ $('#fSync').addEventListener('submit',async e=>{e.preventDefault();const m=$('#s
   const ok=await sync();b.disabled=false;
   if(ok){ls.set('sync',cfg);m.className='msg good';m.textContent='Connected. Your progress now syncs automatically.';b.textContent='Sync now';$('#disconnect').hidden=false;$('#token').value='';$('#token').placeholder='Saved. Paste a new token to replace it…'}
   else{cfg=prev.token?prev:cfg;if(!prev.token){cfg={repo,token:''}}m.className='msg bad';m.textContent=syncErr;b.textContent=prev.token?'Sync now':'Connect'}});
-$('#disconnect').onclick=()=>{const prev=cfg;cfg={repo:cfg.repo,token:''};ls.set('sync',cfg);setSync('off');dSync.close();
+$('#disconnect').onclick=()=>{const prev=cfg;cfg={repo:cfg.repo,token:''};ls.set('sync',cfg);setSync('off');closeDlg(dSync);
   toast('Sync turned off on this device',()=>{cfg=prev;ls.set('sync',cfg);sync()})};
 
 /* ---------- interests ---------- */
@@ -438,11 +486,17 @@ function renderInts(){const p=prefs();
   $('#mins').value=p.minutes;$('#minsv').textContent=`about ${p.minutes} min`;
   $('#intmsg').className='msg';$('#intmsg').textContent=cfg.token?'Saved. Tomorrow\'s edition will follow these.':'Saved on this device. Turn on Sync so the morning update can read them.'}
 const dInts=$('#dInts');
+function closeDlg(d){if(!d.open)return Promise.resolve();if(reduced){d.close();return Promise.resolve()}
+  if(d._closing)return d._closing;
+  d._closing=new Promise(res=>{let ended=false;const done=()=>{if(ended)return;ended=true;d.classList.remove('closing');d.close();d._closing=null;res()};
+    d.classList.add('closing');d.addEventListener('animationend',e=>{if(e.target===d)done()},{once:false});setTimeout(done,260)});return d._closing}
 const dSet=$('#dSet');
+for(const d of document.querySelectorAll('dialog')){d.addEventListener('cancel',e=>{e.preventDefault();closeDlg(d)});
+  const f=d.querySelector('form[method=dialog]');if(f)f.addEventListener('submit',e=>{e.preventDefault();closeDlg(d)})}
 $('#openSettings').onclick=()=>{intSummary();setSync(syncState);offSummary();dSet.showModal()};
-dSet.addEventListener('click',e=>{if(e.target===dSet)dSet.close()});
-$('#openInts').onclick=()=>{dSet.close();renderInts();dInts.showModal()};
-dInts.addEventListener('click',e=>{if(e.target===dInts){dInts.close();return}
+dSet.addEventListener('click',e=>{if(e.target===dSet)closeDlg(dSet)});
+$('#openInts').onclick=()=>closeDlg(dSet).then(()=>{renderInts();dInts.showModal()});
+dInts.addEventListener('click',e=>{if(e.target===dInts){closeDlg(dInts);return}
   const b=e.target.closest('button');if(!b)return;const p=prefs();
   if(b.dataset.rm!=null){const i=+b.dataset.rm,[gone]=p.interests.splice(i,1);savePrefs();toast(`Removed ${smart(gone.name)}`,()=>{p.interests.splice(i,0,gone);savePrefs()})}
   if(b.dataset.av!=null){const i=+b.dataset.av,[gone]=p.avoid.splice(i,1);savePrefs();toast(`No longer leaving out ${smart(gone)}`,()=>{p.avoid.splice(i,0,gone);savePrefs()})}});
@@ -503,14 +557,17 @@ function doneHTML(){const rc=readCount(),n=cards.length,sv=cards.filter(c=>isSav
   <ul class="facts num"><li><span>Read today</span><b>${rc} of ${n}</b></li><li><span>Streak</span><b>${st} day${st===1?'':'s'}</b></li><li><span>Saved from this edition</span><b>${sv}</b></li></ul>
   <div class="tools"><a class="btn solid" href="#library">Open library</a><button class="btn" data-act="restart">Start again</button></div></div>`}
 
-function go(i,opts={}){if(!cards.length)return;i=Math.max(0,Math.min(cards.length,i));if(i===cur&&!opts.force)return;
-  dir=i<cur?'back':'fwd';if(cur<cards.length&&cards[cur]&&cards[cur].cat!=='quiz'&&i>cur&&!opts.noMark)markRead(cards[cur].id);
-  cur=i;const pos=ls.get('pos',{});pos[ed.date]=cur;ls.set('pos',pos);
-  reader.innerHTML=cur<cards.length?stopHTML(cards[cur],cur):doneHTML();
-  history.replaceState(null,'',`#${ed.date}-${cur+1}`);
-  paintProgress();clearTimeout(dwell);if(typeof uiState==='function')uiState();
-  if(cur<cards.length&&cards[cur].cat!=='quiz'){const id=cards[cur].id;dwell=setTimeout(()=>markRead(id),8000)}
-  if(!opts.first){const top=reader.getBoundingClientRect().top;if(top<0||top>innerHeight*.6)reader.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'});if(!opts.keepFocus)reader.focus({preventScroll:true})}}
+function go(i,opts={}){if(!cards.length)return Promise.resolve();i=Math.max(0,Math.min(cards.length,i));if(i===cur&&!opts.force)return Promise.resolve();
+  const nd=i<cur?'back':'fwd';if(cur<cards.length&&cards[cur]&&cards[cur].cat!=='quiz'&&i>cur&&!opts.noMark)markRead(cards[cur].id);
+  const apply=()=>{dir=nd;cur=i;const pos=ls.get('pos',{});pos[ed.date]=cur;ls.set('pos',pos);
+    reader.innerHTML=cur<cards.length?stopHTML(cards[cur],cur):doneHTML();
+    history.replaceState(null,'',`#${ed.date}-${cur+1}`);
+    paintProgress();if(typeof uiState==='function')uiState();
+    if(!opts.first){const top=reader.getBoundingClientRect().top;if(top<0||top>innerHeight*.6)reader.scrollIntoView({behavior:(canVT||reduced)?'instant':'smooth',block:'start'})}};
+  const done=(opts.first||opts.noAnim)?(apply(),Promise.resolve()):vt(apply,nd);
+  clearTimeout(dwell);
+  return done.then(()=>{if(cur<cards.length&&cards[cur].cat!=='quiz'){const id=cards[cur].id;dwell=setTimeout(()=>markRead(id),8000)}
+    if(!opts.first&&!opts.keepFocus)reader.focus({preventScroll:true})})}
 
 function syncSaveBtns(){if(!ed||cur<0||cur>=cards.length)return;const c=cards[cur],on=isSaved(c.id);
   reader.querySelectorAll('[data-act=save]').forEach(b=>{b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',on?'Remove card from saved':'Save card')});
@@ -679,13 +736,15 @@ function show(v){view=v;$('#today').hidden=v!=='today';$('#library').hidden=v!==
   $('#libLink').textContent=v==='library'?'Today':'Library';$('#libLink').setAttribute('href',v==='library'?(ed?`#${ed.date}-${cur+1}`:'#'):'#library');
   if(v==='library'){renderLib();scrollTo(0,0);$('#library').focus({preventScroll:true})}}
 async function route(){const h=decodeURIComponent(location.hash.slice(1));
-  if(h==='library'){if(playing)stopSpeaking();show('library');return}
-  show('today');let m=h.match(/^(\d{4}-\d{2}-\d{2})-(?:(\d+)|saved-([^~]+)(?:~(\d+))?)$/);
-  const date=m?m[1]:(editions[0]&&editions[0].date);if(!date)return;
-  const fresh=!ed||ed.date!==date;if(fresh&&!(await loadEdition(date)))return;
-  let i=m?(m[2]?+m[2]-1:Math.max(0,cards.findIndex(c=>c.id===m[3]))):(ls.get('pos',{})[date]||0);
-  if(fresh||i!==cur)go(i,{force:true,first:fresh,noMark:true});
-  if(m&&m[4]){const el=reader.querySelector(`[data-l="${+m[4]}"]`);if(el){setTimeout(()=>{el.scrollIntoView({behavior:reduced?'auto':'smooth',block:'center'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')},120)}}}
+  if(h==='library'){if(playing)stopSpeaking();if(view!=='library')await vt(()=>show('library'),'tolib');else show('library');return}
+  let m=h.match(/^(\d{4}-\d{2}-\d{2})-(?:(\d+)|saved-([^~]+)(?:~(\d+))?)$/);
+  const date=m?m[1]:(editions[0]&&editions[0].date);if(!date){show('today');return}
+  const fresh=!ed||ed.date!==date;if(fresh&&!(await loadEdition(date))){show('today');return}
+  const i=m?(m[2]?+m[2]-1:Math.max(0,cards.findIndex(c=>c.id===m[3]))):(ls.get('pos',{})[date]||0);
+  const fromLib=view==='library';
+  if(fromLib){await vt(()=>{show('today');scrollTo(0,0);if(fresh||i!==cur)go(i,{force:true,first:true,noMark:true})},'totoday')}
+  else if(fresh||i!==cur)await go(i,{force:true,first:fresh,noMark:true});
+  if(m&&m[4]){const el=reader.querySelector(`[data-l="${+m[4]}"]`);if(el){setTimeout(()=>{el.scrollIntoView({behavior:reduced?'auto':'smooth',block:'center'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')},canVT?360:120)}}}
 addEventListener('hashchange',route);
 $('#home').addEventListener('click',e=>{e.preventDefault();if(editions[0])location.hash=`${editions[0].date}-${(ls.get('pos',{})[editions[0].date]||0)+1}`});
 
