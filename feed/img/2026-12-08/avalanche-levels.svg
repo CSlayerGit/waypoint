@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" width="640" height="370" font-family="Overpass, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="640" height="370" fill="#ffffff"/>
+<text x="24" y="34" font-size="18" font-weight="800" fill="#13242e">European avalanche danger levels: how often vs. how deadly</text>
+<rect x="300" y="52" width="14" height="14" fill="#4a5960"/><text x="320" y="64" font-size="14" fill="#13242e">share of winter days forecast</text><rect x="300" y="74" width="14" height="14" fill="#c8106f"/><text x="320" y="86" font-size="14" fill="#13242e">share of avalanche deaths</text>
+<text x="24" y="136" font-size="15" font-weight="700" fill="#13242e">1 Low</text>
+<rect x="170" y="116" width="144.0" height="18" fill="#4a5960"/><text x="322.0" y="130" font-size="14" fill="#13242e">20%</text>
+<rect x="170" y="138" width="36.0" height="18" fill="#c8106f"/><text x="214.0" y="152" font-size="14" fill="#13242e">5%</text>
+<text x="24" y="188" font-size="15" font-weight="700" fill="#13242e">2 Moderate</text>
+<rect x="170" y="168" width="360.0" height="18" fill="#4a5960"/><text x="538.0" y="182" font-size="14" fill="#13242e">50%</text>
+<rect x="170" y="190" width="216.0" height="18" fill="#c8106f"/><text x="394.0" y="204" font-size="14" fill="#13242e">30%</text>
+<text x="24" y="240" font-size="15" font-weight="700" fill="#13242e">3 Considerable</text>
+<rect x="170" y="220" width="216.0" height="18" fill="#4a5960"/><text x="394.0" y="234" font-size="14" fill="#13242e">30%</text>
+<rect x="170" y="242" width="360.0" height="18" fill="#c8106f"/><text x="538.0" y="256" font-size="14" fill="#13242e">50%</text>
+<text x="24" y="292" font-size="15" font-weight="700" fill="#13242e">4 High</text>
+<rect x="170" y="272" width="21.6" height="18" fill="#4a5960"/><text x="199.6" y="286" font-size="14" fill="#13242e">a few days</text>
+<rect x="170" y="294" width="72.0" height="18" fill="#c8106f"/><text x="250.0" y="308" font-size="14" fill="#13242e">10%</text>
+<text x="24" y="344" font-size="15" font-weight="700" fill="#13242e">5 Very high</text>
+<rect x="170" y="324" width="7.2" height="18" fill="#4a5960"/><text x="185.2" y="338" font-size="14" fill="#13242e">very rare</text>
+</svg>

@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-08",
+  "title": "Stolen keys, perfect shots and nine nights of Posadas",
+  "cards": [
+    {
+      "id": "news-pipedream",
+      "cat": "news",
+      "label": "Tech news",
+      "minutes": 1,
+      "title": "Pipedream breach: attackers walked off with API keys",
+      "dek": "The automation platform shut itself down, and Perplexity switched off its connectors.",
+      "body": [
+        "Pipedream links apps together through thousands of ready-made integrations, so it holds a lot of other people's credentials. According to its [incident page](https://status.pipedream.com/incidents/b0z0nrj3gdk9), an attacker reached a copy of some code in its development environment on December 2. A day later, a separate flaw in the workspace invitation system let them join a limited number of customer workspaces, copy some static API keys and make calls to other services on behalf of some end users.",
+        "On December 4 Pipedream took the whole service offline as a precaution and started rotating credentials at scale. Perplexity disabled the Pipedream-powered connectors in its agent product and said a small number of customers' Slack keys were accessed. Pipedream says it patched the hole on December 6 and expected its Connect product back on Tuesday evening, US time, with Workflows about a day later. It hasn't said how many customers were affected.",
+        "Pipedream describes the attack as part of a wave of fast break-ins run by cooperating AI agents. That is the company's own description and hasn't been independently confirmed."
+      ],
+      "key": "If you connected anything through Pipedream, directly or inside another app, rotate those API keys at the service that issued them and revoke the OAuth grants there too.",
+      "source": {
+        "name": "Pipedream incident page",
+        "url": "https://status.pipedream.com/incidents/b0z0nrj3gdk9"
+      },
+      "more": {
+        "name": "MalwareTips: what affected users should do",
+        "url": "https://malwaretips.com/blogs/pipedream-breach-perplexity-computer-api-key-rotation/"
+      }
+    },
+    {
+      "id": "robot-anyshot",
+      "cat": "robotics",
+      "label": "Robotics",
+      "minutes": 1,
+      "title": "Humanoid robots sink 50 basketball shots in a row",
+      "dek": "A Hong Kong lab shows precise throwing on two different humanoids. No paper yet.",
+      "body": [
+        "Ping Tan's group at HKUST has released a preview of AnyShot, a system that teaches humanoid robots to shoot a basketball. On a Unitree G1 the team reports 50 makes in a row from several spots on the court, plus free throws, a shot from the side at the same distance, pump fakes and catch-and-shoot moves.",
+        "The skill also ran on a different robot, AgiBot's A3, which suggests the method isn't tied to one body. The [project page](https://artixzhang.github.io/anyshot/) has videos but no paper, code or method details yet, so the numbers are the team's own and can't be checked."
+      ],
+      "key": "Fifty out of fifty sounds flawless. The rule-of-three card below shows what a streak like that can and can't prove.",
+      "source": {
+        "name": "AnyShot project page",
+        "url": "https://artixzhang.github.io/anyshot/"
+      },
+      "more": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/ai-robotics/humanoid-robots-score-50-straight-baskets"
+      }
+    },
+    {
+      "id": "robot-liability",
+      "cat": "robotics",
+      "label": "Robotics and law",
+      "minutes": 1,
+      "title": "Insuring humanoids as EU liability law gets stricter",
+      "dek": "Germany's new product liability law starts tomorrow, and it covers software and AI.",
+      "body": [
+        "A Swiss startup called 1B plans to sell liability cover for humanoid robots in the EU from early 2027. It's modelled on car insurance: it pays for harm a robot does to other people, then claims the money back from the manufacturer if a defect was to blame. Former Commerzbank chief Manfred Knof has joined as a co-founder. These are the company's plans; it doesn't have an insurance licence yet.",
+        "The timing follows the law. On December 9 Germany's new Produkthaftungsgesetz takes effect, implementing the EU's revised [Product Liability Directive](https://eur-lex.europa.eu/eli/dir/2024/2853/oj). Software, including AI systems and updates, now explicitly counts as a product, and a missing security update can make a maker liable. The old limits go: no more 500 euro deductible for property damage and no 85 million euro ceiling on injury claims.",
+        "Courts can now order companies to hand over evidence, and in some cases a defect is presumed. Open-source software made outside any business is exempt. The rules apply to products put on the market from December 9."
+      ],
+      "key": "Liability is following software: when a product depends on code, a missing update can now count as a defect.",
+      "source": {
+        "name": "Robotics & Automation News",
+        "url": "https://roboticsandautomationnews.com/2026/12/07/swiss-insurtech-1b-plans-liability-insurance-for-humanoid-robots/108229"
+      },
+      "more": {
+        "name": "IHK Köln: new product liability law (German)",
+        "url": "https://www.ihk.de/koeln/hauptnavigation/recht-steuern/neues-produkthaftungsrecht-ab-dezember-2026-7219976"
+      }
+    },
+    {
+      "id": "oss-infisical",
+      "cat": "oss",
+      "label": "Open-source spotlight",
+      "minutes": 1,
+      "title": "Infisical: keep secrets out of your code",
+      "dek": "A trending, MIT-licensed secrets manager, and a timely one after this week's stolen keys.",
+      "image": {
+        "src": "https://raw.githubusercontent.com/Infisical/infisical/main/img/infisical_github_repo4.png",
+        "alt": "Infisical's dark dashboard listing a project's secrets, such as database URLs and API keys, with checkmarks showing which environments each one is set in",
+        "width": 3200,
+        "height": 2000,
+        "credit": "Infisical",
+        "creditUrl": "https://github.com/Infisical/infisical"
+      },
+      "body": [
+        "Infisical keeps API keys, database passwords and certificates in one place and hands them to apps, CI pipelines and servers only when they need them. It handles versioning, scheduled rotation and short-lived dynamic database credentials, and its decoy honey tokens raise an alarm the moment someone uses one. It was on GitHub Trending on December 7 with about 33,000 stars.",
+        "The easiest way in is the scanner, which runs locally without an account: `infisical scan` checks your git history for more than 140 kinds of leaked secrets, and `infisical scan install --pre-commit-hook` stops new ones before they're committed. To self-host the whole platform, clone the repo and start it with Docker Compose, as the [README](https://github.com/Infisical/infisical) shows.",
+        "Licence: MIT, except the enterprise folder, which needs a paid licence. Also trending: OpenCLI, which turns websites into command-line tools for AI agents, and openui, a proposed open standard for generative UI."
+      ],
+      "key": "Try it: install the CLI with Homebrew (`brew install infisical/get-cli/infisical`) and run `infisical scan` in one of your repos.",
+      "source": {
+        "name": "Infisical on GitHub",
+        "url": "https://github.com/Infisical/infisical"
+      },
+      "more": {
+        "name": "GitHub Trending, Dec 7",
+        "url": "https://gitstock.org/trending/2026-12-07"
+      }
+    },
+    {
+      "id": "theory-detect",
+      "cat": "theory",
+      "label": "Theoretical AI",
+      "minutes": 1,
+      "title": "Why AI detectors hit a mathematical ceiling",
+      "dek": "YouTube will stop paying out for fully AI songs. Telling them apart is harder than it sounds.",
+      "body": [
+        "On Friday YouTube [said](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/) that subscription money will no longer go to fully AI-generated tracks. It didn't say how it will tell them apart. Theory puts a hard limit on how well anyone can.",
+        "Treat everything humans make as one probability distribution and everything a model makes as another. Their total variation distance, TV, is the largest gap in probability the two give to any set of outputs. Sadasivan and colleagues [showed](https://arxiv.org/abs/2303.11156) that even the best possible detector has an AUROC of at most one half, plus TV, minus half of TV squared. AUROC is the chance that a random AI sample scores as more 'AI' than a random human one.",
+        {
+          "image": {
+            "src": "feed/img/2026-12-08/detector-ceiling.svg",
+            "kind": "diagram",
+            "width": 640,
+            "height": 360,
+            "alt": "Line chart of the best possible detector score against the distance between human and AI output. At distance zero the score is 0.5, a coin flip. At distance 0.2 it is at most 0.68, and it reaches 1.0 only at distance 1.",
+            "caption": "The ceiling from the paper: as models imitate people more closely, the distance shrinks and detection drifts towards guessing."
+          }
+        },
+        "As generators improve, TV shrinks and the ceiling slides towards 0.5, a coin flip. At a distance of 0.2, no detector can beat 0.68. The authors also found that repeated paraphrasing sharply cut detection rates. That's why platforms lean on other signals, like watermarks, upload metadata and artists reporting clones of their voice."
+      ],
+      "key": "A detector can only be as good as the two sources are different. As they converge, detection turns into guessing.",
+      "source": {
+        "name": "Sadasivan et al., arXiv 2303.11156",
+        "url": "https://arxiv.org/abs/2303.11156"
+      },
+      "more": {
+        "name": "TechCrunch on YouTube's AI music change",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+      }
+    },
+    {
+      "id": "concept-rule3",
+      "cat": "concept",
+      "label": "Concept",
+      "minutes": 1,
+      "title": "The rule of three: what a perfect streak proves",
+      "dek": "Zero failures in a run of tries doesn't mean a zero failure rate.",
+      "body": [
+        "Back to the robot that made 50 out of 50. Does that mean it never misses? No. A robot that truly misses 5% of the time would still produce a perfect run of 50 about 8% of the time.",
+        "The rule of three gives a quick bound. After n successes and no failures, you can be about 95% confident the true failure rate is below three divided by n. For 50 shots that's 6%. To claim under 1%, you'd need about 300 clean tries.",
+        {
+          "image": {
+            "src": "feed/img/2026-12-08/rule-of-three.svg",
+            "kind": "diagram",
+            "width": 640,
+            "height": 360,
+            "alt": "Curve of the 95% upper bound on the failure rate after n straight successes. It falls steeply: up to 26% after 10, about 6% after 50 and about 1% after 300.",
+            "caption": "The exact 95% bound. Three divided by n is a close shortcut once n is above about 30."
+          }
+        },
+        "It works because the chance of n straight successes is one minus the failure rate, multiplied by itself n times, and that drops to about 5% when the failure rate is close to three divided by n. It's handy for software tests that never fail, a component that hasn't broken yet, or a drug trial with no serious side effects seen."
+      ],
+      "key": "No failures in n tries: the failure rate is probably below three divided by n, not zero.",
+      "source": {
+        "name": "Wikipedia: Rule of three (statistics)",
+        "url": "https://en.wikipedia.org/wiki/Rule_of_three_(statistics)"
+      }
+    },
+    {
+      "id": "es-porpara",
+      "cat": "language",
+      "label": "Spanish",
+      "minutes": 1,
+      "title": "Por or para? Think cause versus goal",
+      "dek": "One simple picture sorts out most cases where both mean 'for'.",
+      "body": [
+        "Both words often translate as 'for', which is why learners mix them up. A useful picture: para looks ahead to a goal or destination, while por looks back at a cause or along a path.",
+        "Para points forward: purpose (estudio para aprender, I study in order to learn), destination (salimos para Madrid), deadline (es para el lunes, it's due Monday) and recipient (un regalo para ti). Por covers what's behind you or along the way: reason (gracias por todo), route (paseamos por el parque, we walked through the park), duration (conduje por dos horas), exchange (lo compré por diez euros) and acting on someone's behalf.",
+        "The classic pair: trabajo para Marisol means she's your employer. Trabajo por Marisol means you're covering her shift."
+      ],
+      "key": "Try it: say three sentences about your day, one with para for a goal and two with por for a reason and a route.",
+      "source": {
+        "name": "SpanishDict: por and para",
+        "url": "https://www.spanishdict.com/guide/quick-tips-for-understanding-por-and-para"
+      }
+    },
+    {
+      "id": "es-posadas",
+      "cat": "language",
+      "label": "Spanish and Mexico",
+      "minutes": 1,
+      "title": "Las Posadas: Mexico's nine nights before Christmas",
+      "dek": "From December 16 to 24, neighbours act out a search for shelter, in song.",
+      "body": [
+        "Each evening from December 16 to 24, a procession carries images of Mary and Joseph, or people dressed as them, to a house. Outside, the group sings to ask for shelter, pedir posada. Inside, the 'innkeepers' sing back that there's no room. At the last house the door opens, everyone is let in, and the party starts.",
+        "The nine nights are often linked to nine months of pregnancy, but the custom goes back to nine special masses before Christmas in colonial Mexico, the misas de aguinaldo. Then comes the piñata: the traditional star has seven points for the seven deadly sins, and breaking it blindfolded stands for faith beating temptation.",
+        "Useful words: villancicos (carols), ponche navideño (a hot fruit punch with cinnamon and sugarcane), aguinaldos (small bags of sweets for guests), tamales and buñuelos."
+      ],
+      "key": "Learn the phrase pedir posada, to ask for shelter for the night, and you understand what the whole celebration acts out.",
+      "source": {
+        "name": "Mexico News Daily: why Mexicans celebrate posadas",
+        "url": "https://mexiconewsdaily.com/culture/primer-why-do-mexicans-celebrate-posadas"
+      },
+      "more": {
+        "name": "Britannica: Las Posadas",
+        "url": "https://www.britannica.com/topic/Las-Posadas"
+      }
+    },
+    {
+      "id": "field-avalanche",
+      "cat": "field",
+      "label": "Outdoors",
+      "minutes": 1,
+      "title": "Read the avalanche bulletin before a winter hike",
+      "dek": "Level 3 of 5 sounds middling. It's where half of avalanche deaths happen.",
+      "body": [
+        "From now until spring, many routes above the treeline can cross avalanche terrain, including popular snowshoe walks in the Bavarian Alps. Europe's warning services all use the same five-level scale: low, moderate, considerable, high and very high.",
+        {
+          "image": {
+            "src": "feed/img/2026-12-08/avalanche-levels.svg",
+            "kind": "diagram",
+            "width": 640,
+            "height": 370,
+            "alt": "Bar chart of the five avalanche danger levels. Level 1 is forecast on about 20% of winter days and linked to 5% of deaths. Level 2: 50% of days, 30% of deaths. Level 3: 30% of days, 50% of deaths. Level 4: a few days, 10% of deaths. Level 5 is very rare.",
+            "caption": "Approximate figures from the European Avalanche Warning Services."
+          }
+        },
+        "The trap is the middle. Moderate is forecast on about half of winter days and considerable on about 30%, yet these two levels account for about 80% of avalanche deaths, half of them at considerable. High and very high are rare, and their danger is hard to miss.",
+        "Read beyond the number. The bulletin names the main avalanche problems, such as new snow, wind slab, buried weak layers, and wet or gliding snow, and which slope directions and heights are most at risk. A level covers a whole region, not your slope, so check the [Bavarian bulletin](https://www.lawinenwarndienst-bayern.de/) the evening before and again in the morning."
+      ],
+      "key": "At considerable, avoid steep slopes on the directions and heights the bulletin names. Off marked trails, carry a beacon, shovel and probe, and train with them.",
+      "source": {
+        "name": "EAWS: avalanche danger scale",
+        "url": "https://www.avalanches.org/avalanche-danger-scale"
+      },
+      "more": {
+        "name": "SLF: what the danger levels mean",
+        "url": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/about-the-avalanche-bulletin/danger-levels/"
+      }
+    },
+    {
+      "id": "camp-winter",
+      "cat": "field",
+      "label": "Camping",
+      "minutes": 1,
+      "title": "Winter camping: insulate from the ground up",
+      "dek": "Frozen ground steals more heat than the air does. And no flames inside the tent.",
+      "body": [
+        "Your sleeping bag gets squashed flat underneath you, so it's the pad that stops the ground draining your heat. Since 2020 makers rate pads with the same ASTM test, so R-values are comparable, and higher is warmer. REI suggests R 4 to 5.4 for nights around minus 7 °C and 5.5 or more near minus 18 °C.",
+        "Insulation layers stacked on top of each other add up. A cheap closed-cell foam mat of about R 2 under an inflatable is the classic winter combination, and it still keeps you off the snow if the inflatable punctures.",
+        "The big safety rule: never use a stove, barbecue or fuel-burning heater inside a tent or closed porch, not even a smouldering barbecue. Carbon monoxide has no smell. Headache, dizziness, nausea and drowsiness can feel like flu. If you suspect it, get everyone into fresh air and call 112."
+      ],
+      "key": "Put a foam mat under your inflatable, and keep every flame outside the tent.",
+      "source": {
+        "name": "REI: how warm is that sleeping pad?",
+        "url": "https://www.rei.com/blog/camp/just-how-warm-is-that-sleeping-pad"
+      },
+      "more": {
+        "name": "CPSC: carbon monoxide and camping equipment",
+        "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Portable-Heaters--Camping-Equipment"
+      }
+    },
+    {
+      "id": "useful-fireworks",
+      "cat": "useful",
+      "label": "Useful human",
+      "minutes": 1,
+      "title": "New Year fireworks in Germany: the rules in brief",
+      "dek": "Three days to buy, two days to fire, and Munich's no-go zones.",
+      "body": [
+        "Under the federal explosives regulation, the [1. SprengV](https://www.gesetze-im-internet.de/sprengv_1/__23.html), ordinary category 2 fireworks such as rockets, batteries and bangers may only be sold to consumers from December 29 to 31. Only people aged 18 or over may set them off, and only on December 31 and January 1. Firing them right next to churches, hospitals, children's homes, care homes or especially flammable buildings is always forbidden.",
+        "Cities add their own zones. Last winter Munich banned everything except sparklers and other small category 1 items in the pedestrian zone from Stachus to Marienplatz and at Viktualienmarkt, from 9 pm to 2 am, and you couldn't even carry fireworks there. Pure bangers were banned all day inside the Mittlerer Ring, and category 2 is banned around Tierpark Hellabrunn. Check [muenchen.de](https://www.muenchen.de/silvester) for this year's rules nearer the date.",
+        "Only buy fireworks with a CE mark followed by a testing body's four-digit number. Unapproved imports are illegal and cause terrible injuries. Never relight a dud: wait, then soak it in water. Launch rockets from a steady tube or bottle and keep people well back. For burns or eye injuries, call 112."
+      ],
+      "key": "Buy from December 29 to 31, fire only on December 31 and January 1, check your city's zones, and never relight a dud.",
+      "source": {
+        "name": "1. SprengV, section 22 (German)",
+        "url": "https://www.gesetze-im-internet.de/sprengv_1/__22.html"
+      },
+      "more": {
+        "name": "Munich: fireworks rules (German)",
+        "url": "https://www.muenchen.de/silvester"
+      }
+    },
+    {
+      "id": "munich-dec",
+      "cat": "concept",
+      "label": "Munich",
+      "minutes": 1,
+      "title": "Munich this December: markets, Krampus and Tollwood",
+      "dek": "Free things worth doing between now and Christmas.",
+      "body": [
+        "The Christkindlmarkt around Marienplatz has 138 stalls and runs until December 24, from 10 am to 9 pm Monday to Saturday and until 8 pm on Sundays. The nativity market at Alter Peter is right next to it. From Sunday to Thursday, Advent music plays from the town hall balcony at a quarter past five.",
+        "On Sunday, December 13, from 3 to 5 pm, about 300 Krampus figures in fur and horns parade from Frauenplatz through the old town, and up to 50,000 people turn out to watch.",
+        "Tollwood's winter festival on the Theresienwiese runs until December 23 and is free to enter, with about 200 craft stalls, organic food and around 70 free concerts. It opens at 2 pm on weekdays and 11 am at weekends. Pink Christmas on Stephansplatz runs until December 20."
+      ],
+      "key": "Try it: catch the Krampus run on Sunday the 13th, and get there early for a spot along the route.",
+      "source": {
+        "name": "muenchen.de: Christkindlmarkt (German)",
+        "url": "https://www.muenchen.de/christkindlmarkt"
+      },
+      "more": {
+        "name": "muenchen.de: Tollwood Winterfestival (German)",
+        "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/tollwood-winterfestival-2026"
+      }
+    },
+    {
+      "id": "skin-acne",
+      "cat": "concept",
+      "label": "Skin care",
+      "minutes": 1,
+      "title": "Acne: what the dermatology guideline recommends",
+      "dek": "The strongest evidence backs two inexpensive ingredients, often used together.",
+      "body": [
+        "The American Academy of Dermatology's 2024 guideline gives its strongest recommendations to benzoyl peroxide and to topical retinoids such as adapalene and tretinoin. Benzoyl peroxide kills acne bacteria; retinoids unclog pores and calm inflammation. Combining treatments that work in different ways is recommended.",
+        "Antibiotics, as creams or tablets, also work, but shouldn't be used on the skin alone. Pairing them with benzoyl peroxide helps prevent resistance, and oral antibiotics should be limited. Azelaic acid suits darker or sensitive skin because it also fades dark marks. Salicylic acid gets only a weak recommendation, and there isn't enough evidence for diets, supplements, lasers or peels.",
+        "Retinoids can sting, dry and peel, more so in winter air. A plain moisturiser helps, and daily sunscreen is wise. Adapalene can be used with benzoyl peroxide, but tretinoin breaks down when they're applied together, as the [AAFP summary](https://www.aafp.org/pubs/afp/issues/2025/1100/practice-guidelines-acne-management.html) notes. For severe or scarring acne, see a dermatologist."
+      ],
+      "key": "The evidence-backed basics: benzoyl peroxide plus a retinoid, a moisturiser for irritation, and a dermatologist if acne scars.",
+      "source": {
+        "name": "American Academy of Dermatology",
+        "url": "https://www.aad.org/news/updated-guidelines-acne-management"
+      },
+      "more": {
+        "name": "AAFP guideline summary",
+        "url": "https://www.aafp.org/pubs/afp/issues/2025/1100/practice-guidelines-acne-management.html"
+      }
+    },
+    {
+      "id": "net-followup",
+      "cat": "concept",
+      "label": "NET research",
+      "minutes": 1,
+      "title": "After pNET surgery: a score for how long to follow up",
+      "dek": "A study of 1,769 patients suggests low-risk patients may need fewer years of scans.",
+      "body": [
+        "After surgery for a pancreatic neuroendocrine tumour, follow-up scans usually continue for about ten years, because these tumours can come back late. A study in JAMA Oncology, announced on November 25, looked at 1,769 patients from five US academic centres. It built a four-factor risk score: male sex, a tumour of 3 cm or more, grade 2 or higher, and tumour cells invading small blood or lymph vessels.",
+        "Among patients still free of disease after five years, recurrence over the next five years was 1.2% in the low-risk group, 11.2% at intermediate risk and 22.9% at high risk. The authors suggest five years of surveillance may be enough for low-risk patients, while higher-risk patients keep the longer schedule.",
+        "On treatment, the French [OCLURANDOM](https://ascopost.com/articles/2026/06-june/lu-177-dotatate-in-metastatic-pancreatic-neuroendocrine-tumors/) phase 2 trial, published this year, found that lutetium-177 dotatate kept 80.5% of patients with advanced pNETs progression-free at 12 months, compared with 41.9% on sunitinib. It wasn't designed as a formal head-to-head comparison, so it supports earlier use rather than proving it."
+      ],
+      "key": "Follow-up is moving towards personal risk. A good question for a NET specialist: which risk group does this patient fall into, and what does that mean for their scan schedule?",
+      "source": {
+        "name": "Cedars-Sinai newsroom",
+        "url": "https://www.cedars-sinai.org/newsroom/study-supports-shorter-pancreatic-neuroendocrine-tumor-follow-up"
+      },
+      "more": {
+        "name": "The ASCO Post: OCLURANDOM",
+        "url": "https://ascopost.com/articles/2026/06-june/lu-177-dotatate-in-metastatic-pancreatic-neuroendocrine-tumors/"
+      }
+    },
+    {
+      "id": "quiz",
+      "cat": "quiz",
+      "label": "Recall",
+      "minutes": 1,
+      "title": "Five quick questions",
+      "dek": "Answer from memory first. That's what makes it stick.",
+      "quiz": [
+        {
+          "q": "How did the attacker get into Pipedream customers' workspaces?",
+          "options": [
+            "A leaked password database",
+            "A flaw in the workspace invitation system",
+            "A phishing email to staff"
+          ],
+          "a": 1,
+          "why": "A separate flaw in workspace invitations let them join some workspaces and copy static API keys."
+        },
+        {
+          "q": "A robot makes 50 shots out of 50. By the rule of three, its true miss rate is probably below…",
+          "options": [
+            "About 6%",
+            "0%",
+            "About 30%"
+          ],
+          "a": 0,
+          "why": "Three divided by 50 is 6%. A perfect streak bounds the failure rate; it doesn't make it zero."
+        },
+        {
+          "q": "If human and AI outputs had a total variation distance of zero, the best detector would score…",
+          "options": [
+            "An AUROC of 1.0",
+            "An AUROC of 0.75",
+            "An AUROC of 0.5, a coin flip"
+          ],
+          "a": 2,
+          "why": "The ceiling is one half plus TV minus half of TV squared, which is 0.5 when TV is zero."
+        },
+        {
+          "q": "Which avalanche danger level accounts for about half of avalanche deaths?",
+          "options": [
+            "Level 5, very high",
+            "Level 3, considerable",
+            "Level 1, low"
+          ],
+          "a": 1,
+          "why": "Considerable is common and sounds moderate, which is exactly why it catches people out."
+        },
+        {
+          "q": "She is your employer. Which word fits: 'Trabajo ___ Marisol'?",
+          "options": [
+            "para",
+            "por",
+            "de"
+          ],
+          "a": 0,
+          "why": "Para points to the recipient. Trabajo por Marisol would mean you're covering for her."
+        }
+      ]
+    }
+  ]
+}

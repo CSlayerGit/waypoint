@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "Stolen keys, perfect shots and nine nights of Posadas",
+    "file": "feed/2026-12-08.json",
+    "lessons": [
+      "Limits of AI detection (total variation)",
+      "Rule of three",
+      "Por vs para",
+      "Las Posadas",
+      "Avalanche danger scale",
+      "Winter sleeping pads (R-value)",
+      "German New Year fireworks rules",
+      "Acne treatment guideline"
+    ],
+    "audio": true
+  },
+  {
     "date": "2026-12-07",
     "title": "Cracked codes, a fallen prize, and how to stay warm",
     "file": "feed/2026-12-07.json",

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Overpass, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="640" height="360" fill="#ffffff"/>
+<text x="24" y="34" font-size="18" font-weight="800" fill="#13242e">Best possible detector vs. how different the two sources are</text>
+<line x1="80" y1="300.0" x2="610" y2="300.0" stroke="#dedfd2"/><text x="70" y="305.0" font-size="14" text-anchor="end" fill="#4a5960">0.5</text>
+<line x1="80" y1="254.0" x2="610" y2="254.0" stroke="#dedfd2"/><text x="70" y="259.0" font-size="14" text-anchor="end" fill="#4a5960">0.6</text>
+<line x1="80" y1="208.0" x2="610" y2="208.0" stroke="#dedfd2"/><text x="70" y="213.0" font-size="14" text-anchor="end" fill="#4a5960">0.7</text>
+<line x1="80" y1="162.0" x2="610" y2="162.0" stroke="#dedfd2"/><text x="70" y="167.0" font-size="14" text-anchor="end" fill="#4a5960">0.8</text>
+<line x1="80" y1="116.0" x2="610" y2="116.0" stroke="#dedfd2"/><text x="70" y="121.0" font-size="14" text-anchor="end" fill="#4a5960">0.9</text>
+<line x1="80" y1="70.0" x2="610" y2="70.0" stroke="#dedfd2"/><text x="70" y="75.0" font-size="14" text-anchor="end" fill="#4a5960">1.0</text>
+<text x="80.0" y="322" font-size="14" text-anchor="middle" fill="#4a5960">0.0</text>
+<text x="186.0" y="322" font-size="14" text-anchor="middle" fill="#4a5960">0.2</text>
+<text x="292.0" y="322" font-size="14" text-anchor="middle" fill="#4a5960">0.4</text>
+<text x="398.0" y="322" font-size="14" text-anchor="middle" fill="#4a5960">0.6</text>
+<text x="504.0" y="322" font-size="14" text-anchor="middle" fill="#4a5960">0.8</text>
+<text x="610.0" y="322" font-size="14" text-anchor="middle" fill="#4a5960">1.0</text>
+<text x="345.0" y="346" font-size="14" text-anchor="middle" fill="#13242e">Total variation distance between human and AI output</text>
+<text x="22" y="185.0" font-size="14" fill="#13242e" transform="rotate(-90 22 185.0)" text-anchor="middle">Max AUROC</text>
+<polyline points="80.0,300.0 85.3,295.4 90.6,290.9 95.9,286.4 101.2,282.0 106.5,277.6 111.8,273.2 117.1,268.9 122.4,264.7 127.7,260.5 133.0,256.3 138.3,252.2 143.6,248.1 148.9,244.1 154.2,240.1 159.5,236.2 164.8,232.3 170.1,228.4 175.4,224.7 180.7,220.9 186.0,217.2 191.3,213.5 196.6,209.9 201.9,206.4 207.2,202.8 212.5,199.4 217.8,195.9 223.1,192.6 228.4,189.2 233.7,185.9 239.0,182.7 244.3,179.5 249.6,176.4 254.9,173.2 260.2,170.2 265.5,167.2 270.8,164.2 276.1,161.3 281.4,158.4 286.7,155.6 292.0,152.8 297.3,150.1 302.6,147.4 307.9,144.7 313.2,142.1 318.5,139.6 323.8,137.1 329.1,134.6 334.4,132.2 339.7,129.8 345.0,127.5 350.3,125.2 355.6,123.0 360.9,120.8 366.2,118.7 371.5,116.6 376.8,114.5 382.1,112.5 387.4,110.6 392.7,108.7 398.0,106.8 403.3,105.0 408.6,103.2 413.9,101.5 419.2,99.8 424.5,98.2 429.8,96.6 435.1,95.0 440.4,93.6 445.7,92.1 451.0,90.7 456.3,89.3 461.6,88.0 466.9,86.8 472.2,85.5 477.5,84.4 482.8,83.2 488.1,82.2 493.4,81.1 498.7,80.1 504.0,79.2 509.3,78.3 514.6,77.5 519.9,76.6 525.2,75.9 530.5,75.2 535.8,74.5 541.1,73.9 546.4,73.3 551.7,72.8 557.0,72.3 562.3,71.9 567.6,71.5 572.9,71.1 578.2,70.8 583.5,70.6 588.8,70.4 594.1,70.2 599.4,70.1 604.7,70.0 610.0,70.0" fill="none" stroke="#c8106f" stroke-width="3"/>
+<circle cx="186.0" cy="217.2" r="6" fill="#13242e"/><text x="198.0" y="239.2" font-size="15" font-weight="700" fill="#13242e">TV 0.2: at best 0.68</text>
+<text x="249.6" y="290.0" font-size="14" fill="#4a5960">0.5 on this axis = coin flip</text>
+</svg>
