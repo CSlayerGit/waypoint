@@ -16,6 +16,26 @@
     "audio": true
   },
   {
+    "date": "2026-11-38",
+    "title": "Extra: plain-text forecasts, fast robots, ojalá",
+    "file": "feed/2026-11-38.json",
+    "lessons": [
+      "Pinball (quantile) loss",
+      "Word error rate / edit distance",
+      "Ojalá + subjunctive",
+      "Día de la Virgen de Guadalupe",
+      "Winter turnaround time",
+      "Tent condensation",
+      "Burns first aid (cooling)",
+      "Verlustbescheinigung (loss certificate)",
+      "Munich snow-clearing duty",
+      "Acne moisturiser in winter",
+      "pNET Ki-67 grading"
+    ],
+    "extra": true,
+    "audio": true
+  },
+  {
     "date": "2026-12-07",
     "title": "Cracked codes, a fallen prize, and how to stay warm",
     "file": "feed/2026-12-07.json",

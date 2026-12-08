@@ -1,0 +1,394 @@
+{
+ "date": "2026-11-38",
+ "title": "Extra: plain-text forecasts, fast robots, ojalá",
+ "cards": [
+  {
+   "id": "x-chronos3",
+   "cat": "news",
+   "label": "AI news",
+   "minutes": 1,
+   "title": "Amazon's Chronos-3 forecasts take hints in plain text",
+   "dek": "Tell the model a holiday or a store opening is coming, and its numbers shift.",
+   "body": [
+    "Amazon has released [Chronos-3](https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language), the newest version of its time-series foundation model: one model pretrained on many series, so it can forecast a new one without retraining. It comes in five sizes, from Tiny to Large, and the Chronos family has passed 1.3 billion downloads on Hugging Face.",
+    "The new trick is steering. You describe an upcoming event in words, such as a public holiday, a new store or a server switchover. A text encoder turns that description into extra tokens placed in front of the numbers, so the forecast can bend around the event instead of just extending the past.",
+    "Amazon says adding text cuts forecast error by about 30 percent on average on its own text benchmark, and that the Large model tops three public leaderboards. These are company-reported results; independent tests will show how well steering copes with messy real-world notes."
+   ],
+   "key": "Forecasting models are starting to read context, not just history, so the words you give them now matter.",
+   "source": {
+    "name": "Amazon Science",
+    "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+   }
+  },
+  {
+   "id": "x-pinball",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "minutes": 1,
+   "title": "Pinball loss: teaching a model its own uncertainty",
+   "dek": "Chronos is scored on quantile loss. A lopsided penalty is what turns a guess into a range.",
+   "body": [
+    "A single-number forecast hides its doubt. Probabilistic models like Chronos predict quantiles instead: levels the outcome should stay below 10, 50 or 90 percent of the time. What makes this learnable is the [quantile loss](https://en.wikipedia.org/wiki/Quantile_regression), nicknamed pinball loss for its tilted V shape.",
+    {
+     "image": {
+      "src": "feed/img/2026-11-38/pinball-loss.svg",
+      "kind": "diagram",
+      "alt": "Two V-shaped loss curves meeting at zero. The median curve is symmetric; the 90 percent quantile curve is shallow when the forecast is too high and nine times steeper when it is too low.",
+      "width": 640,
+      "height": 285,
+      "caption": "The 90% quantile pays nine times more for undershooting than for overshooting."
+     }
+    },
+    "For the 90 percent quantile, a forecast that comes in too low is penalised nine times harder than one that comes in too high. The cheapest strategy is then to aim just high enough that only one outcome in ten lands above your line. Set the weight to one half and both misses cost the same, which gives you the median.",
+    "Because the expected loss is lowest exactly at the true quantile, a model can't game it: the best score goes to the forecaster that reports the uncertainty it actually has. That is why benchmarks average this loss over many quantiles to rank probabilistic forecasters."
+   ],
+   "key": "Want a 90 percent upper bound? Penalise undershooting nine times more than overshooting, and the optimum lands right there.",
+   "source": {
+    "name": "Wikipedia: Quantile regression",
+    "url": "https://en.wikipedia.org/wiki/Quantile_regression"
+   }
+  },
+  {
+   "id": "x-robot-export",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "China will license exports of fast walking robots",
+   "dek": "From 29 December, legged robots above set speed, weight or range limits need a permit.",
+   "body": [
+    "China's commerce ministry and customs agency have added certain legged robots to the dual-use export list in Announcement No. 63, published on 30 November ([English translation](https://chinacountermeasures.com/announcements/mofcom-announcement-2026-63/)). From 29 December, exporters need a licence for any legged robot that meets just one of several thresholds.",
+    "For four-legged machines these include a top speed of 20 kilometres per hour, a range of 15 kilometres, a 60 centimetre jump, a weight of 80 kilograms with battery, radio or satellite links, or working above 55 or below minus 30 degrees Celsius. Wheel-legged robots get higher limits, and powerful joint modules are covered too.",
+    "Robots with one or two legs fall outside the hardware rules, but software and design know-how for all legged robots is controlled, except basic research. [Humanoids Daily reports](https://www.humanoidsdaily.com/news/china-export-controls-legged-robots-unitree), citing Reuters, that Unitree shares fell 8 percent the next day; Citi puts overseas sales at about 40 percent of Unitree's revenue."
+   ],
+   "key": "Fast robot dogs just became dual-use goods: expect export paperwork for quadrupeds, while most humanoids escape the hardware rules.",
+   "source": {
+    "name": "China Countermeasures (MOFCOM Announcement 63, translation)",
+    "url": "https://chinacountermeasures.com/announcements/mofcom-announcement-2026-63/"
+   }
+  },
+  {
+   "id": "x-robot-digit",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "A humanoid joins Air Force aircraft inspections",
+   "dek": "Asylon will add Agility's Digit to its drones and robot dogs at a Georgia air base.",
+   "body": [
+    "Drone company Asylon Robotics has won a US Air Force SBIR Phase II award, worth about 2 million dollars according to the federal award notice, to bring [Agility Robotics' Digit](https://www.agilityrobotics.com/) humanoid into aircraft inspections at the Warner Robins Air Logistics Complex in Georgia.",
+    "Asylon's drones and four-legged robots already work there. Digit is meant to take on the hands-on jobs they can't, coordinated through Asylon's DroneIQ software. Over 18 months the team wants an AI fleet manager that hands out tasks across robot types, so one person can supervise five or more machines.",
+    "The goals are company-stated and ambitious: cut task times by up to half and shrink inspections from days or weeks to hours. No test results have been published yet, so treat this as a funded experiment rather than a proven workflow."
+   ],
+   "key": "Humanoids are entering the military through routine maintenance, and the real target is one supervisor for many robots.",
+   "source": {
+    "name": "The AI Insider",
+    "url": "https://theaiinsider.tech/2026/12/04/asylon-wins-multi-million-dollar-air-force-contract-to-bring-agilitys-humanoid-robot-to-aircraft-inspections/"
+   }
+  },
+  {
+   "id": "x-oss-magnitude",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "minutes": 1,
+   "title": "Magnitude: big open models on the PC you already own",
+   "dek": "An inference engine that spreads mixture-of-experts models across GPU, RAM and SSD.",
+   "image": {
+    "src": "https://raw.githubusercontent.com/magnitudedev/magnitude/HEAD/assets/benchmarks/machines-light.svg",
+    "alt": "Magnitude's benchmark chart comparing decoding speed in tokens per second for several open models on different Macs and PCs.",
+    "width": 1200,
+    "height": 380,
+    "credit": "Magnitude",
+    "creditUrl": "https://github.com/magnitudedev/magnitude",
+    "license": "Apache-2.0"
+   },
+   "body": [
+    "[Magnitude](https://github.com/magnitudedev/magnitude) is trending on GitHub. It targets very sparse mixture-of-experts models, where only about 5 percent of the weights work on each token. Shared layers and popular experts sit in GPU memory, the next tier waits in system RAM, and the rest streams from your SSD, fetched ahead of time before the GPU needs it.",
+    "It also pairs each model with a speculative-decoding drafter and tunes its kernels for your exact chip on download. It runs on Apple Silicon, NVIDIA, AMD, Intel or plain CPU, on macOS, Linux and Windows, loads GGUF models from Hugging Face and offers an OpenAI-compatible API, so coding agents can plug straight in.",
+    "To try it, install the desktop app or the command-line version from the README, then pick a model. The project's own benchmarks claim about 75 tokens per second for a 35-billion-parameter model on a Mac mini M5 Pro; its claim of over twice Ollama's speed is self-reported. Licence: Apache 2.0.",
+    "Also trending: [omlx](https://github.com/jundot/omlx), a model server for Apple Silicon, and [Chrome DevTools for coding agents](https://github.com/ChromeDevTools/chrome-devtools-mcp)."
+   ],
+   "key": "Try it: run a mixture-of-experts model that wouldn't normally fit your GPU, and watch how much the SSD tier slows it down.",
+   "source": {
+    "name": "GitHub: magnitudedev/magnitude",
+    "url": "https://github.com/magnitudedev/magnitude"
+   }
+  },
+  {
+   "id": "x-wer",
+   "cat": "concept",
+   "label": "Concept",
+   "minutes": 1,
+   "title": "Word error rate: how speech recognition is scored",
+   "dek": "Cohere just shipped Transcribe 2. Its headline metric is an edit distance in disguise.",
+   "body": [
+    "This week Cohere released [Transcribe 2](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/), an open speech-recognition model with 2 billion parameters, plus a 450-million-parameter Nano version for everyday devices. Cohere says it ranks first among open models on Hugging Face's OpenASR leaderboard, which is scored on word error rate.",
+    {
+     "image": {
+      "src": "feed/img/2026-11-38/wer-alignment.svg",
+      "kind": "diagram",
+      "alt": "Alignment of the spoken sentence please turn the oven off with the transcript please turn open off now, marking one deleted word, one substituted word and one inserted word, giving a word error rate of 3 out of 5, or 60 percent.",
+      "width": 640,
+      "height": 260,
+      "caption": "Three fixes needed for five spoken words: a word error rate of 60%."
+     }
+    },
+    "Word error rate lines up what was said with what the model wrote, then counts the fewest fixes needed: substitutions, deletions and insertions. Divide by the number of words actually said. Finding that cheapest alignment is the classic [Levenshtein edit distance](https://en.wikipedia.org/wiki/Levenshtein_distance), solved by dynamic programming over words instead of letters.",
+    "Two quirks matter. Because insertions count, the rate can go above 100 percent. And every word weighs the same, so dropping not costs as much as dropping um, even though one flips the meaning."
+   ],
+   "key": "When a model brags about word error rate, ask which test set it used and whether casing and punctuation were stripped first.",
+   "source": {
+    "name": "Wikipedia: Word error rate",
+    "url": "https://en.wikipedia.org/wiki/Word_error_rate"
+   }
+  },
+  {
+   "id": "x-es-ojala",
+   "cat": "language",
+   "label": "Spanish",
+   "minutes": 1,
+   "title": "Ojalá: one word, three kinds of wishing",
+   "dek": "An Arabic loanword that always takes the subjunctive, and the tense sets how hopeful you are.",
+   "body": [
+    "Ojalá came into Spanish from Andalusian Arabic, from a phrase usually glossed as if God wills. Most speakers now use it with no religious sense at all, simply to mean I really hope. It carries an accent on the final a, and it is [always followed by a subjunctive](https://www.udep.edu.pe/castellanoactual/ojala/).",
+    "The tense tells your listener how likely you think the wish is. Present subjunctive is a real hope: ojalá llueva mañana, I hope it rains tomorrow. Imperfect subjunctive is a long shot or contrary to fact: ojalá lloviera, if only it would rain. Pluperfect is regret about the past: ojalá hubiera llovido, if only it had rained.",
+    "You will also hear ojalá que, which is correct too. But don't stack it with Dios quiera, since ojalá already carries that meaning."
+   ],
+   "key": "Try it: say one hope for this week with ojalá and the present subjunctive, then make it wistful with the imperfect.",
+   "source": {
+    "name": "Castellano Actual, Universidad de Piura",
+    "url": "https://www.udep.edu.pe/castellanoactual/ojala/"
+   }
+  },
+  {
+   "id": "x-es-guadalupe",
+   "cat": "language",
+   "label": "Spanish and Mexico",
+   "minutes": 1,
+   "title": "12 December: Mexico's biggest pilgrimage",
+   "dek": "Millions walk to the Basilica of Guadalupe and sing Las Mañanitas at midnight.",
+   "body": [
+    "On 12 December Mexico celebrates the Día de la Virgen de Guadalupe, its patron saint. Church tradition holds that in December 1531 the Virgin appeared four times to Juan Diego, an Indigenous convert, on the hill of Tepeyac, and that her image was left on his cloak. That cloak hangs in the Basilica in northern Mexico City.",
+    "The scale is enormous. Authorities counted a record [12.8 million pilgrims](https://politica.expansion.mx/cdmx/2025/12/13/peregrinos-rompen-record-12-8-millones-han-llegado-a-la-basilica-autoridades-reportan-saldo-blanco) by the evening of 12 December last year, using camera counters along the main avenue. Some walk for days, carrying roses and images of the Virgin.",
+    "The night of the 11th becomes a vigil with mariachi, dances and prayers, and at midnight the crowd sings Las Mañanitas, the traditional birthday song, to the Virgin. Useful words: peregrino, pilgrim; peregrinación, pilgrimage; and veladora, the tall devotional candle you will see everywhere."
+   ],
+   "key": "Remember the pair: a vigil on the 11th, the feast on the 12th, and Las Mañanitas at midnight in between.",
+   "source": {
+    "name": "Mexico News Daily",
+    "url": "https://mexiconewsdaily.com/culture/the-virgin-of-guadalupe-on-her-day/"
+   }
+  },
+  {
+   "id": "x-field-daylight",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Short days: set a turnaround time before you start",
+   "dek": "Munich gets about 8 hours 40 minutes of daylight now. Plan the hike backwards from sunset.",
+   "body": [
+    "Around Munich the sun now rises at about 7:45 and sets at about 4:25 in the afternoon, and real darkness follows about 35 minutes later, [according to this year's tables](https://sunrisesunset.io/de/bavaria/munich/2026/). The earliest sunset falls on 11 December and the shortest day on the 21st. In a deep valley or on a north-facing slope, shade comes much sooner.",
+    {
+     "image": {
+      "src": "feed/img/2026-11-38/winter-daylight.svg",
+      "kind": "diagram",
+      "alt": "Timeline of 8 December in Munich from 6 in the morning to 7 in the evening, showing sunrise at 7:45, sunset at 16:25 and darkness at 17:01, with a hike from 8:30, a turnaround at 13:25 and a return by 15:55.",
+      "width": 640,
+      "height": 240,
+      "caption": "Work back from sunset: return 30 minutes early, then subtract the walk back."
+     }
+    },
+    "Work backwards. Choose when you want to be back at the car, ideally 30 minutes before sunset. Estimate the walk back, which on snow or icy paths can take longer than you expect. Subtract it, and that is your turnaround time: when the clock hits it, you turn, summit or not.",
+    "Pack a headlamp with fresh batteries anyway, keep your phone in an inner pocket so the cold doesn't drain it, and tell someone your route and when you'll be back."
+   ],
+   "key": "Try it: before your next winter hike, set a phone alarm for your turnaround time.",
+   "source": {
+    "name": "sunrisesunset.io: Munich 2026",
+    "url": "https://sunrisesunset.io/de/bavaria/munich/2026/"
+   }
+  },
+  {
+   "id": "x-camp-condensation",
+   "cat": "field",
+   "label": "Camping",
+   "minutes": 1,
+   "title": "Why your winter tent gets wet inside, and the fix",
+   "dek": "Your own breath is the main culprit. Airflow, not sealing up, keeps your gear dry.",
+   "body": [
+    "On a cold night, warm humid air inside the tent meets the chilly fly, and its moisture condenses there as droplets or frost. Much of that water is yours: a sleeper can breathe out around a litre overnight, according to [Section Hiker](https://sectionhiker.com/how-to-prevent-tent-condensation-in-winter/). Wet clothes and snowy boots add more.",
+    "The fix feels backwards in winter: [ventilate early and fully](https://www.rei.com/learn/expert-advice/how-to-prevent-condensation-in-a-tent.html). Open every vent, roll back the door panels unless it is snowing or raining, pitch the fly taut so air flows between the layers, and face the door into a gentle breeze. Pitching under trees helps too, because the air there tends to be a little warmer.",
+    "Keep moisture out: brush off snow before you crawl in, leave wet gear in the vestibule, and keep your face outside the sleeping bag so your breath doesn't soak the insulation. Never cook or melt snow inside; it fills the tent with steam and risks carbon monoxide."
+   ],
+   "key": "Sealing the tent makes it wetter, not warmer: open the vents and keep your nose outside the bag.",
+   "source": {
+    "name": "REI Expert Advice",
+    "url": "https://www.rei.com/learn/expert-advice/how-to-prevent-condensation-in-a-tent.html"
+   }
+  },
+  {
+   "id": "x-useful-burns",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1,
+   "title": "Burns: cool under running water for 20 minutes",
+   "dek": "Advent candles, ovens and hot drinks peak in December. Here is the first aid that helps.",
+   "body": [
+    "Cool the burn under cold running water straight away, and keep going for at least 20 minutes, as the [British Red Cross](https://www.redcross.org.uk/first-aid/learn-first-aid/burns) advises. The international resuscitation committee ILCOR, in a [draft review](https://costr.ilcor.org/document/duration-of-cooling-with-water-for-thermal-burns-as-a-first-aid-intervention-fa-770-systematic-review), strongly recommends immediate cooling with running water, while noting the evidence for any exact duration is weak.",
+    "Take off clothing and jewellery near the burn, but nothing stuck to it. Then cover it loosely with cling film or a clean plastic bag, which won't stick. Skip ice, butter, toothpaste and creams; fats hold the heat in. Don't put a small child under a cold shower or into a cold bath, because cooling the whole body can cause hypothermia.",
+    "Call 112 if the burn is large or deep, on the face, hands, feet or genitals, caused by electricity or chemicals, or if you're unsure. Always have a baby's or child's burn checked, after cooling it first. A first-aid course, like those run by the German Red Cross, lets you practise this."
+   ],
+   "key": "Cool, cover, call: 20 minutes of running water first, cling film second, 112 when in doubt.",
+   "source": {
+    "name": "British Red Cross",
+    "url": "https://www.redcross.org.uk/first-aid/learn-first-aid/burns"
+   }
+  },
+  {
+   "id": "x-money-loss",
+   "cat": "useful",
+   "label": "Money",
+   "minutes": 1,
+   "title": "Two brokers? Request a loss certificate by 15 December",
+   "dek": "German banks only offset your losses in-house. One form lets you use them across banks.",
+   "body": [
+    "In Germany, investment income is taxed at a flat 25 percent plus solidarity surcharge, and church tax if you pay it. The first 1,000 euros a year are tax-free, or 2,000 for a married couple filing jointly, through the [Sparer-Pauschbetrag](https://www.finanztip.de/sparerpauschbetrag/). You share that allowance between banks with exemption orders, called Freistellungsaufträge.",
+    "Each bank, though, only nets your losses against gains at that same bank. If you lost money on shares at one broker and made a gain at another, the second still withholds tax. The fix is a Verlustbescheinigung, a loss certificate from the bank holding the losses, which you then claim in your tax return on the capital income form, Anlage KAP.",
+    "The request must reach that bank [by 15 December](https://www.lohnsteuer-kompakt.de/steuerwissen/verlustbescheinigung-2026-bis-15-dezember-beantragen), and it can't be withdrawn. Miss the date and nothing is lost: the bank carries the losses into next year. Note that share losses only offset share gains. This is general information, not tax advice."
+   ],
+   "key": "Try it: check each broker's loss balance this week, and if one shows losses while another shows gains, request the certificate before the 15th.",
+   "source": {
+    "name": "Lohnsteuer kompakt",
+    "url": "https://www.lohnsteuer-kompakt.de/steuerwissen/verlustbescheinigung-2026-bis-15-dezember-beantragen"
+   }
+  },
+  {
+   "id": "x-law-snow",
+   "cat": "concept",
+   "label": "Bavarian law",
+   "minutes": 1,
+   "title": "Snow on the pavement: Munich's clearing rules",
+   "dek": "Outside the Mittlerer Ring, the pavement in front of a building is the owner's job.",
+   "body": [
+    "Inside the Mittlerer Ring and central Pasing, the city's winter service clears and grits the footpaths. Everywhere else in Munich, [the property owner](https://stadt.muenchen.de/service/info/tiefbau/1072687/) must do it for the pavement in front of the building. Owners can pass the duty to a caretaker service or to tenants, but only through the lease, a signed addendum or house rules that form part of it. A rota pinned up in the stairwell isn't enough.",
+    "The rules come from a city ordinance under Bavaria's road law. On weekdays the path must be clear of snow and ice by 7 in the morning, on Sundays and public holidays by 8, and you repeat it as often as needed until 8 in the evening. A strip about 1 to 1.2 metres wide is enough.",
+    "Use sand or grit: road salt is banned on Munich footpaths for environmental reasons. If someone slips where nobody cleared, the person responsible can be held liable, though careless pedestrians may have to carry the damage themselves."
+   ],
+   "key": "Check your lease for a winter-service clause now, before the first heavy snowfall settles the question for you.",
+   "source": {
+    "name": "City of Munich: snow-clearing info sheet",
+    "url": "https://stadt.muenchen.de/dam/Home/Stadtverwaltung/Sozialreferat/wohnungsamt/Mietberatung/LHM-Infoblatt-Schneeraeumen.pdf"
+   }
+  },
+  {
+   "id": "x-munich-skate",
+   "cat": "concept",
+   "label": "Munich",
+   "minutes": 1,
+   "title": "Ice skating in Munich: two rinks to try",
+   "dek": "A city-centre rink at Stachus and a big outdoor stadium in Bogenhausen.",
+   "body": [
+    "The [Münchner Eiszauber](https://www.muenchen.de/en/sights/munich-eiszauber-ice-skating-stachus) turns Karlsplatz, better known as Stachus, into a 750 square metre rink each winter, usually from late November. You can rent skates, and helmets for beginners, and there are evening ice parties with mulled wine on the side. Entry is sold in time slots, so check current prices before you go.",
+    "For longer sessions, the city utility's [Prinzregentenstadion](https://www.swm.de/baeder/eislaufen) is a large outdoor rink. A day ticket costs 7 euros 20, an evening ticket from 8 pm on Fridays to Sundays 5 euros 60, and a family ticket 20 euros 50. Outside school holidays it's open to the public on Tuesdays, Wednesdays and Friday to Sunday.",
+    "Sunday mornings bring a free ice-dance session, and you can rent lanes for Eisstockschießen, Bavaria's answer to curling. On Christmas Eve and New Year's Eve the rink closes at 2 in the afternoon."
+   ],
+   "key": "Try it: go to Prinzregentenstadion on a Friday after 8 pm for the cheaper evening ticket.",
+   "source": {
+    "name": "SWM: Eislaufen",
+    "url": "https://www.swm.de/baeder/eislaufen"
+   }
+  },
+  {
+   "id": "x-skin-winter",
+   "cat": "concept",
+   "label": "Skin care",
+   "minutes": 1,
+   "title": "Acne in winter: keep treating, keep the skin calm",
+   "dek": "Cold air and acne medicines both dry the skin. The right moisturiser helps you stick with them.",
+   "body": [
+    "Many acne treatments dry and irritate the skin, including benzoyl peroxide, salicylic acid, retinoids such as adapalene and tretinoin, and isotretinoin. Winter air makes that worse. The [American Academy of Dermatology](https://www.aad.org/public/diseases/acne/skin-care/moisturizer) says a daily moisturiser helps people tolerate these medicines; in the studies it cites, most people saw fewer spots within four to eight weeks of medicine, cleanser and moisturiser together.",
+    "Pick a product labelled oil-free, non-comedogenic or won't clog pores, and put it on right after washing while the skin is still slightly damp. For cold weather, [dermatologists also suggest](https://aad.org/news/cold-weather-and-your-skin) warm rather than hot showers, creams instead of thin lotions, and fragrance-free products.",
+    "If your skin stings or peels, don't just quit. Ask your dermatologist whether to use the product less often or switch strength."
+   ],
+   "key": "A non-comedogenic moisturiser on damp skin isn't the enemy of acne treatment; it's what lets you keep going.",
+   "source": {
+    "name": "American Academy of Dermatology",
+    "url": "https://www.aad.org/public/diseases/acne/skin-care/moisturizer"
+   }
+  },
+  {
+   "id": "x-net-grade",
+   "cat": "concept",
+   "label": "NET basics",
+   "minutes": 1,
+   "title": "pNET grading: what the Ki-67 number means",
+   "dek": "One stain, counted in the busiest part of the tumour, sorts pancreatic NETs into grades.",
+   "body": [
+    "Pancreatic neuroendocrine tumours are graded by how fast their cells divide. Pathologists stain the tissue for Ki-67, a protein found only in dividing cells, find the hot spot where staining is densest, and count at least 500 cells there. The share that stains positive is the Ki-67 index.",
+    "Under the WHO scheme, a Ki-67 below 3 percent is grade 1, 3 to 20 percent is grade 2, and above 20 percent is grade 3. A mitotic count is used alongside, and if the two disagree the higher grade applies. Grade 3 tumours that still look well organised are NETs; poorly differentiated ones are a different disease, neuroendocrine carcinoma, with [different genetics and treatment](https://pmc.ncbi.nlm.nih.gov/articles/PMC7141760).",
+    "Grade guides care: lower grades are often watched or treated with somatostatin analogues, grade 3 more often with chemotherapy. Grading isn't perfectly precise; in one [institutional study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9523719), 12 to 26 percent of grade 1 and 2 cases were reclassified on review. Your own pathology report and care team are the authority for your situation."
+   ],
+   "key": "In a pNET pathology report, look for three things: the Ki-67 percentage, the mitotic count and the differentiation.",
+   "source": {
+    "name": "Archives of Pathology & Laboratory Medicine review (Fang and Shi)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7141760"
+   }
+  },
+  {
+   "id": "x-quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Extra recall: five quick questions",
+   "dek": "Lock in the Extra edition.",
+   "quiz": [
+    {
+     "q": "How do you steer a Chronos-3 forecast?",
+     "options": [
+      "Add a written description of an upcoming event",
+      "Retrain the model on each new series",
+      "Increase the number of forecast steps"
+     ],
+     "a": 0,
+     "why": "A text encoder turns your description into extra tokens placed in front of the numbers."
+    },
+    {
+     "q": "For the 90 percent quantile, pinball loss punishes a forecast that is too low…",
+     "options": [
+      "Exactly as much as one that is too high",
+      "Nine times more than one that is too high",
+      "Not at all"
+     ],
+     "a": 1,
+     "why": "The 0.9 against 0.1 weighting pushes the optimum to where only one outcome in ten lands above."
+    },
+    {
+     "q": "Five words were said; the transcript has one substitution, one deletion and one insertion. What is the word error rate?",
+     "options": [
+      "40 percent",
+      "20 percent",
+      "60 percent"
+     ],
+     "a": 2,
+     "why": "Three fixes divided by five spoken words is 60 percent."
+    },
+    {
+     "q": "Which sentence expresses regret about the past?",
+     "options": [
+      "Ojalá hubiera llovido",
+      "Ojalá llueva mañana",
+      "Ojalá lloviera"
+     ],
+     "a": 0,
+     "why": "The pluperfect subjunctive after ojalá wishes the past had been different."
+    },
+    {
+     "q": "Outside Munich's Mittlerer Ring, by when must the pavement be cleared on a weekday?",
+     "options": [
+      "9 in the morning",
+      "8 in the morning",
+      "7 in the morning"
+     ],
+     "a": 2,
+     "why": "7 on weekdays, 8 on Sundays and public holidays, repeated as needed until 8 in the evening."
+    }
+   ]
+  }
+ ]
+}
