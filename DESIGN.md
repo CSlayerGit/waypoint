@@ -92,3 +92,10 @@ Accent colour goes on actions, progress and the route, never on plain surfaces.
 - The app streams them from raw.githubusercontent.com: play/pause, seek, speed, next stop, auto-advance, the paragraph
   being read highlighted (tap a paragraph to jump to it), and lock-screen controls through the Media Session API.
 - An edition without audio, or a file that fails to load, falls back to the device's built-in voice.
+
+## Offline
+
+- `sw.js` precaches the app and serves editions, images, fonts and audio from the device when there's no connection.
+- On each open (unless turned off in Settings → Offline, or Data Saver is on) the app saves the newest 30 editions with their
+  images, and the audio for the newest 7. Older audio is pruned. Saved audio is served with byte ranges so seeking works offline.
+- The app asks the browser for persistent storage. Progress is kept locally and syncs when the connection returns.

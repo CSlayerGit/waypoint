@@ -78,10 +78,11 @@ button{cursor:pointer}
 .mark{display:inline-flex;align-items:center;gap:10px;font:800 var(--s3)/1 var(--ui);color:var(--ink);text-decoration:none;min-height:44px}
 .mark svg{width:26px;height:26px}
 .hdr{display:inline-flex;align-items:center;gap:2px}
+.offpill{font:600 var(--s1)/1 var(--ui);color:var(--ink2);border:1.5px solid var(--rule);border-radius:999px;padding:6px 10px;margin-right:4px}
 </style>
 <header class="wrap bar">
   <a class="mark" href="#" id="home" aria-label="Waypoint, today's edition"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--water)"/><path d="M6 23 L13 15 L19 19 L26 9" fill="none" stroke="var(--route)" stroke-width="2.6" stroke-dasharray="3.2 2.6" stroke-linecap="round"/><circle cx="6" cy="23" r="2.6" fill="var(--route)"/><path d="M26 9V3.5l5 2-5 2" fill="var(--route)"/></svg>Waypoint</a>
-  <span class="hdr"><a class="btn quiet" href="#library" id="libLink">Library</a><button class="btn quiet icon" id="openSettings" aria-label="Settings"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.50 4.75 L10.77 2.28 L13.23 2.28 L13.50 4.75 L16.06 5.82 L18.01 4.26 L19.74 5.99 L18.18 7.94 L19.25 10.50 L21.72 10.77 L21.72 13.23 L19.25 13.50 L18.18 16.06 L19.74 18.01 L18.01 19.74 L16.06 18.18 L13.50 19.25 L13.23 21.72 L10.77 21.72 L10.50 19.25 L7.94 18.18 L5.99 19.74 L4.26 18.01 L5.82 16.06 L4.75 13.50 L2.28 13.23 L2.28 10.77 L4.75 10.50 L5.82 7.94 L4.26 5.99 L5.99 4.26 L7.94 5.82Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button></span>
+  <span class="hdr"><span class="offpill" id="offpill" hidden>Offline</span><a class="btn quiet" href="#library" id="libLink">Library</a><button class="btn quiet icon" id="openSettings" aria-label="Settings"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.92 5.11 L10.26 2.35 L13.74 2.35 L14.08 5.11 L16.93 6.75 L19.49 5.67 L21.22 8.68 L19.01 10.36 L19.01 13.64 L21.22 15.32 L19.49 18.33 L16.93 17.25 L14.08 18.89 L13.74 21.65 L10.26 21.65 L9.92 18.89 L7.07 17.25 L4.51 18.33 L2.78 15.32 L4.99 13.64 L4.99 10.36 L2.78 8.68 L4.51 5.67 L7.07 6.75Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button></span>
 </header>
 
 <!-- ================= TODAY ================= -->
@@ -259,7 +260,8 @@ dialog[open]{animation:up .22s ease-out}
 .dlg small{display:block;font-size:var(--s1);line-height:1.45;color:var(--ink2);margin-top:6px}
 .msg{font:600 var(--s2)/1.45 var(--ui);margin-top:12px;min-height:1.45em}
 .msg.bad{color:var(--route)}.msg.good{color:var(--forest)}
-.setrows{margin-top:12px}.st{display:block;font:700 var(--s3)/1.3 var(--ui)}
+.setrows{margin-top:12px}
+.sw{display:flex;align-items:center;gap:8px;margin-top:6px;font:400 var(--s2)/1.3 var(--ui);min-height:36px;cursor:pointer}.sw input{width:20px;height:20px;accent-color:var(--route);margin:0}.st{display:block;font:700 var(--s3)/1.3 var(--ui)}
 .irows{list-style:none;margin:8px 0 0;padding:0;border-top:1.5px solid var(--rule)}
 .irows li{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:8px;padding:8px 0;border-bottom:1.5px solid var(--rule)}
 .iname{font:600 var(--s2)/1.3 var(--ui)}
@@ -287,6 +289,7 @@ details a{color:var(--ink)}
     <ul class="rows setrows">
       <li><span class="grow"><span class="st">Interests</span><span class="m" id="intsum"></span></span><button type="button" class="btn" id="openInts">Edit</button></li>
       <li><span class="grow"><span class="st">Sync</span><span class="m" id="syncsum"></span></span><button type="button" class="btn" id="openSync">Set up</button></li>
+      <li><span class="grow"><span class="st">Offline</span><span class="m num" id="offsum">Checking…</span><label class="sw"><input type="checkbox" id="autodl"> <span>Download new editions automatically</span></label></span><button type="button" class="btn" id="dlnow">Download</button></li>
     </ul>
     <div class="foot"><button class="btn solid" value="close">Done</button></div>
   </form>
@@ -436,7 +439,7 @@ function renderInts(){const p=prefs();
   $('#intmsg').className='msg';$('#intmsg').textContent=cfg.token?'Saved. Tomorrow\'s edition will follow these.':'Saved on this device. Turn on Sync so the morning update can read them.'}
 const dInts=$('#dInts');
 const dSet=$('#dSet');
-$('#openSettings').onclick=()=>{intSummary();setSync(syncState);dSet.showModal()};
+$('#openSettings').onclick=()=>{intSummary();setSync(syncState);offSummary();dSet.showModal()};
 dSet.addEventListener('click',e=>{if(e.target===dSet)dSet.close()});
 $('#openInts').onclick=()=>{dSet.close();renderInts();dInts.showModal()};
 dInts.addEventListener('click',e=>{if(e.target===dInts){dInts.close();return}
@@ -611,6 +614,51 @@ if('mediaSession' in navigator){const ms=navigator.mediaSession,h=(a,f)=>{try{ms
 document.addEventListener('keydown',e=>{if(e.key===' '&&P.on&&!e.target.closest('input,textarea,button,a,dialog')){e.preventDefault();togglePause()}});
 $('#playall').hidden=false;
 
+
+/* ---------- offline: keep editions, images and audio on this device ---------- */
+const hasCache='caches' in window;const KEEP_AUDIO=7,KEEP_EDS=30;
+let offMeta=ls.get('offline',{}),offBusy=false;
+const abs=u=>new URL(u,location.href).href.split('?')[0];
+async function cachePut(cacheName,url){const key=abs(url);const c=await caches.open(cacheName);if(await c.match(key))return true;
+  let r=null;try{r=await fetch(url,{mode:'cors',cache:'no-store'})}catch(e){}
+  if(!r||!r.ok){try{r=await fetch(url,{mode:'no-cors'})}catch(e){return false}}
+  if(!(r.ok||r.type==='opaque'))return false;await c.put(key,r);return true}
+async function editionJSON(entry){const hit=await caches.match(abs(entry.file),{ignoreSearch:true});if(hit)return hit.json();const r=await fetch(entry.file);return r.json()}
+async function downloadEdition(entry,withAudio,report){
+  if(!(await cachePut('wp-data',entry.file)))throw new Error('feed');
+  const e=await editionJSON(entry),imgs=[];
+  for(const c of e.cards||[]){if(c.image&&imgSrc(c.image.src))imgs.push(c.image.src);for(const b of c.body||[])if(b&&b.image&&imgSrc(b.image.src))imgs.push(b.image.src)}
+  for(const src of imgs)await cachePut('wp-data',src);
+  let audioOk=false;
+  if(withAudio&&entry.audio){const mu=AUDIO_BASE+entry.date+'/manifest.json';
+    if(await cachePut('wp-data',mu)){const m=await (await caches.match(abs(mu))).json();const files=Object.values(m.cards||{});let n=0;audioOk=true;
+      for(const f of files){report&&report(`Saving audio ${++n} of ${files.length}`);if(!(await cachePut('wp-audio',AUDIO_BASE+entry.date+'/'+f.file)))audioOk=false}}}
+  offMeta[entry.date]={t:Date.now(),audio:audioOk};ls.set('offline',offMeta)}
+async function downloadRecent(manual){
+  if(!hasCache||offBusy)return;if(!navigator.onLine){if(manual)toast('You\'re offline. Connect to download editions.');return}
+  offBusy=true;const btn=$('#dlnow');btn.disabled=true;
+  try{try{if(navigator.storage&&navigator.storage.persist)await navigator.storage.persist()}catch(e){}
+    await cachePut('wp-data','feed/editions.json');
+    const recent=editions.slice(0,KEEP_EDS);let done=0;
+    for(const [i,entry] of recent.entries()){const wantAudio=i<KEEP_AUDIO,meta=offMeta[entry.date];
+      if(meta&&(!wantAudio||meta.audio||!entry.audio))continue;
+      const label=fShort.format(asDate(entry.date));
+      await downloadEdition(entry,wantAudio,msg=>$('#offsum').textContent=`${label}: ${msg}…`).catch(()=>{});done++}
+    // keep audio only for the newest editions
+    const keep=new Set(editions.slice(0,KEEP_AUDIO).map(e=>e.date)),ac=await caches.open('wp-audio');
+    for(const req of await ac.keys()){const m=req.url.match(/\/audio\/audio\/(\d{4}-\d{2}-\d{2})\//);if(m&&!keep.has(m[1])){await ac.delete(req);if(offMeta[m[1]])offMeta[m[1]].audio=false}}
+    ls.set('offline',offMeta);if(manual)toast(done?'Saved for offline use':'Everything is already saved')}
+  finally{offBusy=false;btn.disabled=false;offSummary();if(view==='library')renderLib()}}
+async function offSummary(){if(!hasCache){$('#offsum').textContent='This browser can\'t save editions offline.';$('#dlnow').hidden=true;return}
+  const saved=editions.filter(e=>offMeta[e.date]),withA=saved.filter(e=>offMeta[e.date].audio).length;
+  let size='';try{const est=await navigator.storage.estimate();if(est&&est.usage)size=`, ${(est.usage/1048576).toFixed(0)} MB used`}catch(e){}
+  $('#offsum').textContent=saved.length?`${saved.length} edition${saved.length===1?'':'s'} saved on this device, ${withA} with audio${size}.`:'Nothing saved yet.';
+  $('#autodl').checked=ls.get('autodl',true)}
+$('#dlnow').onclick=()=>downloadRecent(true);
+$('#autodl').addEventListener('change',e=>{ls.set('autodl',e.target.checked);if(e.target.checked)downloadRecent(false)});
+function netState(){$('#offpill').hidden=navigator.onLine}
+addEventListener('online',()=>{netState();if(ls.get('autodl',true))downloadRecent(false)});addEventListener('offline',netState);netState();
+
 /* ---------- library ---------- */
 function renderLib(){
   const sv=Object.values(state.saved).filter(s=>!s.del).sort((a,b)=>b.t-a.t);
@@ -620,7 +668,7 @@ function renderLib(){
       return `<li><span class="grow"><a class="q" href="#${esc(s.date)}-saved-${esc(s.id)}~${+s.l}"><q>${txt(ex)}</q><span class="m">From ${txt(s.title)}, ${when}</span></a></span><button class="btn quiet" data-unsave="${esc(key)}" aria-label="Remove this paragraph from saved">Remove</button></li>`}
     return `<li><span class="grow"><a class="t" href="#${esc(s.date)}-saved-${esc(s.id)}">${txt(s.title)}</a><span class="m">${txt(s.label)}, ${when}</span></span><button class="btn quiet" data-unsave="${esc(key)}" aria-label="Remove ${esc(s.title)} from saved">Remove</button></li>`}).join(''):'<li><p class="empty">Nothing saved yet. Tap the bookmark on a card, or next to any paragraph, to keep it here.</p></li>';
   $('#eds').innerHTML=editions.length?editions.map(e=>{const n=e.count||null;return `<li><span class="grow"><a class="t" href="#${esc(e.date)}-1">${txt(e.title)}</a><span class="m num" data-edm="${esc(e.date)}">${esc(fShort.format(asDate(e.date)))}</span></span></li>`}).join(''):'<li><p class="empty">No editions yet.</p></li>';
-  for(const e of editions){const el=document.querySelector(`[data-edm="${CSS.escape(e.date)}"]`);if(!el)continue;const rc=Object.keys(state.read).filter(k=>k.startsWith(e.date+'|')&&state.read[k]>0).length;el.textContent=`${fShort.format(asDate(e.date))}${rc?`, ${rc} read`:''}`}
+  for(const e of editions){const el=document.querySelector(`[data-edm="${CSS.escape(e.date)}"]`);if(!el)continue;const rc=Object.keys(state.read).filter(k=>k.startsWith(e.date+'|')&&state.read[k]>0).length;el.textContent=`${fShort.format(asDate(e.date))}${rc?`, ${rc} read`:''}${offMeta[e.date]?(offMeta[e.date].audio?', saved offline with audio':', saved offline'):(navigator.onLine?'':', needs internet')}`}
   intSummary();setSync(cfg.token?(syncState==='off'?'ok':syncState):'off')}
 $('#saved').addEventListener('click',e=>{const b=e.target.closest('[data-unsave]');if(!b)return;const k=b.dataset.unsave,s=state.saved[k];if(!s)return;
   state.saved[k]={...s,t:Date.now(),del:true};commit();renderLib();toast('Removed from saved',()=>{state.saved[k]={...s,t:Date.now(),del:false};commit();renderLib()})});
@@ -643,7 +691,7 @@ $('#home').addEventListener('click',e=>{e.preventDefault();if(editions[0])locati
 
 async function loadEdition(date){const e=editions.find(x=>x.date===date);if(!e){fail('That edition isn\'t in the archive.');return false}
   try{const r=await fetch(e.file+'?v='+Date.now());if(!r.ok)throw 0;ed=await r.json();cards=ed.cards||[];cur=-1;drawn=false}
-  catch(err){fail('This edition didn\'t load. Check your connection and try again.');return false}
+  catch(err){fail(navigator.onLine?'This edition didn\'t load. Check your connection and try again.':'This edition isn\'t saved on this device. Connect to the internet to open it, or pick a saved one in the library.');return false}
   const d=asDate(ed.date),mins=Math.round(cards.reduce((a,c)=>a+(+c.minutes||1),0));
   $('#date').textContent=(ed.date===localDate()?'Today, ':'')+fLong.format(d);$('#title').textContent=smart(ed.title);
   $('#sum').textContent=`${cards.length} stops, about ${mins} minutes`;document.title=`Waypoint: ${smart(ed.title)}`;
@@ -655,7 +703,8 @@ function refreshAll(){if(view==='library')renderLib();syncSaveBtns();paintProgre
 (async()=>{
   try{const r=await fetch('feed/editions.json?v='+Date.now());if(!r.ok)throw 0;editions=await r.json();editions.sort((a,b)=>b.date.localeCompare(a.date))}
   catch(e){fail('The feed didn\'t load. Check your connection and try again.');return}
-  await route();setSync(cfg.token?'busy':'off');sync()})();
+  await route();setSync(cfg.token?'busy':'off');sync();
+  const sd=navigator.connection&&navigator.connection.saveData;if(ls.get('autodl',true)&&!sd)setTimeout(()=>downloadRecent(false),2500)})();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script>
