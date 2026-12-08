@@ -1,5 +1,5 @@
 // Waypoint service worker: makes the app, editions, images, fonts and recorded audio work offline.
-const V = 'v6';
+const V = 'v7';
 const SHELL = 'wp-shell-' + V, DATA = 'wp-data', AUDIO = 'wp-audio', FONTS = 'wp-fonts';
 const SHELL_FILES = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 

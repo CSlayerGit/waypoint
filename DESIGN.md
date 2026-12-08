@@ -84,6 +84,28 @@ Accent colour goes on actions, progress and the route, never on plain surfaces.
   photos, no images of real people, nothing without a clear licence.
 - An image that fails to load removes its figure, so text never sits next to a broken image.
 
+## Recommended reads
+
+- Each stop can end with up to three **Recommended reads**: related stops from other editions, shown above Sources with the
+  stop's legend symbol, label and date (and "read" once you've read it). They open with `#<date>-saved-<card-id>`.
+- Links live in `feed/related.json` (`links` keyed by `<date>|<card-id>`, plus `rejected` pairs that must never come back),
+  kept by `tools/related.py`: the morning run links each new stop to older ones (`auto`), and a Sunday pass prunes dead links,
+  refreshes titles and fills missing links in both directions (`weekly`). Both runs review the suggestions and `drop` weak ones.
+- Similarity is TF-IDF over title, dek, label, body, takeaway and image text, with a small bonus for the same category and label.
+
+## Search
+
+- The magnifier in the header (or `/`, or Ctrl/Cmd+K) opens a search sheet that drops from the top, so the phone keyboard
+  never covers the field.
+- It searches every edition in the archive: edition titles, stop titles, labels, deks, paragraphs, takeaways, quiz questions
+  and answers, source names, and image alt text, captions and credits. Accents and case don't matter (`ojala` finds Ojalá).
+- Every word must match the start of a word somewhere in the stop. Results rank by where they matched (title above label,
+  dek, takeaway and images, then paragraphs and quizzes), then by date. Each result shows the best matching passage with
+  the words highlighted, and image matches show a thumbnail.
+- A result opens the exact paragraph (`#<date>-saved-<id>~<n>`) or figure (`~f<n>`, `~f0` for the lead image), which
+  briefly highlights. Editions are read from the device cache first, so search works offline for saved editions and says
+  how many it couldn't reach.
+
 ## Audio
 
 - Each edition is recorded by `tools/publish_audio.sh` with the open-source Kokoro voice (`af_heart`, Apache-2.0 model).
