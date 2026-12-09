@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+<rect width="640" height="300" fill="#ffffff"/>
+<text x="20" y="32" font-family="Overpass, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#13242e">Below its boiling point, a gas stays liquid and won't feed the stove</text>
+<rect x="365.5" y="70" width="152.7" height="140" fill="#c4e4ee"/>
+<text x="441.8" y="88" font-family="Overpass, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#13242e">a cold night in the Alps</text>
+<line x1="60.0" y1="210" x2="620.0" y2="210" stroke="#13242e" stroke-width="2"/>
+<line x1="110.9" y1="210" x2="110.9" y2="217" stroke="#13242e" stroke-width="1.5"/>
+<text x="110.9" y="234" font-family="Overpass, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#13242e">−40 °C</text>
+<line x1="212.7" y1="210" x2="212.7" y2="217" stroke="#13242e" stroke-width="1.5"/>
+<text x="212.7" y="234" font-family="Overpass, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#13242e">−30 °C</text>
+<line x1="314.5" y1="210" x2="314.5" y2="217" stroke="#13242e" stroke-width="1.5"/>
+<text x="314.5" y="234" font-family="Overpass, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#13242e">−20 °C</text>
+<line x1="416.4" y1="210" x2="416.4" y2="217" stroke="#13242e" stroke-width="1.5"/>
+<text x="416.4" y="234" font-family="Overpass, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#13242e">−10 °C</text>
+<line x1="518.2" y1="210" x2="518.2" y2="217" stroke="#13242e" stroke-width="1.5"/>
+<text x="518.2" y="234" font-family="Overpass, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#13242e">0 °C</text>
+<line x1="620.0" y1="210" x2="620.0" y2="217" stroke="#13242e" stroke-width="1.5"/>
+<text x="620.0" y="234" font-family="Overpass, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#13242e">10 °C</text>
+<line x1="90.5" y1="116" x2="90.5" y2="210" stroke="#3a6a2c" stroke-width="2.5"/>
+<circle cx="90.5" cy="210" r="6" fill="#3a6a2c"/>
+<text x="98.5" y="110" font-family="Overpass, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#3a6a2c">Propane −42 °C</text>
+<circle cx="396.0" cy="210" r="6" fill="#a8551b"/>
+<circle cx="513.1" cy="210" r="6" fill="#c8106f"/>
+<line x1="396.0" y1="156" x2="396.0" y2="210" stroke="#a8551b" stroke-width="2.5"/>
+<text x="388.0" y="150" font-family="Overpass, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="end" fill="#a8551b">Isobutane −12 °C</text>
+<line x1="513.1" y1="118" x2="513.1" y2="210" stroke="#c8106f" stroke-width="2.5"/>
+<text x="505.1" y="112" font-family="Overpass, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="end" fill="#c8106f">n-Butane −0.5 °C</text>
+<text x="20" y="262" font-family="Overpass, Helvetica, Arial, sans-serif" font-size="13" fill="#13242e">Boiling points at sea-level pressure. Winter canisters mix propane and isobutane,</text>
+<text x="20" y="280" font-family="Overpass, Helvetica, Arial, sans-serif" font-size="13" fill="#13242e">but the canister chills itself as gas evaporates, so the mix can still stall.</text>
+</svg>

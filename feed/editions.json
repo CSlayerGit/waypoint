@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "A brake for AI, robot feelings and icy trails",
+    "file": "feed/2026-12-09.json",
+    "lessons": [
+      "Diffusion models (denoising)",
+      "Sim-to-real / domain randomisation",
+      "Preterite vs imperfect",
+      "Nahuatl loanwords in Spanish",
+      "Microspikes (Grödel) on icy trails",
+      "Gas canister stoves in the cold",
+      "Choking first aid",
+      "Handwerkerbonus (§35a EStG)",
+      "Retinoid purging",
+      "Lu-177 radioligand therapy for NETs"
+    ],
+    "audio": true
+  },
+  {
     "date": "2026-12-08",
     "title": "Stolen keys, perfect shots and nine nights of Posadas",
     "file": "feed/2026-12-08.json",

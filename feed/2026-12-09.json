@@ -1,0 +1,406 @@
+{
+ "date": "2026-12-09",
+ "title": "A brake for AI, robot feelings and icy trails",
+ "cards": [
+  {
+   "id": "news-msft-law",
+   "cat": "news",
+   "label": "AI news",
+   "title": "Microsoft asks Congress for power to halt risky AI",
+   "dek": "Brad Smith wants a law by mid-2027 that lets the government delay the most dangerous model releases.",
+   "body": [
+    "On Tuesday, Microsoft's president Brad Smith published an essay arguing that AI safety can't wait, backed by a longer white paper. His central ask: Congress should pass a bipartisan AI safety law in the first half of 2027 that gives the government explicit authority to delay or halt the release of a model judged too dangerous, and to require safety fixes first.",
+    "Government testing would apply only at the true frontier, on top of the companies' own checks and outside evaluators. Ordinary models, including open-weight ones, would be left out. He also wants governments, not just labs, to name off-limits risks, such as AI built to break encryption. Cloud providers renting frontier-scale compute would have to know their customers, modelled on banks' anti-money-laundering rules, and serious AI incidents would have to be reported, reportedly within 72 hours.",
+    "It's a proposal, not a bill. It names no regulator and no threshold for what counts as frontier. The US administration has opposed new AI regulation, arguing that slowing down would help China, so a law like this faces a hard road. This summary is based on [CASRAI's report](https://casrai.org/news/microsoft-asks-congress-frontier-ai-safety-law-2027) on the essay and the coverage it cites."
+   ],
+   "key": "One of the biggest AI companies is now asking for a legal brake on its own industry. Watch whether a bill appears, and how it defines the frontier.",
+   "source": {
+    "name": "CASRAI: Microsoft asks Congress for release-halt power",
+    "url": "https://casrai.org/news/microsoft-asks-congress-frontier-ai-safety-law-2027"
+   },
+   "minutes": 1
+  },
+  {
+   "id": "robot-ethics",
+   "cat": "robotics",
+   "label": "Robotics",
+   "title": "China proposes an off switch for robot emotions",
+   "dek": "A draft ethics standard for humanoid robots. Public comments close today.",
+   "body": [
+    "China's industry ministry, MIIT, has proposed nine mandatory national standards for humanoid robots. Eight cover familiar ground: electrical and mechanical safety, chargers, electromagnetic compatibility, cryptography, personal data and data recording. The ninth is an ethics standard, and it has drawn the most attention. Public comments run from December 3 to 9.",
+    "According to the proposal as reported by the state news agency Xinhua, a robot must make clear that it's a robot whenever it's switched on, must not foster emotional dependence, and needs a one-touch control to turn its emotional mode off. Intimate physical contact would need the user's explicit confirmation in advance. Biometric data would be encrypted, deleted within set time limits and wiped for good when the robot is scrapped. Each robot would carry an ID that can't be altered.",
+    "This is an early step: the consultation is about whether to start drafting, and each standard takes about 18 months to develop. It targets robots for home, elderly, child and public-service care. The scale is growing fast: an MIIT official said China built more than 40,000 humanoids in the first half of 2026 and expects over 100,000 for the year."
+   ],
+   "key": "Regulators are starting to set limits on robot companionship, not just on robot safety.",
+   "source": {
+    "name": "The Next Web",
+    "url": "https://thenextweb.com/news/china-humanoid-robot-ethics-standard-one-click-emotional-switch"
+   },
+   "more": {
+    "name": "Global Times",
+    "url": "https://www.globaltimes.cn/page/202612/1375509.shtml"
+   },
+   "minutes": 1
+  },
+  {
+   "id": "robot-amd-robotec",
+   "cat": "robotics",
+   "label": "Robotics",
+   "title": "AMD buys Robotec.ai to test robots in simulation",
+   "dek": "The chipmaker wants robot builders to try their software on its chips before building anything.",
+   "body": [
+    "AMD announced on Monday that it has acquired Robotec.ai, a robotics simulation company based in Warsaw. The price wasn't disclosed. Robotec builds tools for digital twins, physics simulation and hardware-in-the-loop testing, where a real robot controller is fed simulated sensor data as if it were driving a real machine.",
+    "AMD's pitch is that customers can compare how their robot software runs on different AMD hardware before committing to a design. The two companies already worked together, including a warehouse demo that ran on a Ryzen AI mini PC. It's AMD's second AI acquisition in a few weeks: according to The Robot Report, it closed its roughly 8.2 billion dollar all-stock purchase of World Labs about three weeks earlier."
+   ],
+   "key": "Simulation is becoming the proving ground for robots. The concept card later today explains the trick that helps skills learned there survive the real world.",
+   "source": {
+    "name": "AMD newsroom",
+    "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+   },
+   "more": {
+    "name": "The Robot Report",
+    "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/"
+   },
+   "minutes": 1
+  },
+  {
+   "id": "oss-devtools-mcp",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "title": "Chrome DevTools MCP: let your coding agent see the browser",
+   "dek": "Google's official bridge between AI agents and a live Chrome, trending on GitHub with about 62,000 stars.",
+   "image": {
+    "src": "https://opengraph.githubassets.com/1/ChromeDevTools/chrome-devtools-mcp",
+    "alt": "GitHub preview card for the ChromeDevTools chrome-devtools-mcp repository, showing the project name, its description and contributor and star counts",
+    "width": 1200,
+    "height": 600,
+    "credit": "ChromeDevTools / GitHub",
+    "creditUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+   },
+   "body": [
+    "Coding agents usually write web code blind: they can't see what the page actually does. Chrome DevTools MCP is a server for the Model Context Protocol that gives an agent a real Chrome browser. The agent can open pages, click and type, read console messages with source-mapped stack traces, inspect network requests, take screenshots, and record performance traces and pull insights out of them. It works with Claude, Cursor, Copilot and other MCP clients.",
+    "To try it, add a server to your client's MCP settings that runs `npx -y chrome-devtools-mcp@latest`. You need a current Node.js LTS and Chrome stable. Then ask something like: check the performance of my site and suggest fixes for the slowest interaction. There's also a command-line version for terminals. Licence: Apache 2.0.",
+    "Two caveats from the [README](https://github.com/ChromeDevTools/chrome-devtools-mcp): the agent can see and change anything in that browser, so keep it away from a profile signed in to sensitive accounts. And Google collects usage statistics by default; the `--no-usage-statistics` flag turns that off. Also trending: Lyra, a 326-million-parameter Transformer trained from scratch on a single RTX 3060 Ti graphics card."
+   ],
+   "key": "Try it: connect the server to your agent, open your own site and ask it to record a performance trace and explain the three biggest slowdowns.",
+   "source": {
+    "name": "Chrome for Developers: get started",
+    "url": "https://developer.chrome.com/blog/chrome-devtools-mcp"
+   },
+   "more": {
+    "name": "GitHub Trending, Dec 8",
+    "url": "https://gitstock.org/trending/2026-12-08"
+   },
+   "minutes": 1
+  },
+  {
+   "id": "theory-diffusion",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "title": "Diffusion models: generate by learning to remove noise",
+   "dek": "Alibaba's newest model makes 45-second videos. The idea behind most image and video generators is surprisingly simple.",
+   "body": [
+    "On Monday the AI hosting platform fal launched Alibaba's HappyWan, also called Wan 4.0, which it says makes up to 45 seconds of video with sound in one pass, up from 30 for Wan 3.0. That claim hasn't been independently tested, and Alibaba hasn't published the architecture. Its earlier open Wan models, like most image and video generators today, are diffusion models.",
+    "The idea has two halves. The forward process is fixed: take a real image and add a little random noise, again and again, until after about a thousand steps only noise is left. The reverse process is learned: a network sees a noisy image plus the step number and predicts the noise that was added. Training is plain regression, minimising the squared error between the true noise and the predicted noise.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-09/diffusion-steps.svg",
+      "kind": "diagram",
+      "width": 640,
+      "height": 330,
+      "alt": "Diagram of five squares showing a simple picture of a mountain and sun. From left to right, more and more random coloured specks cover it, from clean image to pure noise. An arrow above, labelled forward, adds noise at each step. An arrow below, labelled reverse, shows a network predicting and removing the noise step by step.",
+      "caption": "Training uses both directions. Generating uses only the reverse one, starting from fresh noise."
+     }
+    },
+    "Why it works: predicting the noise turns out to be the same as learning which direction makes an image more likely, at every noise level. [Ho and colleagues](https://arxiv.org/abs/2006.11239) made this link to denoising score matching in 2020. To generate, start from fresh random noise and keep removing the predicted noise. Video models do the same across many frames at once, which is why long clips are hard: every frame has to stay consistent with all the others."
+   ],
+   "key": "A diffusion model never learns to draw. It learns to clean up, and generating is cleaning up pure noise one small step at a time.",
+   "source": {
+    "name": "Ho, Jain and Abbeel, arXiv 2006.11239",
+    "url": "https://arxiv.org/abs/2006.11239"
+   },
+   "more": {
+    "name": "The Next Web on HappyWan",
+    "url": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal"
+   },
+   "minutes": 1
+  },
+  {
+   "id": "concept-sim2real",
+   "cat": "concept",
+   "label": "Concept",
+   "title": "Sim-to-real: why robots train in a messy fake world",
+   "dek": "A robot trained in a perfect simulator stumbles in a real room. The fix is to make the simulator deliberately unrealistic.",
+   "body": [
+    "Simulation is cheap, fast and safe: a robot can practise millions of grasps overnight without breaking anything. The catch is the reality gap. Real cameras have glare and blur, real floors have different friction, and real motors lag. A policy that learned the simulator's exact look and physics often falls apart when it meets the real world.",
+    "Domain randomisation flips the problem. Instead of making the simulator perfectly realistic, you randomise everything that might differ: textures, colours, lighting, camera position, object masses, friction, sensor noise and delays. If the policy works across thousands of strange worlds, the real one looks like just another variation. In 2017, [Tobin and colleagues](https://arxiv.org/abs/1703.06907) trained an object detector only on simulated images with random textures, and a real robot could use it to locate real objects to within about 1.5 centimetres.",
+    "The trade-off: too much randomness makes learning slow and the policy overly cautious, so teams tune the ranges, or mix in a little real data to close the remaining gap."
+   ],
+   "key": "To make a skill survive reality, train it on so many different fake worlds that reality is just one more.",
+   "source": {
+    "name": "Tobin et al., arXiv 1703.06907",
+    "url": "https://arxiv.org/abs/1703.06907"
+   },
+   "minutes": 1
+  },
+  {
+   "id": "es-pretimp",
+   "cat": "language",
+   "label": "Spanish",
+   "title": "Preterite or imperfect? Snapshot versus backdrop",
+   "dek": "Two past tenses, one question: is it a finished event, or the scene around it?",
+   "body": [
+    "Spanish has two simple past tenses, and choosing between them is about how you see the action. The preterite is a snapshot: a finished event with a clear end. Fui al cine anoche, I went to the cinema last night. Llamó tres veces, she called three times. The imperfect is the backdrop: habits, ongoing actions, time, age, weather and feelings. De niño jugaba al fútbol todos los días, as a kid I played football every day.",
+    "They often appear together. The ongoing action takes the imperfect and the event that interrupts it takes the preterite: dormía cuando sonó el teléfono, I was sleeping when the phone rang. Clue words help. Ayer, anoche and una vez lean towards the preterite; siempre, mientras and todos los días lean towards the imperfect.",
+    "A few verbs change meaning. Conocía a Ana means I knew Ana; conocí a Ana means I met her. Sabía means I knew; supe means I found out. Podía means I was able to; pude means I managed to. And no quería means I didn't want to, while no quise means I refused."
+   ],
+   "key": "Try it: tell the story of your morning, with the imperfect for the scene (hacía frío, estaba cansado) and the preterite for what happened (me levanté, salí).",
+   "source": {
+    "name": "SpanishDict: preterite vs imperfect",
+    "url": "https://www.spanishdict.com/guide/preterite-vs-imperfect-in-spanish"
+   },
+   "minutes": 1
+  },
+  {
+   "id": "es-nahuatl",
+   "cat": "language",
+   "label": "Spanish and Mexico",
+   "title": "Aguacate, tomate, coyote: Spanish words from Nahuatl",
+   "dek": "The language of the Aztecs lives on in Mexican Spanish, and in English too.",
+   "body": [
+    "Nahuatl, the language of the Aztec empire, was spoken across central Mexico when the Spanish arrived, and more than a million people in Mexico still speak it. Spanish borrowed hundreds of words from it, especially for plants, animals and foods that Europe had never seen. Aguacate comes from ahuacatl, tomate from tomatl and chile from chilli. Chocolate has Nahuatl roots too, though its exact source is debated.",
+    "Notice the pattern. Many Nahuatl nouns end in -tl, which Spanish turned into -te: axolotl became ajolote, cacahuatl became cacahuate, peanut, and coyotl became coyote. A handy rule: if a Mexican word for a plant, animal or food ends in -te, it very likely comes from Nahuatl.",
+    "Some are used everywhere, others mark you out as speaking Mexican Spanish. In Mexico, corn on the cob is elote, a turkey is a guajolote, a kite is a papalote and an open-air market is a tianguis. Elsewhere you'd more likely hear choclo or mazorca, pavo, cometa and mercado."
+   ],
+   "key": "Spot the -te: when a Mexican food or animal word ends in -te, try guessing its Nahuatl original.",
+   "source": {
+    "name": "SpanishDict: Spanish words of Nahuatl origin",
+    "url": "https://www.spanishdict.com/guide/spanish-words-of-nahuatl-origin"
+   },
+   "more": {
+    "name": "Wikipedia: Spanish words of Nahuatl origin",
+    "url": "https://en.wikipedia.org/wiki/List_of_Spanish_words_of_Nahuatl_origin"
+   },
+   "minutes": 1
+  },
+  {
+   "id": "field-groedel",
+   "cat": "field",
+   "label": "Outdoors",
+   "title": "Microspikes: grip on icy trails, and where they stop",
+   "dek": "On frozen paths, slipping is the classic winter accident. Grödel help, until the slope gets steep.",
+   "body": [
+    "Winter changes the dangers on ordinary hiking paths. In the German Alpine Club's records of members' accidents from 2018 to 2022, 60% of falls between November and March happened on snow or ice. Packed, refrozen paths in the Bavarian foothills can be harder to walk on than deep snow.",
+    "Grödel, also called microspikes, are rubber harnesses with short spikes or chains that stretch over normal hiking boots. They're light, cheap and quick to put on, and they make a big difference on hard snow and ice on paths, forest roads and gentle slopes. Walk with a clear step, lifting your feet rather than shuffling, so the spikes don't snag. Take them off on bare rock and tarmac, which blunts them.",
+    "Know the limit. The outdoor retailer Bergzeit gives a simple rule: if you can no longer set your whole foot flat on the slope, you need crampons, not Grödel. The DAV adds that spikes are no reason to leave marked trails. For deep fresh snow, snowshoes are the right tool, as the [DAV's winter hiking guide](https://www.alpenverein.de/artikel/sicher-wandern-im-schnee_19158f10-be75-4fbc-a65e-3254fad90796) explains."
+   ],
+   "key": "Pack Grödel for any icy winter walk, and turn back where you'd need crampons: if your whole sole can't sit flat, it's too steep.",
+   "source": {
+    "name": "DAV: winter hiking emergencies (German)",
+    "url": "https://www.alpenverein.de/artikel/notlagen-winterwandern-vermeiden_a69ac628-8eec-4b27-a78c-6148d8106233"
+   },
+   "more": {
+    "name": "Bergzeit: what Grödel are for (German)",
+    "url": "https://www.bergzeit.de/magazin/groedel-einsatzbereich/"
+   },
+   "minutes": 1
+  },
+  {
+   "id": "camp-canister",
+   "cat": "field",
+   "label": "Camping",
+   "title": "Why gas stoves sputter in the cold, and the fixes",
+   "dek": "Each gas in your canister has its own boiling point, and a winter night can sit below it.",
+   "body": [
+    "A gas canister holds liquid fuel that has to evaporate to feed the burner. Each fuel stops doing that below its boiling point: ordinary butane at about minus half a degree, isobutane at around minus 12 and propane at minus 42. Below those temperatures, that part of the fuel just sits in the canister as a liquid.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-09/canister-cold.svg",
+      "kind": "diagram",
+      "width": 640,
+      "height": 300,
+      "alt": "Temperature scale from minus 45 to plus 10 degrees Celsius marking the boiling points of three stove gases: propane at minus 42, isobutane at minus 12 and n-butane at minus 0.5. A shaded band from minus 15 to 0 marks a cold night in the Alps, which covers the butane and isobutane points.",
+      "caption": "Two of the three common canister gases stop evaporating within normal Alpine winter temperatures."
+     }
+    },
+    "Mixed canisters burn off their propane first, leaving the butanes behind, and evaporation cools the canister even more, so pressure drops as you cook. In a field test by Scandinavian Outdoor, summer gas used 10 to 30% more fuel in the cold and was much slower at minus 19, while winter blends did clearly better.",
+    "The fixes: buy a winter blend, keep the canister inside your jacket or sleeping bag before cooking, and stand it in a shallow dish of lukewarm water. A remote-canister stove that can run with the canister upside down copes far better. Never warm a canister near a flame. For regular trips well below minus 15, a petrol or multi-fuel stove is the reliable choice. And cook outside, never in a closed tent."
+   ],
+   "key": "In winter, keep the gas canister warm on your body and cook with it standing in a bowl of lukewarm water.",
+   "source": {
+    "name": "Backpacker: canister stoves in the cold",
+    "url": "https://backpacker.com/skills/beginner-skills/winter-camping/how-to-make-canister-stove-efficient-cold/?scope=anon"
+   },
+   "more": {
+    "name": "Scandinavian Outdoor: gas stoves in winter",
+    "url": "https://scandinavianoutdoor.com/life-outdoors/does-a-gas-stove-work-in-winter/"
+   },
+   "minutes": 1
+  },
+  {
+   "id": "useful-choking",
+   "cat": "useful",
+   "label": "Useful human",
+   "title": "Choking: cough, back blows, then abdominal thrusts",
+   "dek": "Festive meals are prime time for choking. The 2025 European guidelines set out a clear sequence.",
+   "body": [
+    "Suspect choking when someone suddenly can't speak or cough, especially while eating. Ask: are you choking? If they can still cough, encourage them to keep coughing, because a strong cough is the best way to clear the airway.",
+    "If coughing stops working, stand to the side and slightly behind them, support their chest with one hand and lean them forward. Give up to five sharp back blows between the shoulder blades with the heel of your hand. If that fails, give up to five abdominal thrusts: stand behind, put a fist just above the navel, grasp it with your other hand and pull sharply inwards and upwards. If it's still blocked, call 112 and keep alternating five back blows with five abdominal thrusts. Never sweep blindly inside the mouth with a finger.",
+    "If the person becomes unresponsive, start CPR and make sure 112 has been called. Anyone given abdominal thrusts should be checked by a doctor afterwards, because they can cause internal injuries. For someone late in pregnancy, or if you can't get your arms around them, the American Heart Association advises chest thrusts instead. Practise it hands-on in a first aid course; in Germany the Red Cross and other groups run one-day courses."
+   ],
+   "key": "Remember the ladder: cough, five back blows, five abdominal thrusts, repeat, and call 112 if it doesn't clear quickly.",
+   "source": {
+    "name": "Resuscitation Council UK: first aid guidelines 2025 (based on ERC)",
+    "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines"
+   },
+   "more": {
+    "name": "AHA 2025 adult choking algorithm (PDF)",
+    "url": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-BLS-Adult-FBAO-250630.pdf?sc_lang=en"
+   },
+   "minutes": 1
+  },
+  {
+   "id": "money-handwerker",
+   "cat": "useful",
+   "label": "Money",
+   "title": "Tradesperson bills: pay before 31 December to save tax",
+   "dek": "Germany's tax bonus for craftsmen's work is set to shrink in 2027. What counts is the day you pay.",
+   "body": [
+    "Under section 35a of Germany's income tax law, 20% of the labour, travel and machine costs for work done in your home comes straight off your tax bill, up to 1,200 euros a year. That covers up to 6,000 euros of labour, for jobs like plumbing, painting, appliance repairs or maintenance. Materials don't count.",
+    "The government's draft income tax reform would cut the rate to 15% from 2027, capping the bonus at 900 euros, to help pay for the reform. It isn't law yet, but if it passes, a job paid in January instead of December could cost you up to 300 euros of tax relief. What matters is the calendar year in which you pay, not when the work was done or the invoice was dated.",
+    "The rules: you need a proper invoice that shows labour separately from materials, and you must pay by bank transfer or card, never in cash. Prepaying for work that hasn't been done yet doesn't count, a tax court ruled in 2024. And if you've already reached 1,200 euros for 2026, paying early gains nothing."
+   ],
+   "key": "Have a finished job with an open invoice? Pay it by bank transfer before 31 December, and keep the invoice for your tax return.",
+   "source": {
+    "name": "Finanztip: Handwerkerkosten (German)",
+    "url": "https://www.finanztip.de/handwerkerkosten/"
+   },
+   "more": {
+    "name": "Ecovis: planned cut to 15% (German)",
+    "url": "https://ecovis-kso.com/blog/handwerkerbonus-2027-steuerbonus-soll-auf-15-prozent-sinken/"
+   },
+   "minutes": 1
+  },
+  {
+   "id": "munich-medieval",
+   "cat": "concept",
+   "label": "Munich",
+   "title": "A medieval Christmas market by Odeonsplatz",
+   "dek": "Fire artists, mead and a working blacksmith at Wittelsbacherplatz, every day until 23 December.",
+   "body": [
+    "The Münchner Adventsspektakel turns Wittelsbacherplatz, just off Odeonsplatz, into a medieval-style market. It runs until December 23, daily from 11 am to 9 pm. Instead of mass-produced decorations, the stalls sell handmade jewellery, pottery, felt, beeswax candles and carved wood, and craftspeople demonstrate goldsmithing and calligraphy.",
+    "Advent weekends bring the most: jugglers, musicians, sword fighters, acrobats and fire artists perform at set times, and a blacksmith works with hammer and anvil. To eat, there's Baumstriezel, Flammbrot, Kässpatzn and roasted chestnuts, with vegetarian and vegan options. To drink: mead, Glühwein and Feuerzangenbowle, including vegan versions."
+   ],
+   "key": "Try it: go after dark this weekend, when the performers are out, and walk on through the Hofgarten next door.",
+   "source": {
+    "name": "muenchen.de: Münchner Adventsspektakel (German)",
+    "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel"
+   },
+   "minutes": 1
+  },
+  {
+   "id": "skin-purge",
+   "cat": "concept",
+   "label": "Skin care",
+   "title": "Purging or breaking out? Starting a retinoid",
+   "dek": "Acne can flare in the first weeks on a retinoid. Here's how to tell whether that's expected.",
+   "body": [
+    "Retinoids such as adapalene and tretinoin speed up the turnover of skin cells. That pushes clogs already forming under the skin to the surface sooner, so some people see more spots in the first weeks. Dermatologists call this purging. It usually starts within two to six weeks of starting and settles within about four to six weeks.",
+    "How to tell it apart: a purge appears where you normally break out, looks like your usual small spots, and steadily improves. Signs of irritation or a different problem are spots in new areas, burning, stinging, itching or swelling, raw peeling skin that keeps getting worse, or breakouts still going after about eight weeks.",
+    "During a mild purge, don't stop and restart, which only resets the adjustment, and don't add extra actives. Keep the routine simple: gentle cleanser, plain moisturiser, daily sunscreen. The American Academy of Dermatology advises giving acne treatment at least six to eight weeks to work. If your skin burns, swells or keeps worsening, talk to a dermatologist before changing a prescription."
+   ],
+   "key": "A purge stays in your usual spots and fades within about six weeks. New areas, burning or no improvement by eight weeks mean it's time to see a dermatologist.",
+   "source": {
+    "name": "NBC News Select: purging vs breakouts",
+    "url": "https://www.nbcnews.com/select/shopping/skin-purging-vs-breakouts-rcna261398"
+   },
+   "more": {
+    "name": "WPXI: why retinoids can purge",
+    "url": "https://www.wpxi.com/contributor/retinoid-purge-why/ZD5Y6BNJZE2UZKLDDK3FYV6NSA/"
+   },
+   "minutes": 1
+  },
+  {
+   "id": "net-radioligand",
+   "cat": "concept",
+   "label": "NET research",
+   "title": "Radioligand therapy for NETs: an approval and a setback",
+   "dek": "A newer lutetium drug beat a standard pill in a trial, then hit a manufacturing snag at the FDA.",
+   "body": [
+    "Radioligand therapy pairs a radioactive atom, lutetium-177, with a molecule that docks onto somatostatin receptors, which most well-differentiated neuroendocrine tumours carry. Given as an infusion, it travels to the tumour cells and irradiates them from close range. Lutathera, approved in the US since 2018, was the first of its kind for gastroenteropancreatic NETs, which include pancreatic ones.",
+    "The COMPETE trial tested a newer agent, lutetium-177 edotreotide, against the targeted pill everolimus in 309 patients with grade 1 or 2 tumours. Median progression-free survival was 23.9 months against 14.1, and tumours shrank in 22% of patients against 4%. The gain was clearest in grade 2 tumours: 21.7 months against 9.2. Overall survival didn't differ significantly at the interim analysis, and far fewer patients stopped treatment because of side effects: 2% against 15%.",
+    "In August the FDA declined to approve it for now, citing manufacturing and facility issues, not safety or efficacy, and the developer ITM plans to resubmit. In September the FDA approved Curium's Bexlutry, a lutetium-177 dotatate product based on Lutathera, for adults with receptor-positive tumours of this type, as [OncLive reported](https://www.onclive.com/view/fda-approves-lutetium-lu-177-dotatate-injection-for-sstr-gep-nets)."
+   ],
+   "key": "A good question for the care team: does the tumour show somatostatin receptors on a PET scan, and when would radioligand therapy fit into the plan?",
+   "source": {
+    "name": "CancerNetwork: FDA letter on lutetium-177 edotreotide",
+    "url": "https://www.cancernetwork.com/view/177lu-edoterotide-handed-crl-by-fda-for-gep-nets-treatment"
+   },
+   "more": {
+    "name": "CancerNetwork: COMPETE results",
+    "url": "https://www.cancernetwork.com/view/fda-accepts-new-drug-application-for-177lu-edotreotide-in-gep-nets"
+   },
+   "minutes": 1
+  },
+  {
+   "id": "quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Five quick questions",
+   "dek": "Answer from memory first. That's what makes it stick.",
+   "quiz": [
+    {
+     "q": "In Microsoft's proposal, who would get the power to delay or halt a dangerous frontier model?",
+     "options": [
+      "The government",
+      "The cloud provider hosting the model",
+      "An industry consortium of AI labs"
+     ],
+     "a": 0,
+     "why": "Brad Smith asks Congress for a 2027 law giving the government explicit authority to delay or halt releases judged too dangerous."
+    },
+    {
+     "q": "What does a diffusion model's network learn to predict during training?",
+     "options": [
+      "The next pixel of the image",
+      "Whether an image is real or generated",
+      "The noise that was added to an image"
+     ],
+     "a": 2,
+     "why": "Training is regression on the added noise. Generating means removing predicted noise step by step, starting from pure noise."
+    },
+    {
+     "q": "Complete the sentence: Dormía cuando ___ el teléfono.",
+     "options": [
+      "sonaba",
+      "sonó",
+      "suena"
+     ],
+     "a": 1,
+     "why": "The ongoing backdrop (dormía) takes the imperfect; the interrupting event takes the preterite: sonó."
+    },
+    {
+     "q": "Roughly where does isobutane stop evaporating in a gas canister?",
+     "options": [
+      "About minus 12 °C",
+      "About minus 42 °C",
+      "About minus 0.5 °C"
+     ],
+     "a": 0,
+     "why": "Isobutane boils at about minus 12 °C. Propane manages down to minus 42, ordinary butane only to about 0 °C."
+    },
+    {
+     "q": "An adult is choking and can no longer cough. What comes first?",
+     "options": [
+      "Five abdominal thrusts",
+      "Chest compressions",
+      "Up to five back blows"
+     ],
+     "a": 2,
+     "why": "The 2025 European guidelines escalate from coughing to up to five back blows, then up to five abdominal thrusts, alternating, and calling 112."
+    }
+   ]
+  }
+ ]
+}
