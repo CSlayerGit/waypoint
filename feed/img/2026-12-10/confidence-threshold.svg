@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" font-family="Overpass, Helvetica, Arial, sans-serif">
+  <rect width="640" height="340" fill="#ffffff"/>
+  <text x="20" y="26" font-size="15" font-weight="700" fill="#13242e">Expected score of answering, by how sure the model is</text>
+  <!-- axes: x from 80 to 600 (p 0..1), y: score +1 at 50, 0 at 170, -3 at 290 ... use scale 60px per point: +1 ->110? -->
+  <!-- y mapping: y = 170 - 60*score ; score 1 -> 110, 0 -> 170, -1 -> 230, -2 -> 290 -->
+  <g stroke="#dedfd2" stroke-width="1">
+    <line x1="80" y1="110" x2="600" y2="110"/><line x1="80" y1="230" x2="600" y2="230"/><line x1="80" y1="290" x2="600" y2="290"/>
+  </g>
+  <line x1="80" y1="170" x2="600" y2="170" stroke="#13242e" stroke-width="1.5"/>
+  <line x1="80" y1="60" x2="80" y2="300" stroke="#13242e" stroke-width="1.5"/>
+  <g font-size="13" fill="#4a5960" text-anchor="end">
+    <text x="72" y="114">+1</text><text x="72" y="174">0</text><text x="72" y="234">−1</text><text x="72" y="294">−2</text>
+  </g>
+  <g font-size="13" fill="#4a5960" text-anchor="middle">
+    <text x="80" y="318">0%</text><text x="210" y="318">25%</text><text x="340" y="318">50%</text><text x="470" y="318">75%</text><text x="600" y="318">100%</text>
+    <text x="340" y="336">Chance the answer is right</text>
+  </g>
+  <!-- binary grading: score = p, from (80,170) to (600,110) -->
+  <line x1="80" y1="170" x2="600" y2="110" stroke="#a8551b" stroke-width="3"/>
+  <text x="96" y="72" font-size="13" font-weight="700" fill="#a8551b">Usual grading (right 1, wrong 0):</text><text x="96" y="89" font-size="13" fill="#a8551b">never below zero, so guessing always pays</text>
+  <!-- penalty 3: score = p - 3(1-p) = 4p - 3; p=0 -> -3 (y=350, clip) ; p=0.25 -> -2 (y=290) ; p=0.75 -> 0 ; p=1 -> 1 -->
+  <line x1="210" y1="290" x2="600" y2="110" stroke="#c8106f" stroke-width="3"/>
+  <circle cx="470" cy="170" r="5" fill="#c8106f"/>
+  <line x1="470" y1="60" x2="470" y2="200" stroke="#c8106f" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="630" y="236" text-anchor="end" font-size="13" font-weight="700" fill="#c8106f">Wrong answers cost 3 points:</text><text x="630" y="253" text-anchor="end" font-size="13" fill="#c8106f">answer only when over 75% sure</text>
+  <text x="96" y="194" font-size="13" fill="#3a6a2c">“I don’t know” always scores 0</text>
+</svg>

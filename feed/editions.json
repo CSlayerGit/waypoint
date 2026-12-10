@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "A dwarf planet, honest guesses and frozen bottles",
+    "file": "feed/2026-12-10.json",
+    "lessons": [
+      "Why LLMs hallucinate (0-1 grading)",
+      "Shift-and-stack",
+      "Ser vs estar meaning change",
+      "Ahorita in Mexican Spanish",
+      "Feather sticks",
+      "Keeping water from freezing",
+      "Hypothermia first aid",
+      "Vorabpauschale",
+      "Situational winter tyre rule",
+      "Benzoyl peroxide concentration",
+      "Active surveillance of small pNETs"
+    ],
+    "audio": true
+  },
+  {
     "date": "2026-12-09",
     "title": "A brake for AI, robot feelings and icy trails",
     "file": "feed/2026-12-09.json",

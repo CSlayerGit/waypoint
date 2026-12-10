@@ -779,6 +779,313 @@
     "s": 0.168,
     "by": "auto"
    }
+  ],
+  "2026-12-10|camp-water": [
+   {
+    "d": "2026-11-38",
+    "id": "x-camp-condensation",
+    "t": "Why your winter tent gets wet inside, and the fix",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.27,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "camp-canister",
+    "t": "Why gas stoves sputter in the cold, and the fixes",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.245,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "camp-winter",
+    "t": "Winter camping: insulate from the ground up",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.236,
+    "by": "auto"
+   }
+  ],
+  "2026-12-10|es-ahorita": [
+   {
+    "d": "2026-12-09",
+    "id": "es-nahuatl",
+    "t": "Aguacate, tomate, coyote: Spanish words from Nahuatl",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.17,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "es-posadas",
+    "t": "Las Posadas: Mexico's nine nights before Christmas",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.147,
+    "by": "auto"
+   }
+  ],
+  "2026-12-10|es-serestar": [
+   {
+    "d": "2026-12-09",
+    "id": "es-pretimp",
+    "t": "Preterite or imperfect? Snapshot versus backdrop",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.127,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "es-porpara",
+    "t": "Por or para? Think cause versus goal",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.124,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-es-ojala",
+    "t": "Ojalá: one word, three kinds of wishing",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.103,
+    "by": "auto"
+   }
+  ],
+  "2026-12-10|field-feather": [
+   {
+    "d": "2026-12-07",
+    "id": "field-cold",
+    "t": "Staying warm outdoors: the C.O.L.D. rule",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.151,
+    "by": "auto"
+   }
+  ],
+  "2026-12-10|law-tyres": [
+   {
+    "d": "2026-11-38",
+    "id": "x-law-snow",
+    "t": "Snow on the pavement: Munich's clearing rules",
+    "l": "Bavarian law",
+    "c": "concept",
+    "s": 0.135,
+    "by": "auto"
+   }
+  ],
+  "2026-12-10|money-vorab": [
+   {
+    "d": "2026-11-38",
+    "id": "x-money-loss",
+    "t": "Two brokers? Request a loss certificate by 15 December",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.342,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "money-handwerker",
+    "t": "Tradesperson bills: pay before 31 December to save tax",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.299,
+    "by": "auto"
+   }
+  ],
+  "2026-12-10|munich-butterflies": [
+   {
+    "d": "2026-12-08",
+    "id": "munich-dec",
+    "t": "Munich this December: markets, Krampus and Tollwood",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.195,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-munich-skate",
+    "t": "Ice skating in Munich: two rinks to try",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.191,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "munich-medieval",
+    "t": "A medieval Christmas market by Odeonsplatz",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.129,
+    "by": "auto"
+   }
+  ],
+  "2026-12-10|net-aspen": [
+   {
+    "d": "2026-12-08",
+    "id": "net-followup",
+    "t": "After pNET surgery: a score for how long to follow up",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.414,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "net-radioligand",
+    "t": "Radioligand therapy for NETs: an approval and a setback",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.206,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-net-grade",
+    "t": "pNET grading: what the Ki-67 number means",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.183,
+    "by": "auto"
+   }
+  ],
+  "2026-12-10|news-dwarf": [
+   {
+    "d": "2026-12-07",
+    "id": "news-math",
+    "t": "AI-made maths is getting bigger, and harder to check",
+    "l": "AI × maths",
+    "c": "news",
+    "s": 0.089,
+    "by": "manual"
+   }
+  ],
+  "2026-12-10|oss-context-mode": [
+   {
+    "d": "2026-12-09",
+    "id": "oss-devtools-mcp",
+    "t": "Chrome DevTools MCP: let your coding agent see the browser",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.32,
+    "by": "auto"
+   }
+  ],
+  "2026-12-10|robot-norinco": [
+   {
+    "d": "2026-11-38",
+    "id": "x-robot-export",
+    "t": "China will license exports of fast walking robots",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.259,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "robot-ethics",
+    "t": "China proposes an off switch for robot emotions",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.224,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-robot-digit",
+    "t": "A humanoid joins Air Force aircraft inspections",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.197,
+    "by": "auto"
+   }
+  ],
+  "2026-12-10|skin-bpo": [
+   {
+    "d": "2026-12-08",
+    "id": "skin-acne",
+    "t": "Acne: what the dermatology guideline recommends",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.408,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-skin-winter",
+    "t": "Acne in winter: keep treating, keep the skin calm",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.302,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "skin-purge",
+    "t": "Purging or breaking out? Starting a retinoid",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.225,
+    "by": "auto"
+   }
+  ],
+  "2026-12-10|theory-hallucinate": [
+   {
+    "d": "2026-11-38",
+    "id": "x-pinball",
+    "t": "Pinball loss: teaching a model its own uncertainty",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.212,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "theory-detect",
+    "t": "Why AI detectors hit a mathematical ceiling",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.189,
+    "by": "auto"
+   }
+  ],
+  "2026-12-10|useful-hypothermia": [
+   {
+    "d": "2026-11-38",
+    "id": "x-useful-burns",
+    "t": "Burns: cool under running water for 20 minutes",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.305,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-07",
+    "id": "field-cold",
+    "t": "Staying warm outdoors: the C.O.L.D. rule",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.263,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-07",
+    "id": "useful-cpr",
+    "t": "Hands-only CPR: five steps that save lives",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.179,
+    "by": "auto"
+   }
   ]
  },
  "rejected": [
@@ -810,7 +1117,24 @@
   "2026-12-09|robot-ethics > 2026-12-07|robot-spirit",
   "2026-12-09|theory-diffusion > 2026-11-38|x-pinball",
   "2026-12-09|theory-diffusion > 2026-12-07|lesson-mdl",
-  "2026-12-09|useful-choking > 2026-12-08|useful-fireworks"
+  "2026-12-09|useful-choking > 2026-12-08|useful-fireworks",
+  "2026-12-10|concept-shiftstack > 2026-12-07|lesson-pqc",
+  "2026-12-10|concept-shiftstack > 2026-12-09|concept-sim2real",
+  "2026-12-10|concept-shiftstack > 2026-12-09|theory-diffusion",
+  "2026-12-10|es-ahorita > 2026-11-38|x-es-guadalupe",
+  "2026-12-10|field-feather > 2026-11-38|x-camp-condensation",
+  "2026-12-10|field-feather > 2026-12-09|field-groedel",
+  "2026-12-10|law-tyres > 2026-12-08|robot-liability",
+  "2026-12-10|law-tyres > 2026-12-09|field-groedel",
+  "2026-12-10|news-dwarf > 2026-11-38|x-chronos3",
+  "2026-12-10|news-dwarf > 2026-12-07|news-arc",
+  "2026-12-10|news-dwarf > 2026-12-07|news-crypto",
+  "2026-12-10|oss-context-mode > 2026-12-07|oss-strata",
+  "2026-12-10|oss-context-mode > 2026-12-08|oss-infisical",
+  "2026-12-10|robot-burro > 2026-11-38|x-robot-digit",
+  "2026-12-10|robot-burro > 2026-12-08|robot-anyshot",
+  "2026-12-10|robot-burro > 2026-12-09|robot-amd-robotec",
+  "2026-12-10|theory-hallucinate > 2026-12-07|lesson-mdl"
  ],
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }

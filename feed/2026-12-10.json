@@ -1,0 +1,445 @@
+{
+ "date": "2026-12-10",
+ "title": "A dwarf planet, honest guesses and frozen bottles",
+ "cards": [
+  {
+   "id": "news-dwarf",
+   "cat": "news",
+   "label": "AI news",
+   "minutes": 1,
+   "title": "Claude helps spot a dwarf-planet candidate in old data",
+   "dek": "A PhD student asked for Planet Nine. In under five hours the model found something else: a world perhaps 700 to 900 km across.",
+   "body": [
+    "On Tuesday Anthropic published a first-person account by Nolan Koblischke, an astrophysics PhD student in Toronto. In November he asked Claude to search public telescope data for Planet Nine, or failing that for a new, unusually bright object beyond Neptune. Planet Nine didn't turn up. A candidate dwarf planet did, after just under five hours of work by the model.",
+    "The data came from NASA's TESS satellite, which takes more than a thousand pictures of each patch of sky over about 27 days. Claude wrote its own software to subtract the stars and then test up to 25,000 possible paths per patch, a technique explained in today's concept card. The object first shows up in a 2019 field, again in 2022 and 2023 images, and in an archival Subaru telescope image that wasn't used to fit the orbit.",
+    "An MIT-led team had independently found the same object, called TESS TNO-2, in a blind search of eight years of TESS images, and invited Koblischke to co-author. Its size depends on how reflective the surface is: roughly 700 km at one assumed brightness, 910 km at another, about a third of Pluto's width. It's a candidate, not a recognised dwarf planet, and the MIT paper is a preprint that hasn't been peer reviewed. The account itself is Anthropic's."
+   ],
+   "key": "AI models are starting to do real search work in public science data, but the confirmation still came from independent astronomers and older telescope images.",
+   "source": {
+    "name": "Anthropic: a dwarf planet candidate in public data",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+   },
+   "more": {
+    "name": "CASRAI on TESS TNO-2",
+    "url": "https://casrai.org/news/tess-tno-2-dwarf-planet-candidate-claude-koblischke-mit-2026"
+   }
+  },
+  {
+   "id": "robot-norinco",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "China's arms maker shows an armoured humanoid robot",
+   "dek": "State TV footage pairs a helmeted humanoid with robot wolves, days before the Zhuhai air show.",
+   "body": [
+    "Chinese state television aired footage on December 3 of a life-size humanoid robot in a helmet and body armour, built by the state-owned arms maker Norinco. According to Reuters, it is the first time China has shown a full-size humanoid military robot. The public can see it at Airshow China in Zhuhai, whose ground-equipment days run from Friday to Sunday.",
+    "In the staged test-range demos, the humanoid crawls low, places a dummy demolition charge and waves three four-legged robot wolves forward through a mock town. State TV describes it as a prototype for combat engineering, reconnaissance and chemical-defence roles. One clip shows a second humanoid steered by a reporter in a motion-capture suit. A Norinco spokesman said the robot has optical and radar sensors for autonomous patrols, but no autonomous run is shown.",
+    "Much is missing. There are no published specs for weight, speed, endurance or payload, and no deployment timeline. Reuters says it's unclear whether any military unit uses such robots, and the humanoid isn't shown carrying a weapon. The new miniature robot wolf is a different matter: state TV says it can carry explosives. Separately, China's new export controls on high-performance legged robots take effect on December 29."
+   ],
+   "key": "Treat military robot footage as a demo, not a capability: watch for specs, autonomy and real deployments rather than choreography.",
+   "source": {
+    "name": "Reuters via The Korea Times",
+    "url": "https://koreatimes.co.kr/world/20261204/china-unveils-humanoid-military-robot-ahead-of-zhuhai-air-show"
+   },
+   "more": {
+    "name": "Humanoids Daily: what the footage shows",
+    "url": "https://www.humanoidsdaily.com/news/norinco-humanoid-robot-soldier-robot-wolves-airshow-china"
+   }
+  },
+  {
+   "id": "robot-burro",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "Burro raises $30M for robot carts that follow farm crews",
+   "dek": "Unglamorous robots that haul crates in vineyards and berry fields keep attracting money as farm labour shrinks.",
+   "body": [
+    "Burro, a robotics company near Philadelphia, has raised a 30 million dollar Series C led by Capri Ventures and Catalyst Investors, its chief executive Charlie Andersen told Axios Pro on Monday. Burro builds autonomous outdoor carts that work alongside crews picking labour-intensive crops such as table grapes and berries. Instead of walking produce to the end of the row, pickers load a cart that drives itself there and comes back.",
+    "The pitch is about labour. The report cites a 40% fall in California's farm workforce over the past decade. According to The Philadelphia Inquirer, as summarised in [The Neuron's daily digest](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/), Burro plans its first mass-production factory in Aston, Pennsylvania, for January 2027, and says it has sold 830 vehicles, adding 25 to 30 a month. Those figures are the company's own, and the funding news doesn't show whether the business is profitable."
+   ],
+   "key": "Some of the most useful robots don't look like people: a cart that follows you down a row solves a real, boring problem.",
+   "source": {
+    "name": "Dealroom: Burro raises $30M Series C",
+    "url": "https://dealroom.co/news/179719-robot-maker-burro-raises-30m-series-c-as-farm-labor-dwindles/"
+   },
+   "more": {
+    "name": "The Neuron, December 9 digest",
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+   }
+  },
+  {
+   "id": "oss-context-mode",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "minutes": 1,
+   "title": "Context Mode: keep tool output out of your agent's context",
+   "dek": "A local plugin for 11 coding agents that runs noisy commands in a sandbox and hands back only what the agent asked for.",
+   "image": {
+    "src": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/fig-flow-light.png",
+    "alt": "Flow diagram from the Context Mode README: an agent's tool call is stopped by a hook, run in a sandbox by the MCP server, its output stored in a local SQLite search index, and only a small result returned to the agent",
+    "width": 2560,
+    "height": 1280,
+    "credit": "mksglu / Context Mode README",
+    "creditUrl": "https://github.com/mksglu/context-mode"
+   },
+   "body": [
+    "Every file a coding agent reads, every command it runs and every page it fetches lands in its context window, which fills up fast. Context Mode, trending on GitHub with about 35,000 stars, intercepts big reads, shell dumps and web fetches with a hook and sends them to a local sandbox instead. The agent writes a short script, the script reads the data, and only what it prints comes back. The full output goes into a SQLite full-text index the agent can search later.",
+    "In the project's own benchmarks, the median reply on large outputs is 99.4% smaller than the raw output; one debugging session went from about 70,000 tokens to under a thousand. Those are the author's numbers. To try it in Claude Code, run `claude plugin marketplace add mksglu/context-mode`, then `claude plugin install context-mode@context-mode`; Codex, Gemini CLI, Copilot CLI and others have their own commands in the [README](https://github.com/mksglu/context-mode). It needs Node 24.15 or later.",
+    "Two caveats. The licence is the Elastic License 2.0: the source is open and free to use, even at work, but it isn't an OSI open-source licence, and it forbids offering the tool as a hosted service. And the sandbox only keeps output out of the context: the code still runs as you, with your files and network, so keep your agent's permission prompts on. Also trending: [Cactus](https://github.com/cactus-compute/cactus), small Apache-licensed models for tool calling, transcription and vision on your own device."
+   ],
+   "key": "Try it: install the plugin, ask your agent a question about a big log file, then run the stats command to see how much context it saved.",
+   "source": {
+    "name": "mksglu/context-mode on GitHub",
+    "url": "https://github.com/mksglu/context-mode"
+   },
+   "more": {
+    "name": "GitHub Trending, December 9",
+    "url": "https://gitstock.org/trending/2026-12-09"
+   }
+  },
+  {
+   "id": "theory-hallucinate",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "minutes": 1,
+   "title": "Why language models guess: hallucination as a grading bug",
+   "dek": "Meta's newest model got smarter on benchmarks and also made more things up. A 2025 paper explains why that trade-off keeps happening.",
+   "body": [
+    "This week the benchmarking firm Artificial Analysis rated Meta's Muse Ember 1.1 five points higher on its intelligence index, while its hallucination rate on one knowledge test rose from about 17% to 24%, according to [The Neuron](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/). A paper by [Kalai and colleagues](https://arxiv.org/abs/2509.04664) offers a clean explanation for why models end up confidently wrong.",
+    "Part one is statistics. Generating a valid answer is at least as hard as telling valid from invalid answers, so pretraining errors are expected. For arbitrary facts like birthdays, if a fifth of them appear only once in the training data, expect the model to get at least a fifth wrong: there's no pattern to learn.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-10/confidence-threshold.svg",
+      "kind": "diagram",
+      "width": 640,
+      "height": 340,
+      "alt": "Line chart of expected score against the chance an answer is right. Under usual right-or-wrong grading the line rises from 0 to 1 and never goes below zero, so guessing always pays. With a 3-point penalty for wrong answers the line starts at minus 2 at 25 percent, crosses zero at 75 percent and reaches 1 at 100 percent. Saying I don't know always scores zero.",
+      "caption": "With a penalty for wrong answers, guessing only pays above the confidence threshold."
+     }
+    },
+    "Part two is incentives. Most benchmarks give one point for a right answer and zero for a wrong one or for I don't know, so a guess never scores less than abstaining, and models trained for leaderboards learn to bluff. In OpenAI's SimpleQA example, a model that abstained half the time made errors 26% of the time, against 75% for one that rarely abstained, at similar accuracy. The fix: state a threshold. If a wrong answer costs 3 points, answering pays only above 75% confidence."
+   ],
+   "key": "A test that never penalises a wrong answer teaches guessing. That goes for students and for language models.",
+   "source": {
+    "name": "Kalai, Nachum, Vempala and Zhang, arXiv 2509.04664",
+    "url": "https://arxiv.org/abs/2509.04664"
+   },
+   "more": {
+    "name": "OpenAI: why language models hallucinate",
+    "url": "https://openai.com/index/why-language-models-hallucinate/?swcfpc=1"
+   }
+  },
+  {
+   "id": "concept-shiftstack",
+   "cat": "concept",
+   "label": "Concept",
+   "minutes": 1,
+   "title": "Shift-and-stack: seeing what no single photo can show",
+   "dek": "How today's dwarf-planet candidate hid for years in plain sight, and the trick that pulls it out of the noise.",
+   "body": [
+    "A distant object beyond Neptune can be too faint to stand out in any single telescope image: its light is buried in random noise. Adding many images together normally helps, because the signal adds up while the noise partly cancels. With independent noise, stacking N images improves the signal-to-noise ratio by roughly the square root of N, so a thousand frames give about a thirtyfold boost.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-10/shift-and-stack.svg",
+      "kind": "diagram",
+      "width": 640,
+      "height": 330,
+      "alt": "Three telescope frames from three nights, each with scattered noise specks and a faint pink dot that sits a little further right each night. An arrow leads down to a single stacked frame in which the dot appears as one bright spot, with text explaining that each frame is shifted along a guessed path before adding.",
+      "caption": "Shift along the right path and the faint object piles up in one place."
+     }
+    },
+    "The catch is that the object moves. Stack the frames as they are and its light smears into a faint streak. So you guess a path, shift each frame to undo that motion, and then add. If the guess matches the real motion, the object lands on the same pixels every time and pops out. Since you don't know the path, you try thousands of them, which is why the search behind today's news tested up to 25,000 paths per patch of sky.",
+    "[Rice and Laughlin](https://arxiv.org/abs/2010.13791) used this on TESS images in 2020 and recovered known faint objects such as Sedna. The cost grows with the number of possible speeds and directions, so newer methods stack lists of faint detections instead of full images, with speedups of 10 to 1,000 times for a small loss in depth."
+   ],
+   "key": "When a signal is too weak to see, collect many noisy looks and align them on the right hypothesis: the signal adds up and the noise doesn't.",
+   "source": {
+    "name": "Rice and Laughlin, arXiv 2010.13791",
+    "url": "https://arxiv.org/abs/2010.13791"
+   },
+   "more": {
+    "name": "Stetzler and colleagues, arXiv 2509.26279",
+    "url": "https://arxiv.org/abs/2509.26279"
+   }
+  },
+  {
+   "id": "es-serestar",
+   "cat": "language",
+   "label": "Spanish",
+   "minutes": 1,
+   "title": "Ser listo or estar listo? Adjectives that flip meaning",
+   "dek": "A dozen common adjectives change meaning depending on the verb, and some of the mix-ups are embarrassing.",
+   "body": [
+    "The usual rule: ser describes what something is by nature, and estar describes a state or condition that can change. For most adjectives that only shifts the nuance. For a handful it changes the meaning outright, so learn them as pairs.",
+    "`Ser listo` means to be clever, `estar listo` to be ready. `Ser aburrido` is to be boring, `estar aburrido` to be bored. `Ser rico` is to be rich, `estar rico` is to taste delicious, and ¡qué rico! is everywhere in Latin America. `Ser malo` is to be bad, `estar malo` to be ill or gone off. `Ser verde` is to be green, `estar verde` to be unripe or inexperienced. `Ser vivo` means sharp, `estar vivo` means alive.",
+    "Two to handle with care. `Ser orgulloso` is arrogant, while `estar orgulloso` is proud of someone, the one you want at a graduation. And `estar bueno` said of food means tasty, but said of a person it means attractive in a fairly forward way. Compare ¿Estás listo? (Are you ready?) with Eres muy lista (You're very clever)."
+   ],
+   "key": "Try it: say one sentence for each half of listo, aburrido and rico about your day, for example: Estoy aburrido porque la película es aburrida.",
+   "source": {
+    "name": "UW–Madison: adjectives that change meaning",
+    "url": "https://wisc.pb.unizin.org/dcsspanishreadingandtranslation/chapter/3-5-adjectives-that-change-meaning-with-ser-and-estar/"
+   },
+   "more": {
+    "name": "Elon.io: ser vs estar adjectives",
+    "url": "https://elon.io/grammar/spanish-latin-america/verbs/ser-estar-haber/ser-vs-estar-adjectives"
+   }
+  },
+  {
+   "id": "es-ahorita",
+   "cat": "language",
+   "label": "Spanish and Mexico",
+   "minutes": 1,
+   "title": "Ahorita: Mexico's 'right now' that can mean later",
+   "dek": "A tiny diminutive that stretches from this second to maybe never, depending on who says it and how.",
+   "body": [
+    "Ahorita is the diminutive of ahora, now. Logically, a little now should mean sooner than now, and sometimes it does: a parent saying ahorita to a child means don't take long. But in Mexico ahorita can also mean in a while, later today, or, said politely to a street seller, probably never. The point is that it softens the answer and avoids a flat no.",
+    "Mexicans have ways to sharpen it. Ahoritita, a double diminutive, means this very second. Ahora mismo means right now. Ya mero means any moment, and ya merito a bit sooner than that. Luego luego means immediately. Linguists at El Colegio de México have studied how ahorita in Mexico City has drifted from strictly now to a vaguer, gentler marker of time.",
+    "Two practical tips. If you need a real time, ask ¿a qué hora?, which is how Mexicans ask about a time of day, and listen for a number. And if you hear ahorita voy, take it as I'm coming, soon-ish."
+   ],
+   "key": "When someone in Mexico says ahorita, read the context, not the dictionary, and ask ¿a qué hora? if timing matters.",
+   "source": {
+    "name": "Mexperience: it's urgent that you wait",
+    "url": "https://www.mexperience.com/its-urgent-that-you-wait/"
+   },
+   "more": {
+    "name": "México Desconocido on ahorita",
+    "url": "https://www.mexicodesconocido.com.mx/que-queremos-decir-los-mexicanos-cuando-decimos-ahorita.html"
+   }
+  },
+  {
+   "id": "field-feather",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Feather sticks: dry tinder from a wet winter wood",
+   "dek": "When everything on the forest floor is soaked, the dry stuff is inside the wood.",
+   "body": [
+    "In a damp Central European December, fallen wood is wet through. Look instead for dead standing wood, a dead branch still on the tree, that isn't rotten. Pine is a good choice, and resinous wood catches even better. Cut pieces about 30 cm long and 5 to 7 cm thick, then split them with a fixed-blade knife and a baton. The inside is usually dry even after days of rain. Make at least three.",
+    "To carve, stand the split piece upright on something firm and hold the top. First smooth one face with small cuts. Then push the blade down the wood with its edge angled slightly in, using the part of the blade nearest the handle for control, and take one long, thin, even shaving. Stop before the bottom so the curl stays attached. Start and finish each cut at the same height and you'll build a dense bundle of fine curls.",
+    "Fine curls take a spark from a ferro rod directly; feed the whole stick into thin kindling, then thicker wood. Never baton with a folding knife, and cut away from your legs. Check the rules first: in Germany open fires in and near woodland need permission, in Bavaria within 100 metres of the forest, so practise at a designated fire place or at home. [Paul Kirtley's guide](https://paulkirtley.co.uk/2013/how-to-make-fantastic-feathersticks/) has step-by-step photos."
+   ],
+   "key": "Try it: split a dry log from your firewood pile and carve one feather stick with 20 attached curls before you ever need one outside.",
+   "source": {
+    "name": "Paul Kirtley: how to make fantastic feathersticks",
+    "url": "https://paulkirtley.co.uk/2013/how-to-make-fantastic-feathersticks/"
+   },
+   "more": {
+    "name": "Wikipedia: feather stick",
+    "url": "https://en.wikipedia.org/wiki/Feather_stick"
+   }
+  },
+  {
+   "id": "camp-water",
+   "cat": "field",
+   "label": "Camping",
+   "minutes": 1,
+   "title": "Keep your water liquid on a winter overnight",
+   "dek": "A frozen bottle means no drink and lots of fuel spent melting snow. A few habits prevent it.",
+   "body": [
+    "Water freezes first where it meets cold air, at the top of the bottle, so the cap and neck ice up and you can't open it. Carry bottles upside down: the ice forms at the bottom and the opening stays clear. Wide-mouth bottles are far less likely to freeze shut than narrow necks.",
+    "Start the day with warm water, since it takes longer to freeze, and keep bottles inside your pack against the back panel or in an insulated sleeve, not in a side pocket or clipped outside. Drink in fewer, longer sips so you open the bottle less often. Hydration hoses freeze quickly, so in hard frost a bottle is the safer choice.",
+    "At night, the simplest trick is to take a well-sealed bottle into your sleeping bag; a hot one also warms your feet, but check the lid is threaded properly first. If you leave bottles outside, bury them upside down in snow, which insulates surprisingly well. Don't leave them loose in the tent vestibule."
+   ],
+   "key": "Before your next cold night out, practise the routine: warm water in, upside down in the pack, and one sealed bottle in your sleeping bag.",
+   "source": {
+    "name": "SectionHiker: keeping bottles from freezing",
+    "url": "https://sectionhiker.com/how-to-keep-your-water-bottles-from-freezing-in-winter/"
+   },
+   "more": {
+    "name": "Advnture: stop water freezing",
+    "url": "https://advnture.com/how-to/stop-water-freezing"
+   }
+  },
+  {
+   "id": "useful-hypothermia",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1,
+   "title": "Hypothermia: shelter, dry layers, then call 112",
+   "dek": "A body temperature below 35 °C is a medical emergency. What helps, and what can make it worse.",
+   "body": [
+    "Hypothermia means a core temperature below 35 °C. Watch for shivering, pale cold skin, lips turning blue or grey, slurred speech, slow breathing, unusual tiredness and confusion. Confusion is the dangerous one, because the person may not realise anything is wrong. In babies, look for a cold, floppy, unusually quiet baby who won't feed.",
+    "Call 112 and get the person out of the wind and wet, indoors if you can. Remove wet clothing and wrap them in dry blankets, a sleeping bag or dry clothes, head covered. Outdoors, put something insulating between them and the cold ground: a pad, a rucksack, even cardboard. If they're fully awake, give a warm, non-alcoholic drink and something sugary. Talk to them and stay with them.",
+    "Don't put them in a hot bath, don't use hot water bottles or heat lamps on the skin, and don't rub their arms and legs. No alcohol. These steps follow [NHS](https://www.nhs.uk/conditions/hypothermia) and British Red Cross advice; a first aid course, for example with the German Red Cross, lets you practise them before a winter hike."
+   ],
+   "key": "For someone very cold: shelter, dry insulation including from the ground, warm sweet drink only if fully awake, no rubbing and no hot bath, and call 112.",
+   "source": {
+    "name": "NHS: hypothermia",
+    "url": "https://www.nhs.uk/conditions/hypothermia"
+   },
+   "more": {
+    "name": "British Red Cross: first aid for hypothermia",
+    "url": "https://redcross.org.uk/first-aid/learn-first-aid/hypothermia"
+   }
+  },
+  {
+   "id": "money-vorab",
+   "cat": "useful",
+   "label": "Money",
+   "minutes": 1,
+   "title": "ETF tax in January: check your cash and allowance now",
+   "dek": "Germany's Vorabpauschale for 2026 will be debited in early January. Here's how big it is.",
+   "body": [
+    "If you hold accumulating ETFs in a German account, your bank will charge tax in the first weeks of January 2027 even though you sold nothing. This is the Vorabpauschale, a minimum taxable return. For 2026 it's based on a base rate of 3.20%, published by the finance ministry in January.",
+    "The formula: the fund value on 1 January 2026, times 3.20%, times 0.7. On 10,000 euros that's 224 euros. It's capped at the fund's actual gain for the year, including distributions, so a fund that fell pays nothing. For equity ETFs, 30% of that is tax-free. At roughly 26.4% tax including the solidarity surcharge, that comes to about 41 euros per 10,000 euros, a bit more with church tax.",
+    "Two checks before New Year. First, your exemption order, the Freistellungsauftrag: the allowance is 1,000 euros a year per person, or 2,000 for couples, and if it has room left no tax is taken. Second, leave enough cash in the linked account. Depending on the broker, a shortfall can mean overdraft interest or a request to pay it in. It's credited against tax when you sell later, so it's a prepayment, not an extra tax."
+   ],
+   "key": "Before 31 December, check your Freistellungsauftrag and leave about 45 euros per 10,000 euros of equity ETFs in your clearing account.",
+   "source": {
+    "name": "Finanztip: the Vorabpauschale explained",
+    "url": "https://www.finanztip.de/indexfonds-etf/etf-steuern/was-ist-die-vorabpauschale/"
+   },
+   "more": {
+    "name": "Haufe: base rate for 2026",
+    "url": "https://www.haufe.de/steuern/finanzverwaltung/18-abs-4-invstg-basiszins-zur-berechnung-der-vorabpauschale_164_481896.html"
+   }
+  },
+  {
+   "id": "law-tyres",
+   "cat": "concept",
+   "label": "German law",
+   "minutes": 1,
+   "title": "Winter tyres in Germany: the road decides, not the date",
+   "dek": "There's no fixed winter-tyre season, and older M+S tyres no longer count.",
+   "body": [
+    "Germany has no calendar rule for winter tyres. Section 2, paragraph 3a of the road traffic regulations applies whenever roads have black ice, packed snow, slush, ice or frost. In those conditions, all four wheels need winter or all-season tyres with the Alpine symbol, a mountain peak with a snowflake. The popular saying about October to Easter has no legal force.",
+    "Since 1 October 2024, tyres marked only M+S no longer count, even old ones. Check the sidewall for the mountain symbol. Driving on the wrong tyres in winter conditions costs 60 euros and one point in Flensburg, 80 euros if you hold up other traffic and 100 if you endanger others. The vehicle owner can also be fined 75 euros and a point, which matters for lent and rental cars.",
+    "Insurance is the bigger risk. After an accident on summer tyres in snow, your comprehensive insurer may cut its payment for gross negligence, and you may share the blame even if someone else caused it. The legal minimum tread is 1.6 mm, but the ADAC recommends at least 4 mm for winter tyres."
+   ],
+   "key": "Try it: check all four tyres today for the Alpine symbol, and measure the tread with a gauge: below 4 mm, plan new tyres.",
+   "source": {
+    "name": "ADAC: winter tyre rules",
+    "url": "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/winterreifenpflicht/"
+   },
+   "more": {
+    "name": "ADAC: the Alpine symbol rule",
+    "url": "https://www.adac.de/news/auto-winterreifen-neue-regel-oktober/"
+   }
+  },
+  {
+   "id": "munich-butterflies",
+   "cat": "concept",
+   "label": "Munich",
+   "minutes": 1,
+   "title": "Tropical butterflies take over the Botanical Garden",
+   "dek": "From Saturday, more than 400 live butterflies fly in a warm greenhouse in Nymphenburg, until early March.",
+   "body": [
+    "The Botanical Garden's winter butterfly show opens on Saturday, 12 December, and runs until 7 March. More than 400 tropical butterflies fly freely in the Aquatic Plant House. The pupae come from butterfly farms in Costa Rica and the Philippines and hatch a few days after arriving, so with luck you'll see a butterfly emerge, lay eggs or caterpillars feeding.",
+    "Entry is by timed ticket: 6.50 euros, or 4.50 reduced, with children under 12 free but needing a ticket from age 4. Book online up to 14 days ahead, paying by credit card, or try the limited same-day quota at the ticket office. The greenhouses are open daily from 9 to 4, with last entry at 3:30, and the garden is closed on 24 and 31 December. It's hot and humid inside, so wear layers; prams have to stay outside.",
+    "Also this weekend: the [Swedish Advent market](https://www.muenchen.de/veranstaltungen/event/wochenende) at the Gustav-Adolf church runs Friday to Sunday, and on Saturday 1860 fans gather for the Giesinger Adventssingen, carol singing in the Grünwalder Stadion."
+   ],
+   "key": "Book a timed slot online before you go, since same-day tickets are limited, and bring a lens cloth: cameras can fog up in the humid house.",
+   "source": {
+    "name": "Botanischer Garten München: tropical butterflies",
+    "url": "https://botmuc.snsb.de/termin/tropical-butterflies/?lang=en"
+   },
+   "more": {
+    "name": "muenchen.de: weekend tips",
+    "url": "https://www.muenchen.de/veranstaltungen/event/wochenende"
+   }
+  },
+  {
+   "id": "skin-bpo",
+   "cat": "concept",
+   "label": "Skin care",
+   "minutes": 1,
+   "title": "Benzoyl peroxide: 2.5% usually works as well as 10%",
+   "dek": "Stronger isn't better for this acne staple. It's mostly just more irritating.",
+   "body": [
+    "Benzoyl peroxide is one of the main first-line acne treatments. It releases oxygen radicals that kill the acne bacterium inside the pores, and it also loosens blocked pores a little. Unlike antibiotics, bacteria don't appear to develop resistance to it, which is why it's often combined with a topical antibiotic: it protects the antibiotic from resistance.",
+    "Pharmacy products come at 2.5%, 5% and 10%. A [review](https://pubmed.ncbi.nlm.nih.gov/19761357/) of the evidence found the three concentrations about equally effective, while irritation, dryness, redness and peeling rise with strength. So 2.5% is a sensible start, especially in winter, when skin is already dry.",
+    "Practical warnings. It bleaches fabric and hair, so use white towels and pillowcases. It inactivates classic tretinoin if applied at the same time, while adapalene is stable alongside it. And it makes skin more sensitive to sun. Talk to a dermatologist if a few months of consistent use don't help."
+   ],
+   "key": "If you use benzoyl peroxide, try 2.5% before anything stronger, and switch to white pillowcases.",
+   "source": {
+    "name": "StatPearls: benzoyl peroxide",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK537220/"
+   },
+   "more": {
+    "name": "Review in Expert Opinion on Pharmacotherapy",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19761357/"
+   }
+  },
+  {
+   "id": "net-aspen",
+   "cat": "concept",
+   "label": "NET research",
+   "minutes": 1,
+   "title": "Small pNETs under 2 cm: why doctors often watch and wait",
+   "dek": "A large European study tested whether skipping surgery for small, symptomless tumours is safe.",
+   "body": [
+    "Many small, non-functioning pancreatic neuroendocrine tumours are found by chance on scans. European ENETS guidance supports active surveillance, regular imaging instead of surgery, for symptomless tumours of 2 cm or less, because pancreatic surgery carries real risks. The ASPEN study, run at 41 centres, set out to test that approach prospectively.",
+    "Its [interim analysis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10364756/), published in 2022, covered 500 patients: 406 under surveillance and 94 operated. After a median of about two years, no one under surveillance developed distant metastases, and only 2% had moved to surgery, mainly because the tumour grew or the pancreatic duct widened. In the surgical group, 13% had severe complications, and about a fifth of removed tumours showed aggressive features.",
+    "The authors conclude surveillance is the preferred, safe option for most of these tumours, but call for a personal decision for tumours over 1 cm, younger patients, growing tumours or a widened duct. Surveillance typically means a CT or MRI every 6 to 12 months. It's an interim result, so longer follow-up is still to come."
+   ],
+   "key": "For a small, symptomless pNET, watching with regular scans is a recognised, evidence-based option to discuss with a specialist NET centre.",
+   "source": {
+    "name": "ASPEN interim analysis, British Journal of Surgery",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10364756/"
+   },
+   "more": {
+    "name": "ASPEN study protocol",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7785972"
+   }
+  },
+  {
+   "id": "quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Five quick questions",
+   "dek": "Answer from memory first. That's what makes it stick.",
+   "quiz": [
+    {
+     "q": "How does shift-and-stack reveal an object too faint for any single image?",
+     "options": [
+      "It uses a larger telescope mirror",
+      "It shifts frames along a guessed path, then adds them",
+      "It removes all the stars and keeps the brightest pixel"
+     ],
+     "a": 1,
+     "why": "If the guessed path matches the object's motion, its light piles up on the same pixels while random noise stays faint."
+    },
+    {
+     "q": "Under right-or-wrong benchmark grading, why do models learn to guess?",
+     "options": [
+      "A guess never scores less than saying I don't know",
+      "Guesses are shorter to generate",
+      "Graders reward longer answers"
+     ],
+     "a": 0,
+     "why": "Wrong and I don't know both score zero, so guessing can only help. A penalty for wrong answers makes abstaining worthwhile below a confidence threshold."
+    },
+    {
+     "q": "What does estar listo mean?",
+     "options": [
+      "To be clever",
+      "To be boring",
+      "To be ready"
+     ],
+     "a": 2,
+     "why": "Ser listo means clever; estar listo means ready. Similar pairs: aburrido, rico, malo, verde, vivo."
+    },
+    {
+     "q": "Someone is very cold and confused after a winter hike. Which step is right?",
+     "options": [
+      "Rub their arms and legs to get blood flowing",
+      "Remove wet clothing and wrap them in dry layers, insulated from the ground",
+      "Put them straight into a hot bath"
+     ],
+     "a": 1,
+     "why": "Shelter, dry insulation including underneath, a warm sweet drink only if fully awake, no rubbing and no hot bath, and call 112."
+    },
+    {
+     "q": "Which tyres meet Germany's winter-tyre rule in snow and ice?",
+     "options": [
+      "Any tyre marked M+S",
+      "Tyres with at least 1.6 mm tread",
+      "Tyres with the Alpine symbol"
+     ],
+     "a": 2,
+     "why": "Since 1 October 2024 only tyres with the mountain-and-snowflake Alpine symbol count. Wrong tyres in winter conditions cost 60 euros and a point."
+    }
+   ]
+  }
+ ]
+}
