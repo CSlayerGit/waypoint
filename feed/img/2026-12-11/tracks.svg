@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" font-family="Overpass, Helvetica, Arial, sans-serif">
+<rect width="640" height="330" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#13242e"/></marker></defs>
+<text x="320" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#13242e">Three trails in snow (animal moving right)</text>
+<line x1="470" y1="48" x2="600" y2="48" stroke="#13242e" stroke-width="2" marker-end="url(#ar)"/>
+<text x="20" y="80" font-size="15" font-weight="700" fill="#c8106f">Fox</text>
+<text x="20" y="99" font-size="13" fill="#13242e">one straight line</text>
+<g fill="#c8106f">
+<ellipse cx="190" cy="90" rx="10" ry="8"/><ellipse cx="250" cy="90" rx="10" ry="8"/><ellipse cx="310" cy="90" rx="10" ry="8"/><ellipse cx="370" cy="90" rx="10" ry="8"/><ellipse cx="430" cy="90" rx="10" ry="8"/><ellipse cx="490" cy="90" rx="10" ry="8"/><ellipse cx="550" cy="90" rx="10" ry="8"/></g>
+<text x="20" y="165" font-size="15" font-weight="700" fill="#a8551b">Hare</text>
+<text x="20" y="184" font-size="13" fill="#13242e">groups of four, long</text>
+<text x="20" y="200" font-size="13" fill="#13242e">hind feet in front</text>
+<g fill="#a8551b">
+<ellipse cx="190" cy="178" rx="6" ry="6"/><ellipse cx="205" cy="164" rx="6" ry="6"/><ellipse cx="240" cy="160" rx="18" ry="6"/><ellipse cx="240" cy="190" rx="18" ry="6"/>
+<ellipse cx="360" cy="178" rx="6" ry="6"/><ellipse cx="375" cy="164" rx="6" ry="6"/><ellipse cx="410" cy="160" rx="18" ry="6"/><ellipse cx="410" cy="190" rx="18" ry="6"/>
+<ellipse cx="530" cy="178" rx="6" ry="6"/><ellipse cx="545" cy="164" rx="6" ry="6"/><ellipse cx="580" cy="160" rx="18" ry="6"/><ellipse cx="580" cy="190" rx="18" ry="6"/></g>
+<text x="216" y="222" font-size="12" fill="#13242e">front</text><text x="246" y="222" font-size="12" fill="#13242e">hind</text>
+<text x="20" y="262" font-size="15" font-weight="700" fill="#3a6a2c">Roe deer</text>
+<text x="20" y="281" font-size="13" fill="#13242e">two-toed hoof slots,</text>
+<text x="20" y="297" font-size="13" fill="#13242e">about 5 by 4 cm</text>
+<g fill="#3a6a2c"><path d="M185,263 h12 q10,4 0,8 h-12 z"/><path d="M185,273 h12 q10,4 0,8 h-12 z"/><path d="M285,285 h12 q10,4 0,8 h-12 z"/><path d="M285,295 h12 q10,4 0,8 h-12 z"/><path d="M385,263 h12 q10,4 0,8 h-12 z"/><path d="M385,273 h12 q10,4 0,8 h-12 z"/><path d="M485,285 h12 q10,4 0,8 h-12 z"/><path d="M485,295 h12 q10,4 0,8 h-12 z"/></g>
+<text x="320" y="322" text-anchor="middle" font-size="12" fill="#4a5960">Simplified sketch, not to scale</text>
+</svg>

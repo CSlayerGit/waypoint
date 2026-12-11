@@ -1,0 +1,408 @@
+{
+ "date": "2026-12-11",
+ "title": "Rare diagnoses, robot minds and tracks in snow",
+ "cards": [
+  {
+   "id": "news-radar",
+   "cat": "news",
+   "label": "AI news",
+   "minutes": 1,
+   "title": "An open AI model helps doctors name rare diseases",
+   "dek": "In a randomised trial, physicians using the 32-billion-parameter RaDaR got 21 points more rare-disease cases right than those using web search.",
+   "body": [
+    "Rare diseases are individually uncommon but collectively huge: thousands of conditions, and patients often wait years for a name. A team led by Tsinghua University and Peking Union Medical College Hospital built RaDaR, a compact reasoning model fine-tuned from an open DeepSeek-R1 distillation on about 49,000 real published cases plus 105,000 synthetic ones. News digests report the work appeared this week in Nature Medicine; we read the [preprint](https://arxiv.org/abs/2606.24510).",
+    "The headline test was a randomised trial: 84 physicians from 28 hospitals, 76 of whom finished, each diagnosed five hard cases. With RaDaR, accuracy was about 49%; with internet search alone, about 28%. Looking back at 113 real patients, the model's top five guesses already held the final diagnosis before doctors wrote down their suspicion in 61% of cases, roughly 1.6 visits earlier.",
+    "The authors list real caveats. About 2,000 rare diseases weren't in the training data, the model reads text only, and the trial used prepared cases, not live clinics. One warning sign: doctors in the RaDaR group were more often confidently wrong, so a good suggestion list still needs a sceptical reader."
+   ],
+   "key": "RaDaR works as a second opinion that widens a doctor's list, not as a verdict; the overconfidence finding is the part to watch.",
+   "source": {
+    "name": "Chen, Zhou, Zhao et al., arXiv preprint 2606.24510",
+    "url": "https://arxiv.org/abs/2606.24510"
+   }
+  },
+  {
+   "id": "robot-rivian-d2",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "Rivian's D2: a driverless R2 built only for Uber",
+   "dek": "Revealed at Rivian's Autonomy and AI Day, the robotaxi is due to carry its first riders in San Francisco and Miami in 2028.",
+   "body": [
+    "On 9 December in Palo Alto, Rivian showed the D2, a driverless version of its upcoming R2 SUV. You can't buy one: it will run only on Uber's network. Instead of a spinning pod on the roof, the lidar sits in the strip above the windscreen, alongside cameras and radar. Rivian says that sensor mix is enough for safe driverless operation; that is the company's claim, not a regulator's finding.",
+    "The plan is first rides in 2028 in San Francisco and Miami, then 25 cities across the US, Canada and Europe by the end of 2031. Uber's deal, signed in March, started with a 300 million dollar investment and could be worth up to 1.25 billion to Rivian, with Uber expected to buy 10,000 robotaxis and holding an option on up to 40,000 more from 2030.",
+    "Plenty can slip. Rivian has no robotaxi self-driving system in service yet, its Georgia factory is still under construction, and driverless permits come city by city. Waymo is already operating, and Motional runs driverless rides on Uber in Las Vegas."
+   ],
+   "key": "Treat 2028 as a target: the D2 still needs factories, software and permits that don't exist yet.",
+   "source": {
+    "name": "The Techlantis",
+    "url": "https://thetechlantis.com/news/rivian-d2-robotaxi-uber-2028"
+   }
+  },
+  {
+   "id": "robot-world-mechanics",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "World Mechanics raises $30M to look inside robot AI",
+   "dek": "A new lab wants to check which physical ideas, like speed and force, a world model has really learned before it drives a robot.",
+   "body": [
+    "World Mechanics launched on 9 December with a 30 million dollar pre-seed round led by Andreessen Horowitz, with Toyota Ventures, Samsung and others joining. Its focus is interpretability for physical AI: the video world models and robot controllers that predict how objects move. Today you can score how well such a model predicts the next frames, but not whether its grasp of physics will hold up somewhere new.",
+    "The founders come from mechanistic interpretability. Chief executive Sonia Joseph studied vision and video models at Mila and worked on Meta's world-model team; co-founder Constantin Venhoff worked with interpretability teams at Google DeepMind, Meta and Anthropic. One example they give: a model trained on dashcam video that seemed to treat its own windscreen wipers as another car.",
+    "There are no named paying customers yet, only early design partners in surgical healthcare and security, and a promise of open-source tools. It's a bet that physical AI will need the same inspection tools language models are getting."
+   ],
+   "key": "Interpretability is moving from chatbots to robots, where a misunderstood concept can mean a dented car rather than a wrong sentence.",
+   "source": {
+    "name": "Andreessen Horowitz",
+    "url": "https://a16z.com/announcement/investing-in-world-mechanics/"
+   },
+   "more": {
+    "name": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/"
+   }
+  },
+  {
+   "id": "oss-openui",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "minutes": 1,
+   "title": "OpenUI: let a model stream real interface components",
+   "dek": "Instead of answering in text, your chatbot sends a compact UI language that renders forms, tables and charts as the tokens arrive.",
+   "image": {
+    "src": "https://opengraph.githubassets.com/1/thesysdev/openui",
+    "alt": "GitHub social card for the thesysdev/openui repository, showing the project name and description",
+    "width": 1200,
+    "height": 600,
+    "credit": "thesysdev/openui",
+    "creditUrl": "https://github.com/thesysdev/openui"
+   },
+   "body": [
+    "OpenUI, from the startup Thesys, gained about 6,000 GitHub stars this week. The idea: you register the components your app allows, the framework writes a system prompt describing them, and the model replies in OpenUI Lang, a short line-based format. A renderer draws the interface progressively while the reply streams, so a booking form or a results table appears piece by piece rather than after a big blob of JSON.",
+    "The project's own benchmark says OpenUI Lang needs about half the tokens of comparable JSON formats across seven test screens, and up to 67% fewer in the best case. Those are vendor numbers. To try it, run `npx @openuidev/cli@latest create` and give your app a name, or open the playground on the [OpenUI site](https://www.openui.com). There are runtimes for React, Vue, Svelte and Angular, and it's MIT licensed.",
+    "A sensible safety property: the model can only use components you registered, so it can't invent arbitrary markup. Also trending: [OpenWorker](https://github.com/andrewyng/openworker), Andrew Ng's MIT-licensed desktop agent that asks before every consequential action."
+   ],
+   "key": "Try it: scaffold the starter app and ask for a sign-up form, then watch it build itself field by field.",
+   "source": {
+    "name": "thesysdev/openui on GitHub",
+    "url": "https://github.com/thesysdev/openui"
+   }
+  },
+  {
+   "id": "theory-signaling",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "minutes": 1,
+   "title": "Signalling games: how meaning emerges from reward",
+   "dek": "Two agents, no shared dictionary, one shared payoff: the philosopher David Lewis showed that's enough for a language to appear.",
+   "body": [
+    "In 1969 David Lewis asked how words get meaning without anyone agreeing on them first. His game: a sender sees the state of the world, say A or B, and sends a signal. A receiver sees only the signal and picks an action. Both win when the action fits the state. Nothing says signal 1 means A; any consistent pairing works.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-11/signaling.svg",
+      "kind": "diagram",
+      "alt": "Diagram of a Lewis signalling game: the world's state goes to a sender, who sends signal 1 or 2 to a receiver, who chooses action A or B; both are rewarded when the action matches the state. Below, a signalling system is always right, while pooling, using the same signal for both states, is right half the time.",
+      "width": 640,
+      "height": 300,
+      "caption": "Any one-to-one code is a winning convention; pooling is a trap."
+     }
+    },
+    "A perfect code is called a signalling system. The philosopher Brian Skyrms showed that even very simple trial-and-error learning usually finds one in the two-state game. With more states, or unequal odds, learners can get stuck in partial pooling, where one signal covers several states.",
+    "This is the seed of research on [emergent communication](https://arxiv.org/abs/1612.07182), where neural agents invent codes to cooperate. It also explains an oversight worry: a code shaped only by reward owes nothing to human language, so reading it takes interpretability work."
+   ],
+   "key": "Meaning can come from coordination alone, which is exactly why a machine-invented code may be useful and still unreadable to us.",
+   "source": {
+    "name": "Stanford Encyclopedia of Philosophy: Convention",
+    "url": "https://plato.stanford.edu/entries/convention/"
+   }
+  },
+  {
+   "id": "concept-base-rate",
+   "cat": "concept",
+   "label": "Concept",
+   "minutes": 1,
+   "title": "Base rates: why a good test can still mislead",
+   "dek": "When a disease is rare, most positive results are false alarms. Counting people instead of percentages makes it obvious.",
+   "body": [
+    "In the EU a disease counts as rare if it affects at most one person in 2,000. Imagine a test that catches 98% of cases and wrongly flags only 5% of healthy people. It sounds excellent. Now run it on 100,000 random people.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-11/base-rate.svg",
+      "kind": "diagram",
+      "alt": "Tree diagram: of 100,000 people, 50 have a 1-in-2,000 disease and 99,950 don't. The test catches 49 of the 50, but a 5% false-alarm rate flags about 5,000 healthy people. Of about 5,050 positives, only 49 are sick, about 1%.",
+      "width": 640,
+      "height": 320,
+      "caption": "Natural frequencies: the healthy majority swamps the true positives."
+     }
+    },
+    "Fifty people have the disease and 49 test positive. But 5% of the 99,950 healthy people is nearly 5,000 false alarms. So a positive result means roughly a 1% chance of disease. Ignoring the starting odds is the [base rate fallacy](https://en.wikipedia.org/wiki/Base_rate_fallacy), and it trips up doctors and juries alike.",
+    "This is why today's RaDaR result is framed as a ranked list, not a yes or no. A patient in a specialist clinic with odd symptoms isn't a random person: the symptoms raise the starting odds a lot, so the same evidence means far more. Bayes' rule is just this bookkeeping, done carefully."
+   ],
+   "key": "Before trusting a positive result, ask how common the thing was in the first place, then count it out with 100,000 imaginary people.",
+   "source": {
+    "name": "Wikipedia: Base rate fallacy",
+    "url": "https://en.wikipedia.org/wiki/Base_rate_fallacy"
+   }
+  },
+  {
+   "id": "es-cuando",
+   "cat": "language",
+   "label": "Spanish",
+   "minutes": 1,
+   "title": "Cuando llegues: the subjunctive for things not yet done",
+   "dek": "After cuando and other time words, Spanish asks one question: has it happened, or is it still ahead?",
+   "body": [
+    "Compare `cuando llueve, no salgo` with `cuando llueva, no saldré`. The first is a habit, so it takes the normal indicative: when it rains, I don't go out. The second is about a future rain that hasn't happened, so it takes the subjunctive. The classic example is `cuando llegues a casa, llámame`: when you get home, call me.",
+    "The same test works for `en cuanto`, `tan pronto como` (as soon as), `hasta que` (until), `después de que` and `mientras`. So `en cuanto sepa algo, te aviso` means as soon as I know something, I'll tell you. Past events use the indicative: `cuando llegué, ya dormía`.",
+    "Two shortcuts. `Antes de que` always takes the subjunctive, even in the past: `salí antes de que lloviera`. And a real question with an accent, `¿cuándo vienes?`, uses the ordinary indicative, because it isn't a time clause at all."
+   ],
+   "key": "Try it: finish the sentence 'Cuando tenga tiempo…' three different ways out loud.",
+   "source": {
+    "name": "Elon.io: Spanish temporal clauses",
+    "url": "https://elon.io/grammar/spanish-latin-america/verbs/future/temporal-clauses"
+   },
+   "more": {
+    "name": "Kwiziq: cuando + subjunctive vs indicative",
+    "url": "https://spanish.kwiziq.com/my-languages/Spanish/view/5062"
+   }
+  },
+  {
+   "id": "es-mande",
+   "cat": "language",
+   "label": "Spanish and Mexico",
+   "minutes": 1,
+   "title": "¿Mande? Mexico's polite way to say 'pardon?'",
+   "dek": "A word that literally means 'command me' is how many Mexicans ask you to repeat yourself.",
+   "body": [
+    "If you don't catch what someone said in Mexico, the polite reply is `¿mande?`. It comes from `mandar`, to order or command, and the old sense is something like at your service. Many Mexican children are taught to say it instead of a bare `¿qué?`, which can sound curt there, especially to older people or strangers.",
+    "You'll also hear it when someone calls your name across a room: a parent shouts your name, you answer `¿mande?`, meaning yes, what do you need? Tone matters. A soft, rising mande is courteous; a loud, stretched-out one sounds irritated.",
+    "Outside Mexico it can sound odd or old-fashioned. In Spain people say `¿cómo?` or `¿perdón?`, and Argentines and Colombians have their own habits. For a learner, mande is a quick way to sound at home in Mexico, while `¿cómo?` works everywhere."
+   ],
+   "key": "In Mexico, swap 'qué' for a gentle 'mande' when you mishear someone; elsewhere, 'cómo' is the safe choice.",
+   "source": {
+    "name": "Insider Spanish: What does mande mean?",
+    "url": "https://insiderspanish.com/posts/mexican-spanish/what-does-mande-mean/"
+   }
+  },
+  {
+   "id": "field-tracks",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Read the snow: fox, hare and deer tracks",
+   "dek": "Fresh snow turns a quiet forest into a guest book. Three trail patterns cover most of what you'll see in Bavaria.",
+   "body": [
+    "Look at the whole trail before the single print. A fox trots in a neat single line, each hind foot landing in the front footprint, like a string of beads. Its print is about 5 by 4 centimetres, narrower and more diamond-shaped than a dog's, and dogs wander about while foxes travel straight.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-11/tracks.svg",
+      "kind": "diagram",
+      "alt": "Simplified sketch of three trails in snow with the animal moving right: a fox leaves one straight line of single prints; a hare leaves repeating groups of four, two small front prints behind two long hind prints; a roe deer leaves two-toed hoof slots in an alternating line.",
+      "width": 640,
+      "height": 330,
+      "caption": "Trail shape first, single print second."
+     }
+    },
+    "Hares bound. Each jump leaves a group of four: two small front prints, then the two long hind feet landing ahead of them. That surprises people, because the prints in front belong to the back legs. Squirrels make a smaller version that ends at a tree.",
+    "Roe deer leave two-toed hoof slots, about 5 by 4 centimetres, pointing the way they walked; red deer slots are nearly twice that. Measure a few prints, not one. And keep your distance: winter food is scarce, and every time a deer flees it burns reserves it needs."
+   ],
+   "key": "Try it: on your next snowy walk, follow one trail for fifty metres and name the animal from the pattern before you look at a single print.",
+   "source": {
+    "name": "Waldwissen: Tracks in the snow, but whose?",
+    "url": "https://www.waldwissen.net/en/forest-ecology/forest-fauna/tracks-in-the-snow-but-whose"
+   },
+   "more": {
+    "name": "Woodland Trust: animal tracks in snow",
+    "url": "https://www.woodlandtrust.org.uk/blog/2017/12/animal-tracks-snow-print-identification/"
+   }
+  },
+  {
+   "id": "camp-deadman",
+   "cat": "field",
+   "label": "Camping",
+   "minutes": 1,
+   "title": "Deadman anchors: pitch a tent where pegs won't hold",
+   "dek": "In soft snow, a peg pushed straight down pulls out. Bury it sideways instead, and let the snow set around it.",
+   "body": [
+    "Start by stamping out the tent platform and each anchor spot with your boots or snowshoes. Packed snow slowly bonds into a firmer mass, a process called sintering, so if you can, give it 30 to 60 minutes before pitching.",
+    "For each guyline, dig a narrow trench about 20 to 30 centimetres deep, at right angles to the line. Tie the line around the middle of a snow stake, a stick, or a stuff sack filled with snow, lay it flat in the trench, backfill and stamp hard. Once all anchors are in, raise the tent and tighten everything. Overnight the snow freezes around the anchor like concrete.",
+    "In the morning, lever out stakes with a shovel or ice axe; sacks may need digging out, so pack the shovel where you can reach it. Don't leave plastic bags or cut cords behind, and pick sticks you can carry out or that belong there anyway."
+   ],
+   "key": "Sideways and buried beats straight down: in snow, the anchor's surface area does the holding.",
+   "source": {
+    "name": "SectionHiker: Dead men in winter",
+    "url": "https://sectionhiker.com/dead-men-in-winter/"
+   }
+  },
+  {
+   "id": "useful-co",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1,
+   "title": "Carbon monoxide: the headache that's really the heater",
+   "dek": "You can't see or smell CO. Know the warning signs, get people out without becoming a casualty, and call 112.",
+   "body": [
+    "Carbon monoxide comes from incomplete burning: faulty gas boilers and water heaters, blocked flues, and especially charcoal grills or heaters used indoors, in garages or in tents. It locks onto your red blood cells in place of oxygen, so you can suffocate without feeling short of breath.",
+    "Early signs are vague: headache, dizziness, nausea, blurred vision, chest tightness. Suspect CO when several people, or pets, in the same room feel ill at once, or when symptoms fade after you leave the house. Severe poisoning causes confusion, collapse, seizures and death.",
+    "First aid: protect yourself first. If you can do it safely, open windows and get everyone into fresh air; never stay inside a room you suspect. Call 112. If someone is unconscious but breathing, use the recovery position; if they aren't breathing normally, start CPR. Even mild cases need a doctor, because oxygen treatment matters. In Munich the poison helpline is 089 19240."
+   ],
+   "key": "If you have a gas boiler, stove or fireplace, fit a CO alarm certified to EN 50291 and refresh your skills on a first-aid course.",
+   "source": {
+    "name": "gesundheit.gv.at (Austrian public health portal): Kohlenmonoxid-Vergiftung",
+    "url": "https://www.gesundheit.gv.at/krankheiten/vergiftungsinformation/vergiftung-kohlenmonoxid"
+   }
+  },
+  {
+   "id": "money-pauschbetrag",
+   "cat": "useful",
+   "label": "Money",
+   "minutes": 1,
+   "title": "Work costs under €1,230? Bunch them into one year",
+   "dek": "Germany's employee allowance means small job expenses often save you nothing. Timing purchases around 31 December can change that.",
+   "body": [
+    "Every employee automatically gets the Arbeitnehmer-Pauschbetrag of 1,230 euros a year for work costs. Your actual Werbungskosten, like a work laptop, a desk, specialist books, union fees or the home-office allowance, only reduce tax if together they beat that figure. Spend 900 euros and you gain nothing; spend 2,000 and your taxable income drops by 770.",
+    "What counts is the year you pay. So if you're near the line, decide where to put big purchases: bring next year's planned equipment forward into December, or push this year's into January, so one year clears 1,230 euros comfortably and the other just takes the allowance.",
+    "Work equipment costing up to 800 euros before VAT, 952 including it, can be deducted in full in the year you buy it. Computers and software can also be written off in one year. Keep receipts, and if your case is complicated, ask a tax adviser or a Lohnsteuerhilfeverein."
+   ],
+   "key": "Add up this year's work costs today: if you're near 1,230 euros, decide whether a planned purchase belongs in December or January.",
+   "source": {
+    "name": "Finanztip: Werbungskostenpauschale",
+    "url": "https://www.finanztip.de/werbungskostenpauschale/"
+   }
+  },
+  {
+   "id": "law-umtausch",
+   "cat": "concept",
+   "label": "German law",
+   "minutes": 1,
+   "title": "Unwanted gift? Exchange is a favour, not a right",
+   "dek": "German shops don't have to take back things you simply dislike. Online orders and faulty goods are different.",
+   "body": [
+    "If a gift was bought in a shop and works fine, there's no legal right to exchange it. Many shops do it anyway as goodwill, often for a voucher, and only on their terms, so ask before buying and keep the receipt.",
+    "Online and phone orders come with a 14-day right of withdrawal, the Widerrufsrecht, that usually starts on delivery. It belongs to the person who ordered, not the recipient, and for a November order it may already have run out by Christmas. Many shops add a gift return option, sometimes until the end of January.",
+    "Faulty goods are covered for two years, shop or online. In the first year the seller must prove the item was fine when sold. New since July 2026: if you choose repair, the warranty is extended once by 12 months. Vouchers with no stated limit generally last three years, counted from the end of the year they were bought."
+   ],
+   "key": "Buying presents now? Ask the shop about exchange, get a gift receipt, and note the online return deadline.",
+   "source": {
+    "name": "Verbraucherzentrale: Geschenke umtauschen",
+    "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498"
+   }
+  },
+  {
+   "id": "munich-stonehenge",
+   "cat": "concept",
+   "label": "Munich",
+   "minutes": 1,
+   "title": "Stonehenge comes to Munich, solstice included",
+   "dek": "The Archaeological State Collection shows about 600 objects and replicas from Britain's stone circle, with rooftop stargazing on 21 December.",
+   "body": [
+    "The exhibition 'Stonehenge. Ancient mysteries, new discoveries' runs at the Archäologische Staatssammlung on Lerchenfeldstraße, near the English Garden, until late August 2027. Lenders include English Heritage, the National Trust, and museums in Salisbury and Wiltshire. Look for the antler picks used to dig the monument, Bronze Age grave goods in gold and amber, and life-size dioramas.",
+    "A Bavarian twist: a rich woman's grave from near Augsburg, with gold and probably Baltic amber, shows how far Bronze Age contacts reached. The museum is open Tuesday to Saturday from 10 to 5, Sunday until 7, and closed on Mondays and on 24, 25 and 31 December.",
+    "Stonehenge is lined up with the midwinter sunset, so the programme marks the solstice. On Monday 21 December at 7 pm there's stargazing on the museum's roof terrace for adults, 4 euros, no booking, cancelled if it's very cloudy. On Saturday 12 December at 7 pm the public observatory hosts a Stonehenge talk."
+   ],
+   "key": "Pair a weekend walk in the English Garden with the exhibition, or save it for the solstice evening on the roof.",
+   "source": {
+    "name": "muenchen.de: Stonehenge exhibition",
+    "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/stonehenge-uralte-geheimnisse-neue-entdeckungen"
+   },
+   "more": {
+    "name": "Accompanying programme (PDF)",
+    "url": "https://www.archaeologie.bayern/fileadmin/mediapool/bilder/sonderausstellungen/stonehenge/Stonehenge_Begleitprogramm_Ansicht.pdf"
+   }
+  },
+  {
+   "id": "skin-azelaic",
+   "cat": "concept",
+   "label": "Skin care",
+   "minutes": 1,
+   "title": "Azelaic acid: gentle on acne and on dark marks",
+   "dek": "A less famous acne treatment that fights bacteria and inflammation, and fades the brown spots pimples leave behind.",
+   "body": [
+    "Azelaic acid is a naturally occurring acid used on the skin as a 20% cream or 15% gel, usually twice a day. It works on several fronts: it slows acne bacteria without the resistance problem of antibiotics, gently reduces clogging in the pores, and calms inflammation.",
+    "Its bonus is pigment. It blocks tyrosinase, an enzyme that makes melanin, mostly in overactive pigment cells, so it helps fade the dark marks that linger after spots heal, especially on darker skin. Trials judge results after 8 to 12 weeks, so give it time.",
+    "Side effects are usually mild: stinging, itching or dryness in the first weeks, which tends to settle. It's generally considered a second-line acne option, and is often regarded as an option during pregnancy, but check with your doctor or pharmacist first. It pairs well with a gentle moisturiser in winter."
+   ],
+   "key": "If acne has left brown marks behind, ask your dermatologist whether azelaic acid fits your routine.",
+   "source": {
+    "name": "Feng et al., Clin Cosmet Investig Dermatol 2024",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11512533/"
+   }
+  },
+  {
+   "id": "net-alpha",
+   "cat": "concept",
+   "label": "NET research",
+   "minutes": 1,
+   "title": "Alpha-emitting radioligands: early NET results",
+   "dek": "Swapping lutetium's beta rays for short-range alpha particles may hit tumour cells harder. ESMO 2026 brought first numbers.",
+   "body": [
+    "Radioligand therapy attaches a radioactive atom to a molecule that docks onto somatostatin receptors on NET cells. Today's standard, lutetium-177, emits beta particles that travel up to about two millimetres. Alpha emitters such as lead-212 and actinium-225 travel less than a tenth of a millimetre but dump far more energy along the way, causing DNA breaks that are hard to repair.",
+    "A congress review of ESMO 2026 summarises early trials. With lead-212 VMT-alpha-NET, in 68 patients, about a third responded at the lower dose and half at the higher, with no dose-limiting toxicities and two serious kidney events. An actinium-225 DOTATATE study saw one complete and eight partial responses among 15 patients, but follow-up was only four months.",
+    "These are small, early studies, often in mixed NET groups. The open questions are long-term effects on kidneys and bone marrow and how long control lasts. Anyone interested should ask their NET centre about trials."
+   ],
+   "key": "Alpha radioligands look promising but are still experimental; long-term kidney and marrow safety is the key unanswered question.",
+   "source": {
+    "name": "EMJ Oncology: ESMO 2026 and neuroendocrine oncology",
+    "url": "https://www.emjreviews.com/oncology/congress-review/esmo-2026-and-the-next-chapter-in-neuroendocrine-oncology-j13126/"
+   }
+  },
+  {
+   "id": "quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Five quick questions",
+   "dek": "Check what stuck from today's stops.",
+   "quiz": [
+    {
+     "q": "A test catches 98% of a 1-in-2,000 disease and gives 5% false alarms. Roughly what share of positives are truly sick?",
+     "options": [
+      "About 98%",
+      "About 50%",
+      "About 1%"
+     ],
+     "a": 2,
+     "why": "About 49 true positives get buried under nearly 5,000 false alarms among 100,000 people."
+    },
+    {
+     "q": "Which sentence correctly talks about a future event?",
+     "options": [
+      "Cuando llegues a casa, llámame.",
+      "Cuando llegas a casa, llámame mañana.",
+      "Cuando llegaste a casa, llámame."
+     ],
+     "a": 0,
+     "why": "A pending event after cuando takes the subjunctive: llegues."
+    },
+    {
+     "q": "In a hare's group of four prints, which ones are in front?",
+     "options": [
+      "The small front feet",
+      "The long hind feet",
+      "They're side by side in a square"
+     ],
+     "a": 1,
+     "why": "Hares swing their long hind legs past the front ones, so the hind prints land ahead."
+    },
+    {
+     "q": "In a Lewis signalling game, what makes a signal mean something?",
+     "options": [
+      "A rule fixed before the game",
+      "Consistent use that both players are rewarded for",
+      "The signal's resemblance to the state"
+     ],
+     "a": 1,
+     "why": "Any one-to-one code works; meaning comes from coordination and shared reward."
+    },
+    {
+     "q": "In the RaDaR trial, roughly how accurate were doctors with the model versus with web search alone?",
+     "options": [
+      "About 49% versus 28%",
+      "About 90% versus 50%",
+      "About the same"
+     ],
+     "a": 0,
+     "why": "Assisted physicians scored 21 percentage points higher, about 49% against 28%."
+    }
+   ]
+  }
+ ]
+}

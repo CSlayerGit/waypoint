@@ -1086,6 +1086,349 @@
     "s": 0.179,
     "by": "auto"
    }
+  ],
+  "2026-12-11|camp-deadman": [
+   {
+    "d": "2026-12-10",
+    "id": "camp-water",
+    "t": "Keep your water liquid on a winter overnight",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.195,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-camp-condensation",
+    "t": "Why your winter tent gets wet inside, and the fix",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.17,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "camp-winter",
+    "t": "Winter camping: insulate from the ground up",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.138,
+    "by": "auto"
+   }
+  ],
+  "2026-12-11|concept-base-rate": [
+   {
+    "d": "2026-12-08",
+    "id": "theory-detect",
+    "t": "Why AI detectors hit a mathematical ceiling",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.052,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "concept-rule3",
+    "t": "The rule of three: what a perfect streak proves",
+    "l": "Concept",
+    "c": "concept",
+    "s": 0.154,
+    "by": "auto"
+   }
+  ],
+  "2026-12-11|es-cuando": [
+   {
+    "d": "2026-11-38",
+    "id": "x-es-ojala",
+    "t": "Ojalá: one word, three kinds of wishing",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.258,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "es-pretimp",
+    "t": "Preterite or imperfect? Snapshot versus backdrop",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.211,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "es-serestar",
+    "t": "Ser listo or estar listo? Adjectives that flip meaning",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.114,
+    "by": "auto"
+   }
+  ],
+  "2026-12-11|es-mande": [
+   {
+    "d": "2026-12-10",
+    "id": "es-ahorita",
+    "t": "Ahorita: Mexico's 'right now' that can mean later",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.245,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "es-nahuatl",
+    "t": "Aguacate, tomate, coyote: Spanish words from Nahuatl",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.214,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "es-posadas",
+    "t": "Las Posadas: Mexico's nine nights before Christmas",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.161,
+    "by": "auto"
+   }
+  ],
+  "2026-12-11|field-tracks": [
+   {
+    "d": "2026-12-09",
+    "id": "field-groedel",
+    "t": "Microspikes: grip on icy trails, and where they stop",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.193,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "field-avalanche",
+    "t": "Read the avalanche bulletin before a winter hike",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.145,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "field-feather",
+    "t": "Feather sticks: dry tinder from a wet winter wood",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.137,
+    "by": "auto"
+   }
+  ],
+  "2026-12-11|law-umtausch": [
+   {
+    "d": "2026-12-10",
+    "id": "law-tyres",
+    "t": "Winter tyres in Germany: the road decides, not the date",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.1,
+    "by": "auto"
+   }
+  ],
+  "2026-12-11|money-pauschbetrag": [
+   {
+    "d": "2026-12-09",
+    "id": "money-handwerker",
+    "t": "Tradesperson bills: pay before 31 December to save tax",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.323,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "money-vorab",
+    "t": "ETF tax in January: check your cash and allowance now",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.302,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-money-loss",
+    "t": "Two brokers? Request a loss certificate by 15 December",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.21,
+    "by": "auto"
+   }
+  ],
+  "2026-12-11|munich-stonehenge": [
+   {
+    "d": "2026-12-10",
+    "id": "munich-butterflies",
+    "t": "Tropical butterflies take over the Botanical Garden",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.182,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "munich-dec",
+    "t": "Munich this December: markets, Krampus and Tollwood",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.166,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-munich-skate",
+    "t": "Ice skating in Munich: two rinks to try",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.136,
+    "by": "auto"
+   }
+  ],
+  "2026-12-11|net-alpha": [
+   {
+    "d": "2026-12-09",
+    "id": "net-radioligand",
+    "t": "Radioligand therapy for NETs: an approval and a setback",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.33,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "net-followup",
+    "t": "After pNET surgery: a score for how long to follow up",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.256,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "net-aspen",
+    "t": "Small pNETs under 2 cm: why doctors often watch and wait",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.187,
+    "by": "auto"
+   }
+  ],
+  "2026-12-11|news-radar": [
+   {
+    "d": "2026-12-10",
+    "id": "theory-hallucinate",
+    "t": "Why language models guess: hallucination as a grading bug",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.082,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "news-dwarf",
+    "t": "Claude helps spot a dwarf-planet candidate in old data",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.171,
+    "by": "auto"
+   }
+  ],
+  "2026-12-11|oss-openui": [
+   {
+    "d": "2026-12-09",
+    "id": "oss-devtools-mcp",
+    "t": "Chrome DevTools MCP: let your coding agent see the browser",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.196,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "oss-context-mode",
+    "t": "Context Mode: keep tool output out of your agent's context",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.203,
+    "by": "auto"
+   }
+  ],
+  "2026-12-11|robot-world-mechanics": [
+   {
+    "d": "2026-12-07",
+    "id": "robot-spirit",
+    "t": "Spirit v1.8: a robot model that needs 10× less data",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.156,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "robot-amd-robotec",
+    "t": "AMD buys Robotec.ai to test robots in simulation",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.217,
+    "by": "auto"
+   }
+  ],
+  "2026-12-11|skin-azelaic": [
+   {
+    "d": "2026-12-08",
+    "id": "skin-acne",
+    "t": "Acne: what the dermatology guideline recommends",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.347,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-skin-winter",
+    "t": "Acne in winter: keep treating, keep the skin calm",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.285,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "skin-bpo",
+    "t": "Benzoyl peroxide: 2.5% usually works as well as 10%",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.268,
+    "by": "auto"
+   }
+  ],
+  "2026-12-11|useful-co": [
+   {
+    "d": "2026-12-09",
+    "id": "camp-canister",
+    "t": "Why gas stoves sputter in the cold, and the fixes",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.067,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-07",
+    "id": "useful-cpr",
+    "t": "Hands-only CPR: five steps that save lives",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.202,
+    "by": "auto"
+   }
   ]
  },
  "rejected": [
@@ -1134,7 +1477,23 @@
   "2026-12-10|robot-burro > 2026-11-38|x-robot-digit",
   "2026-12-10|robot-burro > 2026-12-08|robot-anyshot",
   "2026-12-10|robot-burro > 2026-12-09|robot-amd-robotec",
-  "2026-12-10|theory-hallucinate > 2026-12-07|lesson-mdl"
+  "2026-12-10|theory-hallucinate > 2026-12-07|lesson-mdl",
+  "2026-12-11|concept-base-rate > 2026-11-38|x-net-grade",
+  "2026-12-11|concept-base-rate > 2026-11-38|x-wer",
+  "2026-12-11|news-radar > 2026-12-07|news-crypto",
+  "2026-12-11|news-radar > 2026-12-09|news-msft-law",
+  "2026-12-11|oss-openui > 2026-11-38|x-oss-magnitude",
+  "2026-12-11|oss-openui > 2026-12-07|oss-strata",
+  "2026-12-11|robot-rivian-d2 > 2026-11-38|x-robot-digit",
+  "2026-12-11|robot-rivian-d2 > 2026-12-09|robot-amd-robotec",
+  "2026-12-11|robot-rivian-d2 > 2026-12-10|robot-norinco",
+  "2026-12-11|robot-world-mechanics > 2026-11-38|x-robot-digit",
+  "2026-12-11|robot-world-mechanics > 2026-12-10|robot-burro",
+  "2026-12-11|theory-signaling > 2026-12-07|lesson-mdl",
+  "2026-12-11|theory-signaling > 2026-12-09|theory-diffusion",
+  "2026-12-11|theory-signaling > 2026-12-10|theory-hallucinate",
+  "2026-12-11|useful-co > 2026-12-08|camp-winter",
+  "2026-12-11|useful-co > 2026-12-09|useful-choking"
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }
