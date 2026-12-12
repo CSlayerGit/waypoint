@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Cell switches, Krampus runs and thin ice",
+    "file": "feed/2026-12-12.json",
+    "lessons": [
+      "Double descent",
+      "Protein phosphorylation (kinases)",
+      "Accidental se (se me olvidó)",
+      "Seven-point piñata",
+      "Snowshoe technique and terrain",
+      "Sleeping bag temperature ratings (ISO 23537)",
+      "Thin ice safety and rescue",
+      "Frühstart-Rente",
+      "Tenant heating rights (minimum temperature)",
+      "Niacinamide for acne",
+      "Cabozantinib for NETs (CABINET)"
+    ],
+    "audio": true
+  },
+  {
     "date": "2026-12-11",
     "title": "Rare diagnoses, robot minds and tracks in snow",
     "file": "feed/2026-12-11.json",

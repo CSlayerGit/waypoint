@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" font-family="Overpass, Helvetica, Arial, sans-serif">
+<rect width="640" height="300" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#13242e"/></marker></defs>
+<text x="320" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#13242e">Phosphorylation: the cell's on/off switch</text>
+<ellipse cx="120" cy="150" rx="82" ry="50" fill="#f3f1e6" stroke="#13242e" stroke-width="2"/>
+<text x="120" y="146" text-anchor="middle" font-size="15" font-weight="700" fill="#13242e">Protein</text>
+<text x="120" y="166" text-anchor="middle" font-size="13" fill="#4a5960">switched off</text>
+<ellipse cx="520" cy="150" rx="82" ry="50" fill="#ffffff" stroke="#c8106f" stroke-width="2.5"/>
+<text x="520" y="146" text-anchor="middle" font-size="15" font-weight="700" fill="#13242e">Protein</text>
+<text x="520" y="166" text-anchor="middle" font-size="13" fill="#c8106f">switched on</text>
+<circle cx="590" cy="112" r="17" fill="#c8106f"/>
+<text x="590" y="117" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">P</text>
+<path d="M206,132 L432,132" fill="none" stroke="#13242e" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="320" y="74" text-anchor="middle" font-size="15" font-weight="700" fill="#c8106f">Kinase</text>
+<text x="320" y="94" text-anchor="middle" font-size="13" fill="#13242e">moves a phosphate from ATP onto</text>
+<text x="320" y="112" text-anchor="middle" font-size="13" fill="#13242e">a serine, threonine or tyrosine</text>
+<path d="M434,170 L208,170" fill="none" stroke="#13242e" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="320" y="198" text-anchor="middle" font-size="15" font-weight="700" fill="#3a6a2c">Phosphatase</text>
+<text x="320" y="216" text-anchor="middle" font-size="13" fill="#13242e">removes it again</text>
+<text x="320" y="272" text-anchor="middle" font-size="14" fill="#13242e">Humans have about 500 kinases. For most tagged sites, nobody knows which one does it.</text>
+</svg>

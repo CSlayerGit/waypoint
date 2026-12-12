@@ -1,0 +1,440 @@
+{
+  "date": "2026-12-12",
+  "title": "Cell switches, Krampus runs and thin ice",
+  "cards": [
+    {
+      "id": "news-kinome",
+      "cat": "news",
+      "label": "AI news",
+      "minutes": 1,
+      "title": "AlphaFold Kinome guesses who flips each cell switch",
+      "dek": "Google DeepMind released more than 150 million predictions of which enzyme tags which protein site, across six species.",
+      "body": [
+        "Cells pass signals by sticking small phosphate tags onto proteins, and enzymes called kinases do the tagging. Researchers have mapped huge numbers of tagged sites, but DeepMind says that for over 95% of them nobody knows which kinase is responsible. Its new model, [AlphaFold Kinome](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/), is built on AlphaFold 3 and models the kinase and the full-length target protein together in 3D.",
+        "For each site it ranks every candidate kinase. In DeepMind's benchmark of 372 human kinases, a known kinase landed in the top 12 on average, against the top 33 for lab peptide screens. Trained only on human and mouse data, it still put the right yeast kinase at a median rank of 4, and one yeast prediction was checked in living cells.",
+        "Each site also gets a trust tier, and the weakest tier is flagged so scientists don't lean on a poor guess. The predictions sit in the [AlphaFold Database](https://alphafold.ebi.ac.uk/), free for non-commercial research under a CC BY-NC licence. These are benchmark figures from the company and its preprint, not yet peer-reviewed."
+      ],
+      "key": "AlphaFold Kinome turns a hunt through hundreds of kinases into a short, ranked shortlist, with an honest flag where it isn't sure.",
+      "source": {
+        "name": "Google DeepMind blog, 10 Dec 2026",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      },
+      "more": {
+        "name": "EMBL: AlphaFold Database to integrate kinase data",
+        "url": "https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/"
+      }
+    },
+    {
+      "id": "robot-bfl-mimic",
+      "cat": "robotics",
+      "label": "Robotics",
+      "minutes": 1,
+      "title": "FLUX maker Black Forest Labs buys robot-hand startup",
+      "dek": "The Freiburg image-model company is acquiring Zurich's mimic robotics and launching a robotics division.",
+      "body": [
+        "Black Forest Labs, best known for the FLUX image models, is buying mimic robotics, a 2024 spin-out from ETH Zurich that builds dexterous robot hands, a wearable device for recording human demonstrations, and the software that controls them. The price wasn't disclosed; the company only calls it a nine-figure deal and the largest robotics startup acquisition in Europe, both company claims.",
+        "More than 60 mimic staff join, taking the combined team to about 175, with Zurich as a third hub next to Freiburg and San Francisco. The idea behind the deal is that a model trained to predict video can learn to predict actions too. A joint model, FLUX-mimic, was announced in July and is said to run robots tested at Audi.",
+        "The new unit plans to sell complete robot systems to manufacturers and to license its models, including open-weight releases. That mirrors how the company launched FLUX: open models to build a community, paid ones for business. Whether video skill really transfers to reliable factory hands is the open question."
+      ],
+      "key": "A European generative-AI lab is betting that models which imagine video can also steer robot hands.",
+      "source": {
+        "name": "Tech.eu, 10 Dec 2026",
+        "url": "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/"
+      },
+      "more": {
+        "name": "The Robot Report: Black Forest Labs acquires mimic robotics",
+        "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/"
+      }
+    },
+    {
+      "id": "robot-termit",
+      "cat": "robotics",
+      "label": "Robotics",
+      "minutes": 1,
+      "title": "Germany starts building 2,000 ground robots for Ukraine",
+      "dek": "A German-Ukrainian joint venture has begun series production of the TerMIT tracked robot in Lower Saxony.",
+      "body": [
+        "Quantum Tencore Industries is a joint venture between the Bavarian drone maker Quantum Systems and the Ukrainian firm Tencore. Ukrainian outlets reported this week that production of Tencore's TerMIT robot has started with an unnamed industrial partner in Lower Saxony. The first order is for 2,000 units for Ukraine's forces, paid for by the German defence ministry.",
+        "TerMIT is a remote-controlled tracked vehicle of roughly 570 kilograms. With a cargo bed it carries up to 270 kilograms, less when armoured, and modules turn it into a casualty carrier or a weapons platform. Ukraine has used it since 2023 or 2024, depending on the source, mainly to move supplies where people would be exposed.",
+        "The order was first announced in June with delivery planned within about a year. No price or monthly output has been published. The bigger shift is industrial: Ukrainian battlefield designs are now being mass-produced in Germany, and ground robots are being bought by the thousand, not the dozen."
+      ],
+      "key": "Ground robots are moving from prototypes to factory lines, and one of those lines is now in Germany.",
+      "source": {
+        "name": "UNITED24 Media, 10 Dec 2026",
+        "url": "https://united24media.com/defense-tech/german-ukrainian-venture-launches-production-of-2000-termit-ground-robots-for-ukraine-25114"
+      },
+      "more": {
+        "name": "Defence Network: the June announcement (German)",
+        "url": "https://defence-network.com/quantum-tencore-industries-land-drohnen/"
+      }
+    },
+    {
+      "id": "oss-openworker",
+      "cat": "oss",
+      "label": "Open-source spotlight",
+      "minutes": 1,
+      "title": "OpenWorker: a local AI coworker that asks first",
+      "dek": "Andrew Ng's open-source desktop agent aims to hand back finished documents, reports and reviewed code, not chat.",
+      "image": {
+        "src": "https://opengraph.githubassets.com/1/andrewyng/openworker",
+        "alt": "GitHub social card for the andrewyng/openworker repository",
+        "width": 1200,
+        "height": 630,
+        "credit": "andrewyng/openworker",
+        "creditUrl": "https://github.com/andrewyng/openworker"
+      },
+      "body": [
+        "[OpenWorker](https://github.com/andrewyng/openworker) is a desktop app with a local Python agent server. You give it a task, such as turning meeting notes into a brief or scanning a project's dependencies, and it works through your files and connected apps. Its first specialist mode is security: code scanning, cloud configuration audits and incident triage. It was one of GitHub's top trending repositories this week, passing 23,000 stars.",
+        "The interesting part is the safety design. Writing, sending and shell commands need your approval by default. Approvals can become standing rules, a reviewer model can handle routine ones, and a list of irreversible actions always needs a human. Every tool call is logged with who approved it, and agents can run in a sandbox with only the folders you choose.",
+        "It works with the big model providers and with local models through Ollama, LM Studio or llama.cpp, and it keeps keys and conversations on your machine. To try it, download the Mac or Windows app from the README, or clone the repo and run the setup script. It is in open beta, under the MIT licence."
+      ],
+      "key": "Try it: give OpenWorker a folder of notes, ask for a one-page brief, and watch which actions it stops to ask about.",
+      "source": {
+        "name": "andrewyng/openworker on GitHub",
+        "url": "https://github.com/andrewyng/openworker"
+      }
+    },
+    {
+      "id": "theory-double-descent",
+      "cat": "theory",
+      "label": "Theoretical AI",
+      "minutes": 1,
+      "title": "Double descent: why huge models don't just memorise",
+      "dek": "Classic statistics says too many parameters means overfitting. Modern networks break that rule, with one bump on the way.",
+      "body": [
+        "The textbook picture is a U-shaped curve. A tiny model underfits, a larger one generalises well, and a model big enough to fit every training example exactly starts memorising noise, so its error on new data climbs. By that logic, networks with billions of parameters should be hopeless. In practice they often work best.",
+        {
+          "image": {
+            "src": "feed/img/2026-12-12/double-descent.svg",
+            "kind": "diagram",
+            "alt": "Line chart of error against model size. Training error falls to zero at the interpolation threshold, where parameters roughly equal training examples. Test error dips, spikes sharply at that threshold, then falls again and stays low for much larger models.",
+            "width": 640,
+            "height": 320,
+            "caption": "Test error peaks where the model can only just fit the training data, then falls again."
+          }
+        },
+        "[Belkin and colleagues](https://www.pnas.org/doi/10.1073/pnas.1903070116) named the fuller picture in 2019. Error falls, then spikes at the interpolation threshold, where the parameter count roughly equals the number of training examples. Beyond it, error falls a second time. At the threshold, only one awkward, wiggly solution fits the data. With far more parameters, many solutions fit, and training tends to find a smooth, simple one.",
+        "[Nakkiran and colleagues](https://arxiv.org/abs/1912.02292) found the same bump in deep networks, both as models grow and as training runs longer. Label noise makes the spike worse. Oddly, near the threshold, adding more data can briefly hurt, because it moves the danger zone."
+      ],
+      "key": "Overfitting is worst when a model can only just memorise its data; far past that point, size can help again.",
+      "source": {
+        "name": "Belkin, Hsu, Ma & Mandal, PNAS 2019",
+        "url": "https://www.pnas.org/doi/10.1073/pnas.1903070116"
+      },
+      "more": {
+        "name": "Nakkiran et al., Deep Double Descent (arXiv)",
+        "url": "https://arxiv.org/abs/1912.02292"
+      }
+    },
+    {
+      "id": "concept-phospho",
+      "cat": "concept",
+      "label": "Concept",
+      "minutes": 1,
+      "title": "Phosphorylation: the tag that switches proteins",
+      "dek": "Today's AlphaFold news is about this tiny chemical edit, one of the main ways a cell turns signals into action.",
+      "body": [
+        "A phosphate group is a phosphorus atom wrapped in oxygen, carrying a strong negative charge. When an enzyme called a kinase takes one from the cell's energy molecule ATP and attaches it to a serine, threonine or tyrosine on a protein, that charge can change the protein's shape. The new shape may switch it on, switch it off, or make it stick to a partner.",
+        {
+          "image": {
+            "src": "feed/img/2026-12-12/kinase-switch.svg",
+            "kind": "diagram",
+            "alt": "Diagram of a protein switching between off and on. An arrow labelled kinase adds a phosphate from ATP onto a serine, threonine or tyrosine. A return arrow labelled phosphatase removes it. A note says humans have about 500 kinases and for most tagged sites nobody knows which one is responsible.",
+            "width": 640,
+            "height": 300,
+            "caption": "Simplified: depending on the protein, a phosphate can switch it on or off."
+          }
+        },
+        "Enzymes called phosphatases remove the tag again, so the switch is reversible and fast. Chains of kinases tagging kinases amplify a signal: one hormone at the cell surface can change thousands of proteins inside within seconds. That is how cells decide to grow, divide, move or die.",
+        "Because faulty kinases drive many cancers, a large family of drugs, the kinase inhibitors, simply blocks them. The full [human kinome](https://en.wikipedia.org/wiki/Protein_phosphorylation) holds roughly 500 kinases, which is why matching each tag to its kinase is such a hard puzzle."
+      ],
+      "key": "A kinase adds a charged phosphate that reshapes a protein; a phosphatase takes it off. That on-off pair runs much of cell signalling.",
+      "source": {
+        "name": "Wikipedia: Protein phosphorylation",
+        "url": "https://en.wikipedia.org/wiki/Protein_phosphorylation"
+      }
+    },
+    {
+      "id": "es-se-me",
+      "cat": "language",
+      "label": "Spanish",
+      "minutes": 1,
+      "title": "Se me olvidó: the no-fault way to say oops",
+      "dek": "Spanish lets the keys get lost on you, rather than you losing the keys.",
+      "body": [
+        "Compare `Rompí el vaso`, I broke the glass, with `Se me rompió el vaso`. The second says the glass broke, and it happened to me. The pattern is se, then a pronoun for the person affected, then a verb that agrees with the thing: `se me cayó el café`, `se me cayeron los platos`. It frames the event as an accident, with no blame.",
+        "It runs on a handful of everyday verbs: olvidar, caer, romper, perder, acabar, quedar and escapar. `Se nos acabó la leche`, we ran out of milk. `Se le quedaron las llaves en casa`, she left her keys at home. `Se les escapó el gato`, their cat got out. Any tense works: `siempre se me olvidan los nombres`.",
+        "To say who, add a and the person: `A Juan se le olvidó la cartera`. With me, te or nos this adds emphasis: `a mí se me olvidó`. Keep the order se, pronoun, verb. Saying `olvidé la cita` isn't wrong, but it sounds like you take the responsibility. There's more practice in this [guide to the accidental se](https://elon.io/grammar/spanish-latin-america/verbs/passive-impersonal/accidental-se)."
+      ],
+      "key": "Try it: say three small mishaps from your week out loud with se me, like se me olvidó el paraguas.",
+      "source": {
+        "name": "Elon.io: Accidental se",
+        "url": "https://elon.io/grammar/spanish-latin-america/verbs/passive-impersonal/accidental-se"
+      }
+    },
+    {
+      "id": "es-pinata",
+      "cat": "language",
+      "label": "Spanish and Mexico",
+      "minutes": 1,
+      "title": "The seven-point piñata and what it stands for",
+      "dek": "Mexico's Christmas piñata began as a teaching tool, and every part of it has a meaning.",
+      "body": [
+        "From 16 to 24 December, each night of the posadas usually ends with a piñata. The classic Christmas design is a star with seven cone-shaped points. In the traditional reading, the points are the seven deadly sins: pride, greed, lust, anger, gluttony, envy and sloth. The bright colours and shiny paper stand for temptation, looking attractive from the outside.",
+        "The blindfold is faith, the stick is virtue, and the sweets and fruit that pour out are the reward for not giving up. Older posadas filled the piñata with sugar cane, tejocotes, oranges and peanuts. It was traditionally built around a clay pot, an olla de barro, though cardboard is now common because it's lighter and safer.",
+        "According to [UNAM](https://unamglobal.unam.mx/global_revista/la-pinata-otro-recurso-de-la-evangelizacion/), Augustinian friars in Acolman, near Teotihuacán, used these celebrations from 1586 to teach Christianity. Theories that the piñata began in China or with the Maya are less certain. Whoever swings, everyone sings, starting with dale, dale, dale."
+      ],
+      "key": "Useful words: el pico (point), la olla de barro (clay pot), vendar los ojos (to blindfold), romper la piñata.",
+      "source": {
+        "name": "México Desconocido: Piñata de 7 picos",
+        "url": "https://www.mexicodesconocido.com.mx/pinata-de-7-picos-historia-significado-e-instrucciones-para-hacerla.html"
+      },
+      "more": {
+        "name": "UNAM Global: La piñata, otro recurso de la evangelización",
+        "url": "https://unamglobal.unam.mx/global_revista/la-pinata-otro-recurso-de-la-evangelizacion/"
+      }
+    },
+    {
+      "id": "field-snowshoe",
+      "cat": "field",
+      "label": "Outdoors",
+      "minutes": 1,
+      "title": "First snowshoe hike: pick gentle terrain",
+      "dek": "Snowshoes are easy to learn, but they shine on rolling ground and struggle on steep slopes.",
+      "body": [
+        "The German Alpine Club suggests routes that stay below about 25 degrees with few long traverses. Flat valleys, plateaus and rolling meadows are ideal. Above 30 degrees, snowshoes are much harder work than skis. Maps with a slope layer, such as [alpenvereinaktiv](https://www.alpenvereinaktiv.com/), show you where the steep ground is before you go.",
+        "Walk with feet hip-width apart so you don't tread on your own frames. Going up, lift each shoe forward in a slight arc and press it down firmly. On steeper bits, zigzag; on firm snow, flip up the heel lift. Going down in soft snow, lean back slightly onto your heels and take short, quick steps. Practise on a small slope first.",
+        "Off marked trails, carry an avalanche transceiver, probe and shovel, know how to use them, and stay home at danger level 4 or 5. Many wildlife protection zones apply from 15 December: animals are surviving on stored fat, and every flight costs them. Stick to the routes that avoid these zones."
+      ],
+      "key": "Try it: for a first outing, choose a marked snowshoe trail or a flat valley, and check the avalanche bulletin the evening before.",
+      "source": {
+        "name": "DAV: Schneeschuhgehen – Tourenwahl, Spuranlage, Technik",
+        "url": "https://www.alpenverein.de/artikel/schneeschuhgehen-tourenwahl-technik_cc385e62-5910-41a5-a14c-5b0b1ddae9b1"
+      },
+      "more": {
+        "name": "DAV: 10 recommendations for snowshoe hiking",
+        "url": "https://www.alpenverein.de/artikel/schneeschuh-wandern-10-dav-empfehlungen_df587e6a-df53-42ba-8492-9f8af691e388"
+      }
+    },
+    {
+      "id": "camp-bag-rating",
+      "cat": "field",
+      "label": "Camping",
+      "minutes": 1,
+      "title": "Sleeping bag ratings: comfort, limit and extreme",
+      "dek": "Three numbers on the label, and only one of them is meant for a good night.",
+      "body": [
+        "Most European bags are tested to the standard [ISO 23537](https://www.iso.org/standard/82789.html), last revised in 2022. A thermal manikin lies in the bag on a standard foam mat while the lab lowers the temperature. The result is three figures, each describing a different kind of night.",
+        "Comfort is the lowest temperature at which a typical person can sleep relaxed and well. Limit is where someone curled up and fighting the cold can still sleep through. Extreme is an emergency figure: about six hours of survival while curled up, with real risk of frostbite. Some brands put the limit figure in the product name, so the name sounds warmer than a comfortable night.",
+        "For winter in Central Europe, plan around the comfort number, especially if you sleep cold. The test assumes a mat underneath, so a thin summer pad on frozen ground ruins any rating. Eat before bed, wear a dry base layer and hat, and remember the standard doesn't cover quilts or bags rated below minus 20."
+      ],
+      "key": "Choose a winter bag by its comfort rating, not the number in its name, and pair it with a properly insulated mat.",
+      "source": {
+        "name": "Rab: Sleeping bag temperature ratings explained",
+        "url": "https://rab.equipment/uk/rab-lab/sleeping-bag-temperature-ratings-explained"
+      }
+    },
+    {
+      "id": "useful-ice",
+      "cat": "useful",
+      "label": "Useful human",
+      "minutes": 1,
+      "title": "Thin ice: how thick, and what to do if it breaks",
+      "dek": "Frozen lakes tempt early, but ice needs several days of hard frost before it carries anyone.",
+      "body": [
+        "Germany's lifesaving society DLRG says to stay off until ice is at least 15 centimetres thick on lakes and 20 on flowing water. Only use surfaces the local authority has released. Ice is thinner at dark patches, under snow, near reeds, at inflows and outflows, and on reservoirs. Never go alone. If it cracks visibly, go back exactly the way you came.",
+        {
+          "image": {
+            "src": "feed/img/2026-12-12/ice-thickness.svg",
+            "kind": "diagram",
+            "alt": "Scale of ice thickness from 0 to 30 centimetres. Under 15 centimetres is marked stay off, 15 to 25 only if released by the authorities, over 25 safer. Markers note that 10 centimetres may hold one person, 15 is the DLRG minimum on lakes, 20 the minimum on flowing water, and 25 is considered safe.",
+            "width": 640,
+            "height": 300,
+            "caption": "Thresholds from the DLRG; local conditions can make ice weaker than its thickness suggests."
+          }
+        },
+        "If you go through, don't thrash and don't push up on your arms; the edge breaks. Spread your arms over the ice, kick your legs up behind you, and slide or roll out flat. Stay flat and crawl back along your own route.",
+        "If someone else falls in, call 112 first. Help from the shore with a branch, ladder, rope or scarf, lying flat and ready to let go, never reaching out a hand while standing. Afterwards, treat for hypothermia: handle them gently, keep them lying down, and shield them from more cold until help arrives."
+      ],
+      "key": "Under 15 centimetres or not officially released means stay off; if someone falls in, call 112 and help from the shore, lying flat.",
+      "source": {
+        "name": "Apotheken Umschau with DLRG Bayern: Eis-Einbruch",
+        "url": "https://www.apotheken-umschau.de/therapie/erste-hilfe/zugefrorene-gewaesser-erste-hilfe-wenn-jemand-ins-eis-einbricht-1054063.html"
+      },
+      "more": {
+        "name": "DLRG: Rules of Ice (PDF)",
+        "url": "https://perl.dlrg.de/fileadmin/groups/11040070/Fester_Inhalt/Eisregeln/Rules_of_Ice.pdf"
+      }
+    },
+    {
+      "id": "money-fruehstart",
+      "cat": "useful",
+      "label": "Money",
+      "minutes": 1,
+      "title": "Frühstart-Rente: €10 a month for every child",
+      "dek": "Germany's new starter pension is law, with the first payments due in 2027.",
+      "body": [
+        "The Bundesrat approved the Frühstart-Rente on 20 November. From age 6 to 18, every child whose main residence is in Germany gets 10 euros a month from the state, paid into a pension account invested in the capital market. That adds up to 1,440 euros per child, and the first payments in 2027 go to children born in 2020 and 2021.",
+        "Parents open the account with a provider of the reformed private pension products, which are due from January 2027. If they don't, the money still gets invested collectively, managed by the Bundesbank, and the child can move it into their own contract up to age 35. Investment gains stay tax-free until retirement, when the payout begins.",
+        "Parents may add money on top. The government's own example assumes a 7% yearly return, which is optimistic and not guaranteed: the 1,440 euros alone become about 2,200 by age 18. The real lever is time and fees, so compare providers' costs before signing anything. [Details from the government](https://www.bundesregierung.de/breg-de/aktuelles/fruehstartrente-2449404)."
+      ],
+      "key": "If you have a child born in 2020 or later, watch for providers in January 2027 and compare fees before opening the account.",
+      "source": {
+        "name": "Bundesregierung: Frühstartrente im Bundesrat beschlossen",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/fruehstartrente-2449404"
+      },
+      "more": {
+        "name": "Deutsche Rentenversicherung: Frühstart-Rente FAQ",
+        "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261019_fruehstartrente_faq.html"
+      }
+    },
+    {
+      "id": "law-heating",
+      "cat": "concept",
+      "label": "German law",
+      "minutes": 1,
+      "title": "Cold flat? What your landlord owes you",
+      "dek": "No law sets a minimum room temperature, but German courts have drawn clear lines.",
+      "body": [
+        "Under the German Civil Code, a landlord must keep a flat fit to live in, and in winter that means warm. The heating season usually runs from 1 October to 30 April. Courts commonly expect about 20 degrees in living rooms and 21 or more in the bathroom during the day, roughly 6 am to 11 pm or midnight.",
+        "At night the landlord may turn heating down, but courts have expected around 16 to 18 degrees, not a cold flat. A contract clause promising only 18 degrees in the daytime has been struck down. Even outside the season, several cold days can oblige the landlord to heat.",
+        "If it stays cold, report the defect in writing, set a deadline, and log the date, time and room temperature. Courts have allowed rent cuts from about 5% for a small permanent shortfall up to 70% for a total failure. Get advice from a tenants' association before reducing rent. You don't have to heat, but you must ventilate and prevent damage like frozen pipes."
+      ],
+      "key": "Measure and write down the temperature, report it in writing with a deadline, and get advice before you cut the rent.",
+      "source": {
+        "name": "ImmoScout24: Mindesttemperatur in der Heizsaison",
+        "url": "https://www.immobilienscout24.de/wissen/mieten/mindesttemperatur-in-der-heizsaison.html"
+      },
+      "more": {
+        "name": "Berliner Mieterverein: Heizung und Mindesttemperatur",
+        "url": "https://www.berliner-mieterverein.de/?p=14863"
+      }
+    },
+    {
+      "id": "munich-krampus",
+      "cat": "concept",
+      "label": "Munich",
+      "minutes": 1,
+      "title": "Tomorrow: 300 Krampus figures through the old town",
+      "dek": "Munich's Krampus run is on Sunday, 13 December, from 3 to 5 pm, and it's free.",
+      "body": [
+        "About 25 groups with more than 300 Krampus, Perchten and Klaus figures come from Bavaria, Austria and South Tyrol. The run starts at Augustinerstraße by the Frauenkirche and loops through Kaufingerstraße, Sendlinger Straße, Oberanger and the Viktualienmarkt, ending in front of the Old Town Hall. Up to 50,000 people watch, so the front row goes early.",
+        "Krampus is Saint Nicholas's dark companion, with two horns, a switch and rattling chains. Perchten are older winter spirits meant to chase the cold away, with masks carrying four to ten horns. Costumes cost around 2,000 euros and masks can weigh about 10 kilograms. Saint Nicholas walks at the very end.",
+        "Small children may find the noise and size scary, so stand further back with them. Photos are welcome, though a figure might steal a hat for a moment. Afterwards, the Christkindlmarkt at Marienplatz stays open until 8 pm. [Route and groups on muenchen.de](https://www.muenchen.de/veranstaltungen/weihnachten/krampuslauf-2026)."
+      ],
+      "key": "Be on Kaufingerstraße or by the Old Town Hall before 3 pm on Sunday, with warm boots and a hat you don't mind losing briefly.",
+      "source": {
+        "name": "muenchen.de: Krampuslauf 2026",
+        "url": "https://www.muenchen.de/veranstaltungen/weihnachten/krampuslauf-2026"
+      },
+      "more": {
+        "name": "Christkindlmarkt München: Krampus parade",
+        "url": "https://www.christkindlmarkt-muenchen.de/en/krampus-parade-munich-christmas-market-2026"
+      }
+    },
+    {
+      "id": "skin-niacinamide",
+      "cat": "concept",
+      "label": "Skin care",
+      "minutes": 1,
+      "title": "Niacinamide: a gentle helper for acne",
+      "dek": "This form of vitamin B3 calms redness and may cut oil, but the evidence is thinner than the hype.",
+      "body": [
+        "Niacinamide, also called nicotinamide, is a form of vitamin B3. On skin it dampens the inflammation that acne bacteria trigger, supports the barrier by boosting ceramides, and in one small study a 2% lotion cut oil output by around 30% over six weeks. It rarely irritates, which makes it easy to pair with stronger treatments.",
+        "The acne trials are mostly small and old. In one from 1995 with 76 people, a 4% niacinamide gel did about as well as a clindamycin antibiotic gel over eight weeks; a 2013 trial with 80 patients found the same. Unlike antibiotics, it doesn't breed resistant bacteria. In a 38-person study, a few users reported mild burning or itching.",
+        "Major guidelines don't list niacinamide as a core acne treatment. Think of it as a supporting act beside proven options like adapalene, benzoyl peroxide or azelaic acid, not a replacement. Concentrations of 2 to 5% match what was studied; stronger serums aren't shown to work better and can sting more."
+      ],
+      "key": "A 2 to 5% niacinamide product is a reasonable, gentle add-on for redness, but keep your proven acne treatment as the main one.",
+      "source": {
+        "name": "Acne.org: Can niacinamide help treat acne?",
+        "url": "https://www.acne.org/can-niacinamide-help-treat-acne"
+      },
+      "more": {
+        "name": "Walocko et al.: The role of nicotinamide in acne treatment (PubMed)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28220628/"
+      }
+    },
+    {
+      "id": "net-cabozantinib",
+      "cat": "concept",
+      "label": "NET research",
+      "minutes": 1,
+      "title": "Cabozantinib: a kinase blocker for advanced NETs",
+      "dek": "The CABINET trial roughly tripled progression-free time in pancreatic NETs after earlier treatment had failed.",
+      "body": [
+        "Cabozantinib is a tablet that blocks several kinases at once, including the receptors tumours use to grow new blood vessels. It ties in with today's kinase theme: switch off the right signals and growth slows. The [CABINET trial](https://doi.org/10.1056/NEJMoa2403991) tested it against placebo in 298 people with well-differentiated neuroendocrine tumours that had grown despite earlier therapy.",
+        "In the pancreatic NET group, median progression-free survival was about 13.8 months with cabozantinib against roughly 3 to 4 months with placebo, a hazard ratio near 0.22. Tumours outside the pancreas also benefited, at about 8.5 against 4 months. Overall survival hasn't separated so far, partly because many placebo patients switched to the drug.",
+        "Side effects are real: over 60% had a severe one, most often high blood pressure, fatigue, diarrhoea or blood clots. The US approved it in March 2025 and the EU in mid-2025, for tumours that progressed after at least one systemic treatment other than somatostatin analogues."
+      ],
+      "key": "Cabozantinib is now a standard option after earlier NET treatment fails; the trade-off is longer control versus notable side effects, to weigh with the care team.",
+      "source": {
+        "name": "FDA: Cabozantinib approved for pNET and epNET",
+        "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-cabozantinib-adults-and-pediatric-patients-12-years-age-and-older-pnet-and-epnet"
+      },
+      "more": {
+        "name": "OncLive: Cabozantinib wins EU approval",
+        "url": "https://www.onclive.com/view/cabozantinib-wins-eu-approval-for-previously-treated-advanced-pancreatic-and-extra-pancreatic-neuroendocrine-tumors"
+      }
+    },
+    {
+      "id": "quiz",
+      "cat": "quiz",
+      "label": "Recall",
+      "minutes": 1,
+      "title": "Five quick questions",
+      "dek": "Check what stuck from today's stops.",
+      "quiz": [
+        {
+          "q": "What does a kinase do to a protein?",
+          "options": [
+            "Cuts it into smaller pieces",
+            "Attaches a phosphate group taken from ATP",
+            "Folds it into its final 3D shape"
+          ],
+          "a": 1,
+          "why": "Kinases move a phosphate from ATP onto a serine, threonine or tyrosine; phosphatases take it off again."
+        },
+        {
+          "q": "In double descent, where does test error spike?",
+          "options": [
+            "With the smallest models",
+            "Far past the point where models have more parameters than data",
+            "Where the parameter count roughly equals the number of training examples"
+          ],
+          "a": 2,
+          "why": "At the interpolation threshold, only one awkward solution fits the data; beyond it, error falls again."
+        },
+        {
+          "q": "How do you say 'I dropped the plates' without taking the blame?",
+          "options": [
+            "Se me cayeron los platos.",
+            "Se me cayó los platos.",
+            "Me caí los platos."
+          ],
+          "a": 0,
+          "why": "The verb agrees with the plates, which are plural: cayeron."
+        },
+        {
+          "q": "What is the DLRG's minimum ice thickness for walking on a lake?",
+          "options": [
+            "5 centimetres",
+            "10 centimetres",
+            "15 centimetres"
+          ],
+          "a": 2,
+          "why": "15 centimetres on lakes and 20 on flowing water, and only on ice the authorities have released."
+        },
+        {
+          "q": "Which sleeping bag rating should you plan a winter trip around?",
+          "options": [
+            "Comfort",
+            "Limit",
+            "Extreme"
+          ],
+          "a": 0,
+          "why": "Comfort is a good night's sleep; limit means curled up and cold, and extreme is survival only."
+        }
+      ]
+    }
+  ]
+}

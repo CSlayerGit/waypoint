@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" font-family="Overpass, Helvetica, Arial, sans-serif">
+<rect width="640" height="300" fill="#ffffff"/>
+<text x="320" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#13242e">How thick is thick enough? A rough ice guide</text>
+<rect x="60" y="110" width="270.0" height="40" fill="#c8106f" opacity="0.85"/>
+<rect x="330.0" y="110" width="180.0" height="40" fill="#a8551b" opacity="0.85"/>
+<rect x="510.0" y="110" width="90.0" height="40" fill="#3a6a2c" opacity="0.85"/>
+<text x="195.0" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Stay off</text>
+<text x="420.0" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Only if released</text>
+<text x="555.0" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Safer</text>
+<line x1="60.0" y1="150" x2="60.0" y2="158" stroke="#13242e" stroke-width="1.5"/><text x="60.0" y="174" text-anchor="middle" font-size="13" fill="#13242e">0 cm</text>
+<line x1="150.0" y1="150" x2="150.0" y2="158" stroke="#13242e" stroke-width="1.5"/><text x="150.0" y="174" text-anchor="middle" font-size="13" fill="#13242e">5 cm</text>
+<line x1="240.0" y1="150" x2="240.0" y2="158" stroke="#13242e" stroke-width="1.5"/><text x="240.0" y="174" text-anchor="middle" font-size="13" fill="#13242e">10 cm</text>
+<line x1="330.0" y1="150" x2="330.0" y2="158" stroke="#13242e" stroke-width="1.5"/><text x="330.0" y="174" text-anchor="middle" font-size="13" fill="#13242e">15 cm</text>
+<line x1="420.0" y1="150" x2="420.0" y2="158" stroke="#13242e" stroke-width="1.5"/><text x="420.0" y="174" text-anchor="middle" font-size="13" fill="#13242e">20 cm</text>
+<line x1="510.0" y1="150" x2="510.0" y2="158" stroke="#13242e" stroke-width="1.5"/><text x="510.0" y="174" text-anchor="middle" font-size="13" fill="#13242e">25 cm</text>
+<line x1="600.0" y1="150" x2="600.0" y2="158" stroke="#13242e" stroke-width="1.5"/><text x="600.0" y="174" text-anchor="middle" font-size="13" fill="#13242e">30 cm</text>
+<line x1="240.0" y1="110" x2="240.0" y2="82" stroke="#13242e"/><text x="240.0" y="76" text-anchor="middle" font-size="13" fill="#13242e">10 cm: may hold one person</text>
+<line x1="420.0" y1="110" x2="420.0" y2="62" stroke="#13242e"/><text x="420.0" y="56" text-anchor="middle" font-size="13" fill="#13242e">20 cm: minimum on flowing water</text>
+<line x1="330.0" y1="178" x2="330.0" y2="196" stroke="#13242e"/><text x="330.0" y="212" text-anchor="middle" font-size="13" fill="#13242e">15 cm: DLRG minimum on lakes</text>
+<line x1="510.0" y1="178" x2="510.0" y2="222" stroke="#13242e"/><text x="500.0" y="238" text-anchor="middle" font-size="13" fill="#13242e">25 cm: considered safe</text>
+<text x="320" y="276" text-anchor="middle" font-size="14" fill="#13242e">Dark patches, snow cover, reeds and inflows mean thinner ice than you measured.</text>
+</svg>
