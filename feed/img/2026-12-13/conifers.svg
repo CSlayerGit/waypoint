@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Overpass, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <text x="320" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#13242e">Spruce, fir or yew? Turn a twig over</text>
+  <!-- column headers -->
+  <g font-size="16" font-weight="700" text-anchor="middle">
+    <text x="110" y="62" fill="#3a6a2c">Spruce (Fichte)</text>
+    <text x="320" y="62" fill="#3a6a2c">Silver fir (Tanne)</text>
+    <text x="530" y="62" fill="#c8106f">Yew (Eibe)</text>
+  </g>
+  <!-- Spruce needle underside: green all round, pointed, on brown peg -->
+  <g>
+    <rect x="60" y="80" width="100" height="8" rx="4" fill="#a8551b"/>
+    <g fill="#3a6a2c">
+      <polygon points="80,88 86,88 83,140"/>
+      <polygon points="104,88 110,88 107,140"/>
+      <polygon points="128,88 134,88 131,140"/>
+    </g>
+    <text x="110" y="166" text-anchor="middle" font-size="13" fill="#13242e">sharp, four-sided,</text>
+    <text x="110" y="183" text-anchor="middle" font-size="13" fill="#13242e">green all round;</text>
+    <text x="110" y="200" text-anchor="middle" font-size="13" fill="#13242e">twig rough with</text>
+    <text x="110" y="217" text-anchor="middle" font-size="13" fill="#13242e">brown pegs</text>
+  </g>
+  <!-- Fir underside: flat, blunt/notched tip, two white stripes, suction-cup base -->
+  <g>
+    <rect x="270" y="80" width="100" height="8" rx="4" fill="#9aa5a9"/>
+    <g>
+      <rect x="286" y="90" width="12" height="50" rx="5" fill="#2f5524"/>
+      <rect x="289" y="96" width="2.5" height="38" fill="#ffffff"/><rect x="292.5" y="96" width="2.5" height="38" fill="#ffffff"/>
+      <rect x="314" y="90" width="12" height="50" rx="5" fill="#2f5524"/>
+      <rect x="317" y="96" width="2.5" height="38" fill="#ffffff"/><rect x="320.5" y="96" width="2.5" height="38" fill="#ffffff"/>
+      <rect x="342" y="90" width="12" height="50" rx="5" fill="#2f5524"/>
+      <rect x="345" y="96" width="2.5" height="38" fill="#ffffff"/><rect x="348.5" y="96" width="2.5" height="38" fill="#ffffff"/>
+      <ellipse cx="292" cy="90" rx="8" ry="3" fill="#7fa06f"/><ellipse cx="320" cy="90" rx="8" ry="3" fill="#7fa06f"/><ellipse cx="348" cy="90" rx="8" ry="3" fill="#7fa06f"/>
+    </g>
+    <text x="320" y="166" text-anchor="middle" font-size="13" fill="#13242e">soft, flat, blunt tip;</text>
+    <text x="320" y="183" text-anchor="middle" font-size="13" fill="#13242e">two white stripes</text>
+    <text x="320" y="200" text-anchor="middle" font-size="13" fill="#13242e">underneath; round</text>
+    <text x="320" y="217" text-anchor="middle" font-size="13" fill="#13242e">"suction-cup" base</text>
+  </g>
+  <!-- Yew: flat, pointed, pale green underside no white stripes, red aril -->
+  <g>
+    <rect x="480" y="80" width="100" height="8" rx="4" fill="#7a4a2a"/>
+    <g fill="#8fb07e">
+      <path d="M496 89 h10 v38 l-5 13 l-5 -13 z"/>
+      <path d="M524 89 h10 v38 l-5 13 l-5 -13 z"/>
+      <path d="M552 89 h10 v38 l-5 13 l-5 -13 z"/>
+    </g>
+    <circle cx="590" cy="118" r="9" fill="#c8106f"/><circle cx="590" cy="118" r="3.5" fill="#2f5524"/>
+    <text x="530" y="166" text-anchor="middle" font-size="13" fill="#13242e">soft, flat, pointed;</text>
+    <text x="530" y="183" text-anchor="middle" font-size="13" fill="#13242e">paler green below,</text>
+    <text x="530" y="200" text-anchor="middle" font-size="13" fill="#13242e">no white stripes;</text>
+    <text x="530" y="217" text-anchor="middle" font-size="13" fill="#13242e">red cup around seed</text>
+  </g>
+  <!-- cones row -->
+  <line x1="40" y1="238" x2="600" y2="238" stroke="#dedfd2"/>
+  <g>
+    <line x1="70" y1="258" x2="150" y2="258" stroke="#a8551b" stroke-width="4"/>
+    <ellipse cx="110" cy="285" rx="9" ry="22" fill="#a8551b"/>
+    <text x="110" y="330" text-anchor="middle" font-size="13" fill="#13242e">cones hang, fall whole</text>
+  </g>
+  <g>
+    <line x1="280" y1="305" x2="360" y2="305" stroke="#9aa5a9" stroke-width="4"/>
+    <ellipse cx="320" cy="281" rx="9" ry="22" fill="#6b7d5e"/>
+    <text x="320" y="330" text-anchor="middle" font-size="13" fill="#13242e">cones stand up, fall apart</text>
+  </g>
+  <g>
+    <rect x="458" y="256" width="144" height="46" rx="6" fill="#fbe7f1" stroke="#c8106f" stroke-width="2"/>
+    <text x="530" y="277" text-anchor="middle" font-size="13" font-weight="700" fill="#c8106f">poisonous:</text>
+    <text x="530" y="294" text-anchor="middle" font-size="13" fill="#13242e">never brew or chew</text>
+    <text x="530" y="330" text-anchor="middle" font-size="13" fill="#13242e">no cones at all</text>
+  </g>
+</svg>

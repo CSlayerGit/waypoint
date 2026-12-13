@@ -1747,6 +1747,286 @@
     "s": 0.157,
     "by": "auto"
    }
+  ],
+  "2026-12-13|camp-batteries": [
+   {
+    "d": "2026-12-10",
+    "id": "camp-water",
+    "t": "Keep your water liquid on a winter overnight",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.196,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "camp-winter",
+    "t": "Winter camping: insulate from the ground up",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.183,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "camp-bag-rating",
+    "t": "Sleeping bag ratings: comfort, limit and extreme",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.176,
+    "by": "auto"
+   }
+  ],
+  "2026-12-13|concept-audio-tokens": [
+   {
+    "d": "2026-11-38",
+    "id": "x-wer",
+    "t": "Word error rate: how speech recognition is scored",
+    "l": "Concept",
+    "c": "concept",
+    "s": 0.125,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-07",
+    "id": "lesson-mdl",
+    "t": "Minimum Description Length: learning is compression",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.121,
+    "by": "auto"
+   }
+  ],
+  "2026-12-13|es-diminutivos": [
+   {
+    "d": "2026-12-10",
+    "id": "es-ahorita",
+    "t": "Ahorita: Mexico's 'right now' that can mean later",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.122,
+    "by": "manual"
+   }
+  ],
+  "2026-12-13|es-pastorela": [
+   {
+    "d": "2026-12-08",
+    "id": "es-posadas",
+    "t": "Las Posadas: Mexico's nine nights before Christmas",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.211,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "es-pinata",
+    "t": "The seven-point piñata and what it stands for",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.202,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-es-guadalupe",
+    "t": "12 December: Mexico's biggest pilgrimage",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.138,
+    "by": "auto"
+   }
+  ],
+  "2026-12-13|field-conifers": [
+   {
+    "d": "2026-12-11",
+    "id": "field-tracks",
+    "t": "Read the snow: fox, hare and deer tracks",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.124,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "field-feather",
+    "t": "Feather sticks: dry tinder from a wet winter wood",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.147,
+    "by": "auto"
+   }
+  ],
+  "2026-12-13|money-zusatzbeitrag": [
+   {
+    "d": "2026-12-10",
+    "id": "money-vorab",
+    "t": "ETF tax in January: check your cash and allowance now",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.25,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "money-handwerker",
+    "t": "Tradesperson bills: pay before 31 December to save tax",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.166,
+    "by": "auto"
+   }
+  ],
+  "2026-12-13|munich-werksviertel": [
+   {
+    "d": "2026-12-08",
+    "id": "munich-dec",
+    "t": "Munich this December: markets, Krampus and Tollwood",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.312,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-munich-skate",
+    "t": "Ice skating in Munich: two rinks to try",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.267,
+    "by": "auto"
+   }
+  ],
+  "2026-12-13|net-sstr-pet": [
+   {
+    "d": "2026-11-38",
+    "id": "x-net-grade",
+    "t": "pNET grading: what the Ki-67 number means",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.213,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "net-radioligand",
+    "t": "Radioligand therapy for NETs: an approval and a setback",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.376,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "net-alpha",
+    "t": "Alpha-emitting radioligands: early NET results",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.254,
+    "by": "auto"
+   }
+  ],
+  "2026-12-13|oss-anneal": [
+   {
+    "d": "2026-12-07",
+    "id": "news-math",
+    "t": "AI-made maths is getting bigger, and harder to check",
+    "l": "AI × maths",
+    "c": "news",
+    "s": 0.126,
+    "by": "manual"
+   }
+  ],
+  "2026-12-13|robot-calvin": [
+   {
+    "d": "2026-12-08",
+    "id": "robot-anyshot",
+    "t": "Humanoid robots sink 50 basketball shots in a row",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.16,
+    "by": "manual"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-robot-digit",
+    "t": "A humanoid joins Air Force aircraft inspections",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.157,
+    "by": "manual"
+   }
+  ],
+  "2026-12-13|robot-slip": [
+   {
+    "d": "2026-12-10",
+    "id": "robot-burro",
+    "t": "Burro raises $30M for robot carts that follow farm crews",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.213,
+    "by": "auto"
+   }
+  ],
+  "2026-12-13|skin-salicylic": [
+   {
+    "d": "2026-12-08",
+    "id": "skin-acne",
+    "t": "Acne: what the dermatology guideline recommends",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.426,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-skin-winter",
+    "t": "Acne in winter: keep treating, keep the skin calm",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.305,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "skin-bpo",
+    "t": "Benzoyl peroxide: 2.5% usually works as well as 10%",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.294,
+    "by": "auto"
+   }
+  ],
+  "2026-12-13|theory-test-time": [
+   {
+    "d": "2026-12-12",
+    "id": "theory-double-descent",
+    "t": "Double descent: why huge models don't just memorise",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.174,
+    "by": "auto"
+   }
+  ],
+  "2026-12-13|useful-frostbite": [
+   {
+    "d": "2026-12-07",
+    "id": "field-cold",
+    "t": "Staying warm outdoors: the C.O.L.D. rule",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.133,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "useful-hypothermia",
+    "t": "Hypothermia: shelter, dry layers, then call 112",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.344,
+    "by": "auto"
+   }
   ]
  },
  "rejected": [
@@ -1827,7 +2107,34 @@
   "2026-12-12|robot-termit > 2026-11-38|x-robot-export",
   "2026-12-12|robot-termit > 2026-12-09|robot-amd-robotec",
   "2026-12-12|theory-double-descent > 2026-12-09|theory-diffusion",
-  "2026-12-12|useful-ice > 2026-11-38|x-useful-burns"
+  "2026-12-12|useful-ice > 2026-11-38|x-useful-burns",
+  "2026-12-13|concept-audio-tokens > 2026-12-10|concept-shiftstack",
+  "2026-12-13|es-diminutivos > 2026-11-38|x-es-ojala",
+  "2026-12-13|es-diminutivos > 2026-12-11|es-cuando",
+  "2026-12-13|es-diminutivos > 2026-12-12|es-se-me",
+  "2026-12-13|field-conifers > 2026-12-09|field-groedel",
+  "2026-12-13|field-conifers > 2026-12-12|field-snowshoe",
+  "2026-12-13|law-handstrauss > 2026-12-10|law-tyres",
+  "2026-12-13|law-handstrauss > 2026-12-11|law-umtausch",
+  "2026-12-13|law-handstrauss > 2026-12-12|law-heating",
+  "2026-12-13|money-zusatzbeitrag > 2026-12-12|money-fruehstart",
+  "2026-12-13|munich-werksviertel > 2026-12-10|munich-butterflies",
+  "2026-12-13|net-sstr-pet > 2026-12-08|net-followup",
+  "2026-12-13|news-astra > 2026-11-38|x-chronos3",
+  "2026-12-13|news-astra > 2026-12-07|news-crypto",
+  "2026-12-13|news-astra > 2026-12-12|news-kinome",
+  "2026-12-13|oss-anneal > 2026-12-07|oss-strata",
+  "2026-12-13|oss-anneal > 2026-12-09|oss-devtools-mcp",
+  "2026-12-13|oss-anneal > 2026-12-12|oss-openworker",
+  "2026-12-13|robot-calvin > 2026-11-38|x-robot-export",
+  "2026-12-13|robot-calvin > 2026-12-10|robot-burro",
+  "2026-12-13|robot-calvin > 2026-12-10|robot-norinco",
+  "2026-12-13|robot-slip > 2026-12-09|robot-amd-robotec",
+  "2026-12-13|robot-slip > 2026-12-12|robot-bfl-mimic",
+  "2026-12-13|theory-test-time > 2026-12-09|theory-diffusion",
+  "2026-12-13|theory-test-time > 2026-12-10|theory-hallucinate",
+  "2026-12-13|useful-frostbite > 2026-11-38|x-useful-burns",
+  "2026-12-13|useful-frostbite > 2026-12-12|useful-ice"
  ],
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }

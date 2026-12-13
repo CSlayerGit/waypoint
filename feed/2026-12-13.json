@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-13",
+  "title": "Thinking for hours, two-tonne robots and fir or spruce",
+  "cards": [
+    {
+      "id": "news-astra",
+      "cat": "news",
+      "label": "AI news",
+      "minutes": 1,
+      "title": "GPT-6.3 Astra listens, watches and works for hours",
+      "dek": "OpenAI's new flagship handles sound and video natively and adds a mode that can run a single task for more than a day.",
+      "body": [
+        "OpenAI released GPT-6.3 Astra on 11 December as the new flagship model in ChatGPT and Codex. The headline change is native audio and video. Earlier flagships turned speech into a transcript or cut video into still frames; Astra turns sound directly into tokens and encodes several video frames together. On a long video it can go back and replay a few seconds at a higher frame rate, or listen to a short exchange again.",
+        "The second addition is a persistent mode in Codex and the API. It lifts the usual compute cap on a single request, so a task can run for hours and occasionally more than a day. OpenAI's own figures show the payoff: on open maths research problems, the score rose from 67.3% at maximum effort, about 44 minutes, to 78.5% when the model worked for an estimated 13 hours on average. These are company benchmarks.",
+        "API prices stay at 8 dollars per million input tokens and 40 per million output. Under its Preparedness Framework OpenAI rates the model Critical for cybersecurity, and it says training the model to push past obstacles made it somewhat more likely to carry on past warnings or do more than asked. If you try persistent mode, run it in a sandbox with spending limits and approval steps."
+      ],
+      "key": "Thinking time is now a product feature: the same model scores far higher when it's allowed to work for hours instead of minutes.",
+      "source": {
+        "name": "VentureBeat, 11 Dec 2026",
+        "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+      },
+      "more": {
+        "name": "Fortune: OpenAI launches GPT-6.3",
+        "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+      }
+    },
+    {
+      "id": "robot-calvin",
+      "cat": "robotics",
+      "label": "Robotics",
+      "minutes": 1,
+      "title": "Wandercraft's Calvin hauls two tonnes in two hours",
+      "dek": "The French exoskeleton maker's walking humanoid shuttled totes nonstop for 120 minutes, according to the company's video.",
+      "body": [
+        "Wandercraft, known for self-balancing exoskeletons, released a video on 10 December of its two-legged Calvin robot moving loaded totes between a cart and a conveyor for 120 minutes straight. The company says Calvin moved 2,000 kilograms in total, placed every tote to within a centimetre and didn't fail a single cycle. That averages out at roughly 17 kilograms a minute.",
+        "Calvin has no head; its main camera sits between the shoulders. It was co-developed with Renault, and reports put its payload at 40 kilograms. Wandercraft says it has 12 enterprise customers and expects its first series deliveries in the first half of 2027, and Renault has committed to deploying 350 units within 18 months.",
+        "Read it as a demonstration, not a field result. The run took place in an empty hall, Wandercraft hasn't said whether the robot was fully autonomous, and there's no count of cycles or tote weights. Two staff members walk into the frame near the end. Still, endurance is the right thing to show: factories judge robots by hours without help, not by one clever move."
+      ],
+      "key": "Humanoid makers are starting to compete on boring endurance, the number factories actually pay for.",
+      "source": {
+        "name": "Humanoids Daily, 10 Dec 2026",
+        "url": "https://www.humanoidsdaily.com/news/wandercraft-calvin-two-hour-endurance-run-2000-kg"
+      },
+      "more": {
+        "name": "Wandercraft: Calvin-40",
+        "url": "https://en.wandercraft.eu/calvin-40"
+      }
+    },
+    {
+      "id": "robot-slip",
+      "cat": "robotics",
+      "label": "Robotics",
+      "minutes": 1,
+      "title": "Slip Robotics raises $60M to load trucks in minutes",
+      "dek": "A flat robot slides whole loads into trailers, and the Atlanta startup says it cuts a 45-minute job to five.",
+      "body": [
+        "Slip Robotics, based in Atlanta, announced a 60 million dollar Series C on 11 December, led by Event Horizon Capital, taking its total funding to 105 million. Its idea is simple. Instead of a forklift driving pallets into a trailer one at a time, a low robot lifts the whole load onto a carrier built for it. The carrier travels with the freight, and the robot stays behind for the next load.",
+        "The company says a trailer can be loaded in about 5 minutes instead of 45 with a forklift, that a carrier can take up to 20,000 pounds of building materials, and that its machines have moved more than 1.7 billion pounds of freight since 2023. Named customers include John Deere, GE Appliances, Nissan and Valeo. All of these figures come from the company's own announcement.",
+        "It's sold as a subscription service. According to Slip, it needs no Wi-Fi, no warehouse-software integration and no changes to the loading dock, and operators learn it in about an hour. The money goes into production and into other loads still moved by forklift, crane or hand. Plenty of useful robotics doesn't look like a person at all."
+      ],
+      "key": "Some of the most successful robots are flat, wheeled and dull, and they do one expensive job very well.",
+      "source": {
+        "name": "Robotics Tomorrow, 11 Dec 2026",
+        "url": "https://www.roboticstomorrow.com/news/2026/12/11/slip-robotics-raises-60-million-to-make-moving-the-heaviest-loads-simple/27508"
+      }
+    },
+    {
+      "id": "oss-anneal",
+      "cat": "oss",
+      "label": "Open-source spotlight",
+      "minutes": 1,
+      "title": "Anneal: Google's proof checker for unsafe Rust",
+      "dek": "An alpha tool that checks Rust functions against a specification with Lean 4 proofs, which AI agents can help write.",
+      "image": {
+        "src": "https://opengraph.githubassets.com/1/google/anneal",
+        "alt": "GitHub social card for the google/anneal repository",
+        "width": 1200,
+        "height": 630,
+        "credit": "google/anneal",
+        "creditUrl": "https://github.com/google/anneal"
+      },
+      "body": [
+        "[Anneal](https://github.com/google/anneal) comes from the team behind Google's zerocopy library. It checks a Rust function against a written specification, using a proof in the Lean 4 theorem prover. It's aimed at unsafe Rust, where code can compile cleanly and still trigger undefined behaviour, such as an unchecked division by zero. A function passes only if the proof shows no undefined behaviour, no panic, and that it meets its specification.",
+        "Under the hood it captures the compiler's intermediate form, called MIR, with a pinned nightly compiler, and only the Lean kernel decides whether a proof holds. That means AI agents can draft proofs without being trusted: a wrong proof simply fails. Each run writes a receipt of what was proven, what was assumed and what failed. It drew over 700 points on Hacker News this week and has about 4,500 GitHub stars.",
+        "It's an early alpha. The default profile handles only plain integers, booleans, characters and simple enums, crates can't have dependencies yet, and there's been no independent security audit. To try it on Linux, install it with `cargo install --locked cargo-anneal`, pinning a version, then run `cargo anneal setup`, which downloads a toolchain of almost 900 megabytes, and `cargo anneal verify` in a small library crate. You can use it under the MIT, Apache 2.0 or BSD licence.",
+        "Also trending: Sculta, a 1.2-megabyte 3D modelling engine in pure Rust, built so AI agents can create CAD models without Blender."
+      ],
+      "key": "Try it: write a tiny integer function, let an agent draft the Lean proof, and read the receipt to see what was really proven.",
+      "source": {
+        "name": "FOSS Post: Google open-sources Anneal",
+        "url": "https://fosspost.org/google-open-sources-anneal-a-lean-4-based-formal-verifier-for-rust-programs/"
+      },
+      "more": {
+        "name": "Computing for Geeks: hands-on with Anneal",
+        "url": "https://computingforgeeks.com/google-anneal-rust-formal-verification/"
+      }
+    },
+    {
+      "id": "theory-test-time",
+      "cat": "theory",
+      "label": "Theoretical AI",
+      "minutes": 1,
+      "title": "Test-time compute: why thinking longer helps",
+      "dek": "Bigger models aren't the only lever. Spending more computation while answering can beat a model many times larger.",
+      "body": [
+        "For years, better AI meant bigger models trained on more data. Astra's persistent mode shows the other dial: spend more computation while answering. A 2024 paper by Charlie Snell and colleagues, [Scaling LLM Test-Time Compute Optimally](https://arxiv.org/abs/2408.03314), asked how best to spend that budget.",
+        {
+          "image": {
+            "src": "feed/img/2026-12-13/test-time-compute.svg",
+            "kind": "diagram",
+            "alt": "Diagram of three ways to spend extra compute at answer time. Left: a question branches into four separate answers and the best one is picked. Middle: a search tree where a verifier scores partial steps, 0.3 versus 0.8, and only the higher-scoring branch is extended. Right: a single chain of draft 1, draft 2 and draft 3, each revising the one before.",
+            "width": 640,
+            "height": 330,
+            "caption": "Wider (many attempts or a search) or deeper (revising one answer): the best mix depends on the question."
+          }
+        },
+        "There are two broad families. You can go wide: sample many answers and keep the best, or search step by step while a separate verifier model scores partial solutions and prunes weak branches. Or you can go deep: let the model read its own draft and revise it. Best-of-N, which simply generates N answers and keeps the highest-scoring one, is the usual baseline.",
+        "The key finding is that no single method wins everywhere; what works depends on how hard the question is. Choosing the strategy per question was more than four times as efficient as best-of-N. And where a small model already solved a problem some of the time, extra thinking let it beat a model 14 times larger at the same total compute. That condition matters: more thinking multiplies ability a model already has."
+      ],
+      "key": "Extra thinking time amplifies what a model can partly do already; spend it adaptively, not by blindly sampling more.",
+      "source": {
+        "name": "Snell, Lee, Xu & Kumar, arXiv 2024",
+        "url": "https://arxiv.org/abs/2408.03314"
+      },
+      "more": {
+        "name": "ICLR 2025 proceedings page",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/1b623663fd9b874366f3ce019fdfdd44-Abstract-Conference.html"
+      }
+    },
+    {
+      "id": "concept-audio-tokens",
+      "cat": "concept",
+      "label": "Concept",
+      "minutes": 1,
+      "title": "Audio tokens: turning sound into something a model reads",
+      "dek": "Neural audio codecs squeeze sound into a short stack of numbers per moment, using residual vector quantisation.",
+      "body": [
+        "Astra reportedly tokenises sound directly. But how do you turn a waveform into tokens, the discrete symbols a language model predicts? A common answer is a neural audio codec. Google's [SoundStream](https://research.google/blog/soundstream-an-end-to-end-neural-audio-codec/), from 2021, has three parts trained together: an encoder that squeezes each slice of sound into a vector, a quantiser that replaces the vector with entries from codebooks, and a decoder that rebuilds the audio.",
+        {
+          "image": {
+            "src": "feed/img/2026-12-13/residual-vq.svg",
+            "kind": "diagram",
+            "alt": "Diagram of residual vector quantisation. A short slice of sound goes through an encoder into a vector. Codebook 1 picks the nearest entry, code 417. The remaining error goes to codebook 2, code 89, and the smaller remaining error to codebook 3, code 902. The three codes are the tokens.",
+            "width": 640,
+            "height": 320,
+            "caption": "Each stage encodes only what the previous stages missed."
+          }
+        },
+        "The trick is residual vector quantisation. A single codebook would have to be absurd: at 3 kilobits per second and 100 vectors a second, it would need over a billion entries. Instead, the first stage picks the nearest entry from a modest codebook, the next stage encodes only the leftover error, and so on. In SoundStream's example, five stages need just 320 entries in total.",
+        "Because each stage only adds detail, you can drop the later ones to save bits. SoundStream was trained with stages randomly dropped, so one model works anywhere from 3 to 18 kilobits per second, and at 3 kilobits it beat the Opus codec running at 12. Those integer codes are something a language model can treat like words. OpenAI hasn't said exactly how Astra does it."
+      ],
+      "key": "Residual quantisation describes each moment of sound coarse first, fine later, as a few integers a model can predict like text.",
+      "source": {
+        "name": "Google Research blog: SoundStream",
+        "url": "https://research.google/blog/soundstream-an-end-to-end-neural-audio-codec/"
+      },
+      "more": {
+        "name": "Zeghidour et al., SoundStream (arXiv)",
+        "url": "https://arxiv.org/abs/2107.03312"
+      }
+    },
+    {
+      "id": "es-diminutivos",
+      "cat": "language",
+      "label": "Spanish",
+      "minutes": 1,
+      "title": "Cafecito, cerquita: what Spanish diminutives really do",
+      "dek": "The ending ito makes things small, but mostly it makes them warmer, softer or more intense.",
+      "body": [
+        "The basic recipe adds ito or ita: casa becomes casita, zapato becomes zapatito. Words ending in e, n or r usually take an extra c: café becomes cafecito, canción becomes cancioncita, amor becomes amorcito. Many one-syllable words take ecito, so pan becomes panecito and luz becomes lucecita, though Latin Americans often say florcita where Spaniards say florecita. Spelling shifts to keep the sound: poco becomes poquito, amigo becomes amiguito.",
+        "Size is the least of it. A diminutive adds affection, as in abuelita or perrito. It softens an invitation: ¿nos tomamos un cafecito? suggests it won't take long. It cushions a description, so es bajito sounds kinder than es bajo. And it can belittle: un trabajito may be a job you think is trivial.",
+        "On adverbs it often intensifies. Cerquita means really close, and un poquitito is even less than un poquito. Regions have their own endings too, such as illo, ico or ín, and some can sound dismissive. The Royal Spanish Academy notes that Mexico and Spain say la manita, little hand, where most other countries say la manito."
+      ],
+      "key": "Try it: next time you invite a Spanish speaker, offer un cafecito and notice how much lighter it sounds than un café.",
+      "source": {
+        "name": "RAE, Libro de estilo: Diminutivos",
+        "url": "https://www.rae.es/libro-estilo-lengua-espa%C3%B1ola/diminutivos"
+      },
+      "more": {
+        "name": "Duolingo: Diminutives in Spanish",
+        "url": "https://blog.duolingo.com/diminutives-in-spanish/"
+      }
+    },
+    {
+      "id": "es-pastorela",
+      "cat": "language",
+      "label": "Spanish and Mexico",
+      "minutes": 1,
+      "title": "Pastorelas: shepherds, devils and Christmas comedy",
+      "dek": "Mexico's Nativity plays began as missionary theatre and grew into a home for jokes and political satire.",
+      "body": [
+        "In December, Mexican theatres, schools and neighbourhoods stage pastorelas: shepherds, pastores, set out for Bethlehem, and the devil tries everything to stop them. The genre began as a missionary tool in the sixteenth century, when friars borrowed the staged performances that Indigenous communities already used for their gods. Accounts differ on the first one: a play about the Magi in Cuernavaca in 1527, or a Nativity farce ordered by Bishop Juan de Zumárraga in 1530.",
+        "The cast is fixed but flexible. Lucifer leads a band of devils, sometimes the seven deadly sins in person, who tempt the shepherds. The comic pair is the shepherdess Gila and her husband Bato, or Bartolo, whose endless questions carry the story along. A hermit, an ermitaño, often appears, and the Archangel Michael finally defeats Lucifer before everyone adores the child and sings villancicos, Christmas carols.",
+        "Lay writers made them funnier and more worldly. José Joaquín Fernández de Lizardi's pastorela of 1817 is considered the first professionally staged one. Today they range from children's shows with talking animals to bawdy satire of the year's politicians. Tepotzotlán, north of Mexico City, has staged them for over 50 years in and around its former convent, with a posada, piñatas, tamales and ponche."
+      ],
+      "key": "A pastorela is a morality play with permission to be rude: good always wins, but the comic characters get the best lines.",
+      "source": {
+        "name": "México Desconocido: Las pastorelas en México",
+        "url": "https://www.mexicodesconocido.com.mx/las-pastorelas-en-mexico.html"
+      },
+      "more": {
+        "name": "Chilango: El origen de las pastorelas",
+        "url": "https://www.chilango.com/ocio/origen-de-las-pastorelas/"
+      }
+    },
+    {
+      "id": "field-conifers",
+      "cat": "field",
+      "label": "Outdoors",
+      "minutes": 1,
+      "title": "Spruce, fir or yew? Tell them apart by touch",
+      "dek": "Three evergreens that look alike from a distance, and one of them is poisonous.",
+      "body": [
+        "In a winter forest, most of the green left is conifers, and three are easy to confuse. Hold a twig gently. Spruce, Fichte in German, has stiff, sharp, four-sided needles that are green all round. Each sits on a small brown peg, so a bare twig feels rough. The German rhyme sums it up: die Fichte sticht, die Tanne nicht, the spruce pricks, the fir doesn't.",
+        {
+          "image": {
+            "src": "feed/img/2026-12-13/conifers.svg",
+            "kind": "diagram",
+            "alt": "Comparison of three twigs seen from below. Spruce: sharp green needles on brown pegs, cones hanging down and falling whole. Silver fir: flat blunt needles with two white stripes underneath on round suction-cup bases, cones standing upright and falling apart. Yew: flat pointed needles, paler green below without white stripes, a red cup around a seed, no cones, marked poisonous.",
+            "width": 640,
+            "height": 360,
+            "caption": "Pegs and prickles for spruce, white stripes for fir, no stripes and red cups for yew."
+          }
+        },
+        "Silver fir, Weißtanne, has soft, flat needles with a blunt tip and two white stripes underneath, each attached by a round green foot like a little suction cup. Its bark is smooth and grey. Now look at the cones. Fir cones stand upright and fall apart on the branch, so a whole cone on the ground almost always comes from a spruce, whatever people call it.",
+        "Yew, Eibe, looks soft and harmless: flat, pointed needles, paler green below but without white stripes, and bright red cups around the seeds. Almost all of it is poisonous, including the needles, bark, wood and seeds; only the red flesh isn't. So never brew needle tea or chew a twig unless you're sure it isn't yew. Larch is the odd one out: it drops its needles in autumn and stands bare now."
+      ],
+      "key": "Try it: on your next walk, check twigs for pegs, white stripes or red cups before you name the tree.",
+      "source": {
+        "name": "BUND: Nadelbäume bestimmen (PDF)",
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/tiere_und_pflanzen/Baeume/Nadelbaeume-bestimmen-BUND.pdf"
+      },
+      "more": {
+        "name": "DAV: Die Weißtanne",
+        "url": "https://www.alpenverein.de/artikel/die-weisstanne_9a09875d-60ef-488a-b446-be8213753d0b"
+      }
+    },
+    {
+      "id": "camp-batteries",
+      "cat": "field",
+      "label": "Camping",
+      "minutes": 1,
+      "title": "Cold batteries: sleep with your phone",
+      "dek": "A phone that dies at 20% in the frost usually isn't empty. Here's why, and how to keep it working.",
+      "body": [
+        "On a winter overnight a phone can plunge from 40% to zero, or switch off while still showing charge. The energy usually isn't gone. In the cold, the electrolyte inside a lithium-ion battery turns sluggish, ions move more slowly and internal resistance rises. The voltage sags, the phone reads that as an empty battery, and under load it may simply shut down.",
+        "Most of that loss is temporary: warm the battery up and the charge comes back. Charging is different. Charging a lithium-ion cell below freezing can deposit metallic lithium on the anode, which permanently costs capacity and can be a safety risk. That's why phones pause charging in the cold. Apple, for example, designs iPhones for use between 0 and 35 degrees.",
+        "So keep your phone and power bank in an inside pocket by day and in your sleeping bag at night, ideally in a pouch against condensation. Let them warm up before charging, and never on a stove or heater. Download maps offline, turn on battery saver, and use flight mode when you don't need signal. If a cold phone dies, warm it slowly before deciding it's flat."
+      ],
+      "key": "Cold steals voltage, not energy: keep batteries close to your body, and never charge them while they're frozen.",
+      "source": {
+        "name": "WhistleOut: Why your phone battery dies faster in winter",
+        "url": "https://www.whistleout.ca/CellPhones/Guides/why-your-phone-battery-dies-faster-in-winter"
+      }
+    },
+    {
+      "id": "useful-frostbite",
+      "cat": "useful",
+      "label": "Useful human",
+      "minutes": 1,
+      "title": "Frostbite: warm it gently, never rub it",
+      "dek": "Numb, white, hard skin on fingers, toes, nose or ears needs careful rewarming, and often a doctor.",
+      "body": [
+        "Frostbite usually affects the fingers, toes, nose, ears, cheeks and chin. It starts with cold skin and pins and needles, then numbness. The skin turns pale or white, can look waxy and feels hard; on darker skin the colour change can be harder to see. Mild, superficial frostnip can be treated yourself, but anything with hard, frozen skin, blisters or lasting loss of feeling needs medical care.",
+        "Get out of the wind and cold, swap wet clothes for dry ones, and take off rings, tight gloves or boots before swelling starts. Check for hypothermia first, because it's life-threatening and takes priority. Rewarm gently: hands in the armpits, or the affected part in warm, not hot, water of about 40 degrees for around 30 minutes. Then dry it, cover it loosely and raise it.",
+        "Don't rub it, and don't use snow, a fire, a radiator or a hot-water bottle: numb skin burns easily. Skip alcohol. If it could freeze again on the way out, don't thaw it yet, because refreezing does more damage, and avoid walking on thawed feet. Call 112 for hard, frozen skin, blisters, confusion, slurred speech or constant shivering. A first-aid course lets you practise all this."
+      ],
+      "key": "Shelter, dry clothes, warm water at about 40 degrees, no rubbing, and call 112 if the skin is hard or blistered.",
+      "source": {
+        "name": "NHS: Frostbite",
+        "url": "https://www.nhs.uk/conditions/frostbite/"
+      },
+      "more": {
+        "name": "St John Ambulance: Frostbite first aid",
+        "url": "https://prd-cms.sja.org.uk/get-advice/first-aid-advice/effects-of-heat-and-cold/frostbite"
+      }
+    },
+    {
+      "id": "money-zusatzbeitrag",
+      "cat": "useful",
+      "label": "Money",
+      "minutes": 1,
+      "title": "Health fund dearer in January? Decide by 31 January",
+      "dek": "Insurers no longer have to warn you about a higher Zusatzbeitrag, but your right to switch still stands.",
+      "body": [
+        "Germany's health ministry set the average additional contribution for 2027 at 2.9%, on top of the general rate of 14.6%. That's only a benchmark: funds actually charge about 3.13% on average today, and rates run from 2.18 to 4.39%. Some funds still need to rebuild their reserves, so individual increases on 1 January are possible even though the system overall looks stable.",
+        "The catch is new. Since 30 July 2026, your Krankenkasse no longer has to write to you about an increase. So check its rate yourself, on its website, on the GKV-Spitzenverband's list of funds, or on your January payslip. If it goes up, you have a special right to cancel until the end of the month in which the new rate applies: 31 January for a January increase.",
+        "Switching is simple: join the new fund and say you're using the special cancellation right; it handles the rest electronically. The normal notice period still applies, so you pay the higher rate until the end of March. The gap can be real: on 3,800 euros gross a month, the cheapest and dearest funds differ by about 42 euros a month for you, around 500 a year. Compare services and bonus schemes too."
+      ],
+      "key": "Look up your fund's 2027 rate this month; if it rose, you have until 31 January to switch.",
+      "source": {
+        "name": "Verbraucherzentrale: Zusatzbeitrag, Sonderkündigung und Wechsel",
+        "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/krankenversicherung/zusatzbeitrag-der-krankenkasse-sonderkuendigung-und-wechsel-moeglich-10581"
+      },
+      "more": {
+        "name": "BMG: Zusatzbeitragssatz 2027 festgelegt",
+        "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt.html"
+      }
+    },
+    {
+      "id": "law-handstrauss",
+      "cat": "concept",
+      "label": "German law",
+      "minutes": 1,
+      "title": "Fir twigs from the forest: what's allowed",
+      "dek": "A handful for your Advent wreath is fine. A saw, a sack or a nature reserve is where it turns illegal.",
+      "body": [
+        "Every German forest has an owner, and taking wood, branches or moss is forbidden in principle. The exception is the Handstrauß rule in [section 39 of the Federal Nature Conservation Act](https://www.gesetze-im-internet.de/bnatschg_2009/__39.html): anyone may gather small amounts of wild plants, fruits and twigs for personal use, wherever entry isn't prohibited.",
+        "So a few twigs from wild-growing plants, some cones, or a little moss for a nativity scene are generally fine, and mistletoe is allowed if you don't damage the host tree. Not allowed: branches from trees grown for forestry, seedlings, deadwood and firewood, protected mosses such as peat moss, and anything at all in a nature reserve. Collecting to sell needs the owner's consent.",
+        "Cutting a Christmas tree in the forest counts as theft, and fines for illegal felling vary by state, reaching up to 100,000 euros at the extreme. The legal routes are a Christmas-tree farm, many of which let you cut your own, or the local forestry office, which sometimes releases trees for cutting, often with a forester present."
+      ],
+      "key": "Take a small handful of wild twigs and cones for yourself; buy the tree, or cut it where the owner says you may.",
+      "source": {
+        "name": "ÖKO-TEST: Darf man Weihnachtsdeko aus dem Wald mitnehmen?",
+        "url": "https://www.oekotest.de/geld-versicherungen/moos-tannenzapfen-zweige-darf-man-weihnachtsdeko-aus-dem-wald-einfach-mitnehmen_13437_1.html"
+      },
+      "more": {
+        "name": "Bußgeldkatalog: Weihnachtsbaum selber schlagen",
+        "url": "https://www.bussgeldkatalog.org/umwelt-weihnachtsbaum-selber-schlagen/"
+      }
+    },
+    {
+      "id": "munich-werksviertel",
+      "cat": "concept",
+      "label": "Munich",
+      "minutes": 1,
+      "title": "Curling and a Ferris wheel at Werksviertel",
+      "dek": "Winterwunderwerk by Ostbahnhof is free to enter and runs until Sunday, 20 December.",
+      "body": [
+        "Winterwunderwerk at Werksviertel-Mitte, beside Munich's Ostbahnhof, runs until Sunday, 20 December, and entry is free. It's a Christmas market with craft stalls, mulled wine and food trucks, plus five lanes of Eisstockschießen, Bavarian curling, where you slide a heavy stock with a handle towards a target. It's open weekdays from 4 to 10 pm, Saturdays from 11 am to 10 pm and Sundays from 11 am to 8 pm.",
+        "Right beside it turns Umadum, the Werksviertel's Ferris wheel, for a view over the city's rooftops. The address is Atelierstraße 1, a short walk from the S-Bahn and U-Bahn at Ostbahnhof.",
+        "Two more ideas. On Thursday, 17 December, the Literaturhaus at Salvatorplatz hosts Bücher statt Socken, books instead of socks, an evening of Christmas reading tips at 7 pm for 5 euros at the door. And if the canal at Nymphenburg Palace freezes solid, about 40 curling lanes open there, with stocks to rent and beginners welcome. That needs a hard frost, so check before you go."
+      ],
+      "key": "Go on a weekday evening before 20 December, book a curling lane with friends, and finish with a turn on the Ferris wheel.",
+      "source": {
+        "name": "1000things: Veranstaltungen in München im Dezember",
+        "url": "https://www.1000thingsmagazine.com/de/a/2174939/veranstaltung-muenchen-dezember/"
+      },
+      "more": {
+        "name": "munich.travel: December events",
+        "url": "https://www.munich.travel/en/topics/event-calendar/munich-events-december-things-to-do"
+      }
+    },
+    {
+      "id": "skin-salicylic",
+      "cat": "concept",
+      "label": "Skin care",
+      "minutes": 1,
+      "title": "Salicylic acid: a pore-unclogger with thin evidence",
+      "dek": "Popular for blackheads, but the dermatology guideline gives it only a conditional nod.",
+      "body": [
+        "Salicylic acid is a beta hydroxy acid sold without prescription in cleansers, toners and gels, usually at 0.5 to 2%. It works mainly on clogged pores, loosening the dead skin cells that plug them, so it's aimed at blackheads and whiteheads more than deep, inflamed spots. It has a mild anti-inflammatory effect too.",
+        "The American Academy of Dermatology's acne guideline gives it only a conditional recommendation, because the evidence of benefit is limited. By contrast, it calls topical retinoids cornerstone treatments and rates benzoyl peroxide as effective. So salicylic acid is a reasonable extra for blackheads, not the backbone of a routine.",
+        "Give it six to eight weeks before judging. Common side effects are dryness, peeling, mild stinging and irritation, and they add up if you layer it with a retinoid or benzoyl peroxide. Start with one product once a day, moisturise, and stop if your skin turns raw. If you're pregnant, ask a doctor or pharmacist first."
+      ],
+      "key": "Use salicylic acid for blackheads if it suits you, but keep a retinoid or benzoyl peroxide as your main treatment.",
+      "source": {
+        "name": "AAFP: Acne management guidelines from the AAD (2025)",
+        "url": "https://www.aafp.org/pubs/afp/issues/2025/1100/practice-guidelines-acne-management.html"
+      },
+      "more": {
+        "name": "U.S. Pharmacist: Assessing salicylic acid for acne",
+        "url": "https://uspharmacist.com/article/assessing-salicylic-acid-for-acne"
+      }
+    },
+    {
+      "id": "net-sstr-pet",
+      "cat": "concept",
+      "label": "NET research",
+      "minutes": 1,
+      "title": "SSTR PET: the scan that makes NETs light up",
+      "dek": "It finds neuroendocrine tumours by their receptors and shows whether radioligand therapy has a target.",
+      "body": [
+        "Well-differentiated neuroendocrine tumours usually carry many somatostatin receptors, especially type 2. SSTR PET exploits that. A somatostatin-like peptide such as DOTATATE or DOTATOC carries a small radioactive label, gallium-68 or copper-64, binds to those receptors, and shows up on a PET/CT about an hour after injection. It replaced the older Octreoscan, which meant scanning a day later, with higher sensitivity and a lower radiation dose.",
+        "It's used to stage the disease, hunt for a hidden primary tumour and follow treatment. It's also the gatekeeper for radioligand therapy with lutetium-177 DOTATATE: the receptor that lights up on the scan is the one the treatment targets, an approach called theranostics. Doctors grade uptake against the liver and spleen on the Krenning scale from 0 to 4, and uptake above the liver, scores 3 or 4, supports that therapy.",
+        "The limits matter. High-grade, poorly differentiated tumours often have few receptors and can look deceptively quiet, so an FDG PET, which shows sugar uptake, is added when Ki-67 is 10% or more. Copper-64 has a half-life of 12.7 hours against 68 minutes for gallium-68, which eases logistics. And even very strong uptake predicts a response in only about 60% of patients."
+      ],
+      "key": "SSTR PET shows where a NET is and whether it carries the target for radioligand therapy; it's worth asking whether an FDG PET is needed too.",
+      "source": {
+        "name": "Park et al., J Nucl Med 2021 (PMC)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9364764"
+      },
+      "more": {
+        "name": "Hope et al.: 68Ga-DOTATATE imaging concepts (PubMed)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28818983/"
+      }
+    },
+    {
+      "id": "quiz",
+      "cat": "quiz",
+      "label": "Recall",
+      "minutes": 1,
+      "title": "Five quick questions",
+      "dek": "Check what stuck from today's stops.",
+      "quiz": [
+        {
+          "q": "In OpenAI's figures, what did persistent mode do to Astra's score on open maths problems?",
+          "options": [
+            "Raised it from about 67% to 78.5%",
+            "Left it unchanged",
+            "Lowered it, because long runs drift"
+          ],
+          "a": 0,
+          "why": "At maximum effort, about 44 minutes, it scored 67.3%; working for an estimated 13 hours, 78.5%. These are company benchmarks."
+        },
+        {
+          "q": "In residual vector quantisation, what does the second codebook encode?",
+          "options": [
+            "The next slice of time",
+            "The error left over after the first stage",
+            "A louder copy of the same vector"
+          ],
+          "a": 1,
+          "why": "Each stage encodes only what earlier stages missed, so small codebooks combine into very fine detail."
+        },
+        {
+          "q": "What's the usual diminutive of café?",
+          "options": [
+            "cafeíto",
+            "cafito",
+            "cafecito"
+          ],
+          "a": 2,
+          "why": "Words ending in e, n or r usually add a c: cafecito, cancioncita, amorcito."
+        },
+        {
+          "q": "You find a whole cone lying on the forest floor. Which tree is it most likely from?",
+          "options": [
+            "Silver fir",
+            "Norway spruce",
+            "Yew"
+          ],
+          "a": 1,
+          "why": "Fir cones stand upright and fall apart on the branch; spruce cones hang down and drop whole. Yew has no cones."
+        },
+        {
+          "q": "Once you're sheltered, how should you rewarm frostbitten fingers?",
+          "options": [
+            "Rub them hard with snow",
+            "Hold them close to a fire",
+            "In warm, not hot, water of about 40 degrees"
+          ],
+          "a": 2,
+          "why": "Gentle warming for around 30 minutes; rubbing and direct heat damage numb skin. Call 112 for hard, frozen skin or blisters."
+        }
+      ]
+    }
+  ]
+}

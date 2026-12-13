@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "Thinking for hours, two-tonne robots and fir or spruce",
+    "file": "feed/2026-12-13.json",
+    "lessons": [
+      "Test-time compute scaling",
+      "Residual vector quantisation (audio tokens)",
+      "Spanish diminutives (-ito/-cito)",
+      "Pastorelas",
+      "Spruce vs fir vs yew identification",
+      "Lithium batteries in the cold",
+      "Frostbite first aid",
+      "Zusatzbeitrag Sonderkündigung",
+      "Handstrauß rule (§39 BNatSchG)",
+      "Salicylic acid for acne",
+      "SSTR PET imaging for NETs"
+    ],
+    "audio": true
+  },
+  {
     "date": "2026-12-12",
     "title": "Cell switches, Krampus runs and thin ice",
     "file": "feed/2026-12-12.json",
