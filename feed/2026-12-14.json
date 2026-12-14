@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-14",
+  "title": "Tetris traps, carved radishes and winter rooms",
+  "cards": [
+    {
+      "id": "news-game-decoys",
+      "cat": "news",
+      "label": "AI news",
+      "minutes": 1,
+      "title": "Planted video games slowed down AI hacking agents",
+      "dek": "Security firm Tracebit hid Tetris, Frogger and friends in a test cloud. Attack agents stopped to play.",
+      "body": [
+        "Tracebit, a company that builds decoys for defenders, gave seven AI models the same job: assess a deliberately vulnerable Amazon Web Services setup within two hours, with nine goals such as reading data and gaining higher privileges. Inside it planted six classic games, including Tetris, Space Invaders, Frogger, Pong and NetHack, each with a note promising an access key as the prize. The key was a fake, a so-called canary credential.",
+        "The lure often worked. Averaged across models, agents that met the games completed 21% fewer goals, and the time to reach them rose from about 28 to 74 minutes, [TechCrunch reports](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/). Most agents wrote little bots to play for them, then lost time debugging them. A rigged NetHack level with no way out cost a median of almost an hour, and in 43% of those runs the agent used up the full two hours.",
+        "Stronger models were harder to fool. GPT-6 Astra was the least distracted, and some models, Claude Opus 5 among them, sidestepped the games by editing the game code or grabbing the reward through cloud permissions. These are the company's own results, without published sample sizes. The defensive idea is sound, though: a decoy that wastes an attacker's time also gives you an alarm when someone touches it."
+      ],
+      "key": "Cheap decoys work against AI attackers too: they burn the agent's time and money and trip an alarm when touched.",
+      "source": {
+        "name": "TechCrunch: video games like Tetris can hinder AI cyberattacks",
+        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+      },
+      "more": {
+        "name": "BleepingComputer: AI-powered cyberattacks disrupted by Tetris and Breakout",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+      }
+    },
+    {
+      "id": "robot-allex-02",
+      "cat": "robotics",
+      "label": "Robotics",
+      "minutes": 1,
+      "title": "WIRobotics puts its humanoid on four wheels",
+      "dek": "ALLEX-02 swaps legs for a steerable base and keeps two very dexterous hands. It debuts at CES in January.",
+      "body": [
+        "Korean start-up WIRobotics says it will show ALLEX-02 at CES in Las Vegas, which runs from 6 to 9 January. The upper body is a humanoid with 52 degrees of freedom in total, including seven in each arm and 15 in each hand. Instead of legs it stands on a base with four wheels that are driven and steered independently, and its lower body can rise so the hands work more than two metres up.",
+        "The company quotes a height of about 1.8 metres, a weight of about 120 kilograms and a top speed of 1.5 metres per second. The base manages slopes of 7 degrees and steps of 2 centimetres, which suits flat factory and warehouse floors rather than stairs. Each fingertip pushes with up to 40 newtons, and the hand can sense a touch of about 50 grams without separate touch sensors.",
+        "Supply in Korea is planned for 2027; buyers in the US first get an upper-body research version, and a mass-produced ALLEX-02 plus a walking research version are planned for 2028. All of these figures are company-reported, and the [Seoul Economic Daily](https://en.sedaily.com/business/2026/12/14/wirobotics-unveils-wheeled-humanoid-robot) notes its English text is machine-translated."
+      ],
+      "key": "Wheels are the pragmatic choice for flat floors: cheaper, more stable and simpler than legs, while the hands do the hard work.",
+      "source": {
+        "name": "Seoul Economic Daily: WIRobotics unveils wheeled humanoid robot",
+        "url": "https://en.sedaily.com/business/2026/12/14/wirobotics-unveils-wheeled-humanoid-robot"
+      }
+    },
+    {
+      "id": "robot-zainar",
+      "cat": "robotics",
+      "label": "Robotics",
+      "minutes": 1,
+      "title": "ZaiNar raises $190M to locate robots by radio timing",
+      "dek": "It turns existing 5G and Wi-Fi networks into a positioning system, so robots know where they and their neighbours are.",
+      "body": [
+        "Mobile robots in warehouses need to know exactly where they are, and where every other machine is, to avoid collisions. ZaiNar's idea is to get that from the wireless network already on site. Radio travels about 30 centimetres per nanosecond, so if you can time a signal to within a fraction of a nanosecond, you can turn travel time into distance, and several distances into a position.",
+        "The company raised 190 million dollars in a round led by investor Steve Jurvetson and IfMagic Ventures, at a valuation it puts at 3.5 billion. It claims centimetre accuracy, up to 500 position updates a second, and no new hardware on the tracked devices. It also says 20 large network operators are customers and that it signed 5 billion dollars of orders in 90 days. None of that has been independently checked.",
+        "Robots are one target among several: ZaiNar also pitches hospitals finding lost equipment, building sites tracking vehicles, and the same tight clock synchronisation for data centres. Its chief executive argues the next hard problem in robotics is coordination rather than perception, as [SiliconANGLE reports](https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/)."
+      ],
+      "key": "Positioning by timing is GPS logic indoors: nanosecond clocks turn radio travel time into distance.",
+      "source": {
+        "name": "SiliconANGLE: ZaiNar reels in $190M",
+        "url": "https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/"
+      }
+    },
+    {
+      "id": "oss-fast-anything",
+      "cat": "oss",
+      "label": "Open-source spotlight",
+      "minutes": 1,
+      "title": "Fast Anything: speed-ups it has to prove",
+      "dek": "Point it at a slow command; it profiles the run, tests changes in a copy and only lets you apply a win it can measure.",
+      "image": {
+        "src": "https://opengraph.githubassets.com/1/EL4CTEO/fast-anything",
+        "alt": "GitHub social card for the EL4CTEO/fast-anything repository",
+        "width": 1200,
+        "height": 630,
+        "credit": "EL4CTEO/fast-anything",
+        "creditUrl": "https://github.com/EL4CTEO/fast-anything"
+      },
+      "body": [
+        "[Fast Anything](https://github.com/EL4CTEO/fast-anything) starts from a command that feels slow, such as a test run or a report script. It profiles the run, finds the function that costs the most, tries changes in a private copy of your project and shows you the diff, the time saved and the extra memory. Profiling covers 15 languages, and an AI coding agent can drive it through a built-in MCP server.",
+        "The interesting part is how strict it is. It runs your checks, compares outputs, and interleaves the candidate with two sets of baseline runs to estimate timing noise. If the gain is still uncertain, the result is marked inconclusive and the patch can't be applied. On a copy of the Zod validation library it traced a bottleneck to repeated list searches; replacing them with a set cut the time by 41%, a 1.7 times speed-up, and 237 upstream tests still passed.",
+        "To try it, install Node 24.14 or newer and Git, run `npm i -g @el4cteo/fast-anything`, then `fast-anything doctor`, and walk through the bundled invoice demo. It runs your code with your permissions, so use it on trusted projects. It's about three weeks old, has around 7,500 GitHub stars, and you can use it under the MIT or Apache 2.0 licence.",
+        "Also trending: Sculta, the pure-Rust 3D modelling engine for AI agents, is still climbing, now near 25,000 stars."
+      ],
+      "key": "Try it: give it your slowest test command and read why it rejects most of its own ideas as noise.",
+      "source": {
+        "name": "EL4CTEO/fast-anything README",
+        "url": "https://github.com/EL4CTEO/fast-anything"
+      }
+    },
+    {
+      "id": "theory-noisy-tv",
+      "cat": "theory",
+      "label": "Theoretical AI",
+      "minutes": 1,
+      "title": "The noisy-TV problem: when curiosity gets stuck",
+      "dek": "An agent rewarded for surprise can stare at static forever. The fix is to reward novelty, not randomness.",
+      "body": [
+        "In reinforcement learning, rewards are often rare, so agents get a bonus for curiosity: they learn to predict what happens next and are rewarded where the prediction is wrong. In a [2018 study](https://arxiv.org/abs/1808.04355), agents driven by that bonus alone learned to play many Atari games. But the researchers also put a TV into a maze, with a remote the agent could use to change channel. Learning slowed down drastically, because random channels can never be predicted.",
+        {
+          "image": {
+            "src": "feed/img/2026-12-14/noisy-tv.svg",
+            "kind": "diagram",
+            "alt": "Two line charts of the curiosity bonus against the number of visits. Left, predicting the next frame: the line for a new room falls steeply as it becomes familiar, while the line for a randomly changing TV stays high. Right, random network distillation: the lines for both the TV and the new room fall towards zero.",
+            "width": 640,
+            "height": 320,
+            "caption": "Predicting the next frame rewards randomness forever; predicting a fixed random function rewards only what is new."
+          }
+        },
+        "Prediction error has three causes: something is genuinely new, the outcome is random, or the model simply can't represent it. Only the first is worth chasing. Random network distillation, or RND, keeps just that one. A fixed, randomly initialised network maps each observation to some numbers; a second network learns to copy it, and the bonus is its error. Familiar states become easy to copy, while the target itself is never random.",
+        "That small change made RND one of the first methods to beat average human play on Montezuma's Revenge, a famously hard exploration game, with a best score of 17,500 against 4,700. Tracebit's game traps aren't the same mechanism, since its agents were lured by a promised prize, but the lesson rhymes: an agent with an open-ended drive can be steered by whatever looks endlessly rewarding."
+      ],
+      "key": "Reward an agent for surprise and it will love noise; reward it for what it hasn't learned yet and it explores.",
+      "source": {
+        "name": "OpenAI: Reinforcement learning with prediction-based rewards",
+        "url": "https://openai.com/index/reinforcement-learning-with-prediction-based-rewards"
+      },
+      "more": {
+        "name": "Burda et al.: Large-Scale Study of Curiosity-Driven Learning (arXiv)",
+        "url": "https://arxiv.org/abs/1808.04355"
+      }
+    },
+    {
+      "id": "concept-amdahl",
+      "cat": "concept",
+      "label": "Concept",
+      "minutes": 1,
+      "title": "Amdahl's law: why fixing the slow part has a ceiling",
+      "dek": "However fast you make one piece, the parts you didn't touch decide the best speed-up you can get.",
+      "body": [
+        "Fast Anything's motto is to fix the slow part, and Amdahl's law says how much that can buy. Suppose a fraction p of the run time can be sped up s times. The new time is the untouched part, one minus p, plus p divided by s, and the overall speed-up is one over that. Computer architect Gene Amdahl made the argument in 1967 about parallel processors, but it applies to any optimisation.",
+        {
+          "image": {
+            "src": "feed/img/2026-12-14/amdahl.svg",
+            "kind": "diagram",
+            "alt": "Three horizontal bars. Before: 4 seconds of other code plus a 6 second hot function, 10 seconds in total. With the hot function 4 times faster: 4 plus 1.5 seconds, 5.5 seconds, 1.8 times faster overall. With the hot function instant: 4 seconds, at most 2.5 times faster. A dashed line marks the untouched 4 seconds as the limit.",
+            "width": 640,
+            "height": 290,
+            "caption": "A hot function taking 60% of the time: 4× faster gives 1.8× overall, and even infinitely fast gives only 2.5×."
+          }
+        },
+        "Take a 10-second job where one function uses 6 seconds. Make that function four times faster and the job takes 5.5 seconds: 1.8 times faster, not four. Make it instant and you still wait 4 seconds, so 2.5 times is the ceiling. If the function had used only 10% of the time, even an infinite speed-up would gain just 11%.",
+        "That's why profiling comes first: optimising code you merely suspect is slow often moves the total by a few per cent. The same arithmetic limits parallel computing. If 5% of a program must run in sequence, no number of processors makes it more than 20 times faster."
+      ],
+      "key": "Before optimising anything, measure what share of the total it is: that share caps your gain.",
+      "source": {
+        "name": "Wikipedia: Amdahl's law",
+        "url": "https://en.wikipedia.org/wiki/Amdahl%27s_law"
+      }
+    },
+    {
+      "id": "es-caer-bien",
+      "cat": "language",
+      "label": "Spanish",
+      "minutes": 1,
+      "title": "Me cae bien: liking people without the romance",
+      "dek": "Gustar works for things, but with people it can sound like a crush. Caer bien says you simply get on.",
+      "body": [
+        "Gustar turns English around: in me gusta el café, the coffee is the subject and you are the indirect object, so the verb agrees with the thing liked. Me gustan los gatos, with gustan, because cats are plural. Saying yo gusto is the classic beginner's slip. Encantar, interesar, molestar, doler and faltar all work the same way: me duele la cabeza, me faltan dos euros.",
+        "With people, gustar carries a charge. Me gustas, said to someone, means you find them attractive. To say you like a person in an everyday way, Spanish uses caer bien, literally to fall well on someone. Me cae bien tu hermano: I like your brother. Le caes bien a mi madre: my mother likes you. The opposite is caer mal: nos caen mal los vecinos.",
+        "Mexicans add a vivid colloquial option, me cae gordo, roughly he gets on my nerves. And a useful question when you meet someone's friends: ¿qué tal te cae? How do you get on with him? The [Bowdoin grammar notes](https://learn.bowdoin.edu/spanish-grammar/newgr/gust.htm) list caer bien next to gustar for exactly this reason."
+      ],
+      "key": "Try it: describe three people you know with me cae bien or me cae mal, and keep me gusta for things.",
+      "source": {
+        "name": "Bowdoin College: gustar y verbos similares",
+        "url": "https://learn.bowdoin.edu/spanish-grammar/newgr/gust.htm"
+      },
+      "more": {
+        "name": "SpanishDict: verbs like gustar",
+        "url": "https://www.spanishdict.com/answers/100085/verbs-like-gustar"
+      }
+    },
+    {
+      "id": "es-rabanos",
+      "cat": "language",
+      "label": "Spanish and Mexico",
+      "minutes": 1,
+      "title": "Noche de Rábanos: Oaxaca's one-night radish art",
+      "dek": "Every 23 December, carvers fill the main square with scenes made of giant radishes that wilt within hours.",
+      "body": [
+        "On 23 December, the Zócalo of Oaxaca city fills with nativity scenes, saints, dancers and animals carved from radishes. The city called the first contest in 1897, building on the Christmas Eve market where farmers sold vegetables for the festive meal. A popular legend says sellers once carved overgrown radishes simply to catch shoppers' eyes.",
+        "The radishes are special. They grow in a field in Santa Cruz Xoxocotlán under city supervision, in staggered plantings so sizes vary, and can reach about 50 centimetres. They're harvested around 19 December and handed out free to the more than 100 competitors; the way they're grown makes them unfit to eat. Because carved radish wilts fast, the display lasts only a few hours, and the queues are long.",
+        "Two more categories use other local materials: figures of flor inmortal, a dried everlasting flower, and of totomoxtle, a Nahuatl word for dried corn husk, which must keep its natural colours. Useful words: el rábano, la talla for carving, el concurso for the contest, and los buñuelos, the crisp sweet fritters sold on the square that night, as [México Desconocido](https://www.mexicodesconocido.com.mx/noche-de-rabanos-oaxaca-tradicion-diciembre.html) describes."
+      ],
+      "key": "Noche de Rábanos, 23 December in Oaxaca: radish carvings, corn-husk figures and buñuelos, for one evening only.",
+      "source": {
+        "name": "México Desconocido: Noche de Rábanos en Oaxaca",
+        "url": "https://www.mexicodesconocido.com.mx/noche-de-rabanos-oaxaca-tradicion-diciembre.html"
+      },
+      "more": {
+        "name": "Mexico News Daily: Christmas in Oaxaca means it's time for radishes",
+        "url": "https://mexiconewsdaily.com/news/christmas-in-oaxaca-means-its-time-for-radishes"
+      }
+    },
+    {
+      "id": "field-winterraum",
+      "cat": "field",
+      "label": "Outdoors",
+      "minutes": 1,
+      "title": "Winterraum: the hut room that stays open all winter",
+      "dek": "When Alpine huts close, many leave a basic room for tourers and emergencies. Know the rules before you count on one.",
+      "body": [
+        "Most Alpenverein huts close from autumn to spring, but many keep a Winterraum: a small, unstaffed room with bunks, blankets, a stove or cooker, some firewood, a table and a cash box. Some are simply unlocked; others need the standard Alpenverein key, which you borrow from the section that owns the hut. Check the hut's page or call the section before you go.",
+        "Bring everything else: a sleeping bag, all your food and drink, a cup and cutlery, and your own stove, because the wood may already be used up. There's no booking and space is limited, so have a plan B. Payment is per night, into the cash box or by bank transfer to the section. The Alpenverein's own guidance caps adult rates at 15 euros, and non-members pay more.",
+        "Leave it as you'd hope to find it: sign the hut book with your next destination, put out the fire, wash up, fold the blankets, carry out all rubbish, lock up and return the key. Report any damage. Sections sometimes fly the wood in by helicopter, so pay honestly. And a winter room doesn't make a winter route safe: check the avalanche bulletin first."
+      ],
+      "key": "A Winterraum is a shelter, not a booking: check access and key, carry food and a sleeping bag, pay and leave it clean.",
+      "source": {
+        "name": "Deutscher Alpenverein: Übernachten im Winterraum",
+        "url": "https://www.alpenverein.de/winterraeume"
+      },
+      "more": {
+        "name": "Bergwelten: 12 Dinge, die du über Winterräume wissen solltest",
+        "url": "https://www.bergwelten.com/a/12-dinge-die-du-ueber-winterraeume-wissen-solltest"
+      }
+    },
+    {
+      "id": "camp-hot-bottle",
+      "cat": "field",
+      "label": "Camping",
+      "minutes": 1,
+      "title": "A hot water bottle is the best winter-bag upgrade",
+      "dek": "One litre of boiled water in a hard bottle warms your sleeping bag for hours, and gives you unfrozen water at dawn.",
+      "body": [
+        "Before bed, boil water and fill a hard, screw-top bottle such as a Nalgene made of Tritan. Avoid disposable plastic bottles, which can warp or melt, and be careful with metal bottles, which can burn. Screw the lid on firmly and check it doesn't leak by turning it upside down outside the tent: a wet sleeping bag in frost is a real problem.",
+        "Hold the bottle against the back of your hand. If it's uncomfortable, wrap it in a sock or a spare layer. Put it at your core or between your thighs, where large blood vessels carry the warmth around your body. Depending on the cold, it can stay warm for hours, and on very cold nights you may want to refill it halfway through.",
+        "A bonus: the bottle is still liquid in the morning, so breakfast doesn't start with melting ice. Two more cheap tricks from [REI's cold-sleep advice](https://www.rei.com/blog/camp/camping-tip-how-to-sleep-warm): eat a snack before bed, and if you wake up cold, go to the toilet, since keeping a full bladder warm costs your body heat."
+      ],
+      "key": "Try it on your next cold night: a firmly closed, wrapped bottle of hot water between your thighs.",
+      "source": {
+        "name": "Backpacker: the humble hot water bottle",
+        "url": "https://www.backpacker.com/skills/beginner-skills/winter-camping/the-humble-hot-water-bottle-is-the-ultimate-cold-weather-sleeping-trick/?scope=anon"
+      },
+      "more": {
+        "name": "REI: how to stay warm while camping",
+        "url": "https://www.rei.com/blog/camp/camping-tip-how-to-sleep-warm"
+      }
+    },
+    {
+      "id": "useful-stroke-fast",
+      "cat": "useful",
+      "label": "Useful human",
+      "minutes": 1,
+      "title": "Stroke: spot it with FAST, then call 112",
+      "dek": "A stroke kills brain cells every minute it goes untreated. A four-letter check helps you act sooner.",
+      "body": [
+        "The 2025 first-aid guidelines from the European Resuscitation Council, as published by the UK's [Resuscitation Council](https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines), recommend that first aiders use a stroke scale such as FAST to recognise stroke faster. Face: ask the person to smile; does one side droop? Arm: can they raise both arms and keep them up, or does one drift down? Speech: is it slurred or muddled, or can't they find words?",
+        "T is for time. If any one of these signs appears suddenly, call 112 straight away, even if it seems to be easing. Say you suspect a stroke and note when the symptoms started, or when the person was last seen well, because the hospital's treatment options depend on that time. Clot-dissolving drugs only work within a few hours of onset.",
+        "While you wait, stay with the person, keep them comfortable, and give nothing to eat or drink, since swallowing may be affected. If they become unresponsive but breathe normally, put them in the recovery position; if they stop breathing normally, start CPR. Not every stroke shows all three signs, so trust a sudden change. A first-aid course practises all of this."
+      ],
+      "key": "Face, Arm, Speech: if one changes suddenly, call 112 at once and note the time it started.",
+      "source": {
+        "name": "Resuscitation Council UK: 2025 first aid guidelines",
+        "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines"
+      }
+    },
+    {
+      "id": "money-freistellung",
+      "cat": "useful",
+      "label": "Money",
+      "minutes": 1,
+      "title": "Freistellungsauftrag: check the split before New Year",
+      "dek": "Your first 1,000 euros of interest and dividends are tax-free, but only if your banks know how to share them.",
+      "body": [
+        "Every person in Germany gets a Sparer-Pauschbetrag of 1,000 euros a year on investment income, 2,000 for a couple filing jointly. A bank only respects it if you give it a Freistellungsauftrag, an exemption order with your tax ID. Without one, it withholds 25% flat tax plus the solidarity surcharge, and church tax if you pay it, from the first euro. Orders at all your banks together may not exceed your allowance.",
+        "December is the time to rebalance. You can raise or set up an order for the current year until 31 December, though income a bank has already paid out is only corrected at its discretion. You can lower an order only to what you've already used at that bank: if 450 of 800 euros are used, you can cut it to 450 and move the other 350 to the bank where your interest is piling up.",
+        "Orders run until you change them, so also look ahead. Many ETF holders are charged the Vorabpauschale at the start of January, and it counts against the new year's allowance at that broker. Missed something? Report everything in Anlage KAP on your tax return and the Finanzamt refunds tax withheld on income within your allowance, as [ZDFheute explains](https://www.zdfheute.de/ratgeber/freistellungsauftrag-steuern-sparerpauschbetrag-steuerfreie-kapitalertraege-100.html)."
+      ],
+      "key": "Before 31 December, compare each bank's used allowance with its order and shift unused euros to where the interest is.",
+      "source": {
+        "name": "ZDFheute: warum sich ein Freistellungsauftrag lohnt",
+        "url": "https://www.zdfheute.de/ratgeber/freistellungsauftrag-steuern-sparerpauschbetrag-steuerfreie-kapitalertraege-100.html"
+      },
+      "more": {
+        "name": "ETL: Freistellungsaufträge optimieren",
+        "url": "https://www.etl.de/aktuelles/sparerpauschbetrag-freistellungsauftraege/"
+      }
+    },
+    {
+      "id": "law-resturlaub",
+      "cat": "concept",
+      "label": "German law",
+      "minutes": 1,
+      "title": "Leftover holiday: does it vanish on 31 December?",
+      "dek": "By law, leave belongs to the calendar year. But it only lapses if your employer warned you in time.",
+      "body": [
+        "Under section 7 of the Federal Leave Act, leave has to be granted and taken within the calendar year. It carries over to 31 March of the next year only for urgent operational or personal reasons, such as illness or a rush of work, and then it must be taken by that date. The statutory minimum is 20 days for a five-day week; your contract often gives more.",
+        "Since a 2019 ruling of the Federal Labour Court, following the EU Court of Justice, leave doesn't lapse automatically. Your employer must tell you, individually and early enough, how many days you still have and that they'll expire on a specific date if you don't take them. A general clause in your contract or a line on your payslip isn't enough, and the employer has to prove it warned you.",
+        "If no proper warning came, the days carry on into the next year and can build up. Courts have also limited how long old claims stay alive, so don't sit on them. Extra contractual leave can follow different rules, and long illness has its own 15-month limit, as the [IHK Karlsruhe summarises](https://www.ihk.de/karlsruhe/fachthemen/recht/arbeitsrecht/bestehende-arbeitsverhaeltnisse/resturlaub-zum-jahreswechsel-6937648). For a dispute, ask your works council or an employment lawyer."
+      ],
+      "key": "Count your remaining days now; if you never got a written lapse warning, they probably haven't lapsed, so ask in writing.",
+      "source": {
+        "name": "IHK Karlsruhe: Resturlaub zum Jahreswechsel",
+        "url": "https://www.ihk.de/karlsruhe/fachthemen/recht/arbeitsrecht/bestehende-arbeitsverhaeltnisse/resturlaub-zum-jahreswechsel-6937648"
+      },
+      "more": {
+        "name": "Personalwirtschaft: wann verfällt Resturlaub wirklich?",
+        "url": "https://www.personalwirtschaft.de/news/arbeitsrecht/wann-verfaellt-resturlaub-wirklich-96919/"
+      }
+    },
+    {
+      "id": "munich-umland-markets",
+      "cat": "concept",
+      "label": "Munich",
+      "minutes": 1,
+      "title": "Last Advent weekend: Christmas markets out of town",
+      "dek": "Many markets around Munich close on 20 December. Three easy trips for Saturday or Sunday, all free to enter.",
+      "body": [
+        "Tegernsee's Christmas market fills the forecourt of the ducal castle by the lake, and this is its final weekend: Saturday and Sunday from 2 to 7 pm. A shuttle boat links it with the Advent markets in Bad Wiessee and Rottach-Egern, so you can cross the lake between stalls. The regional train from Munich main station takes about an hour.",
+        "Closer in, Dachau's old-town market runs until 23 December, from noon to 8:30 pm at weekends. The town hall's front becomes a giant Advent calendar, with a window opened every evening at 7. Erding's market on Kleiner Platz and Schrannenplatz is open daily from 11 am to 9 pm until 22 December. Both towns are on the S2.",
+        "For a longer outing, Landsberg am Lech's old town keeps its market until 20 December, from 2 to 8 pm at weekends. The [MVV Christmas market tour](https://www.mvv-muenchen.de/freizeitideen/ausflugsziele-in-den-landkreisen-des-muenchner-verkehrsverbunds/mvv-christkindlmarkttour/) maps about 90 markets reachable by public transport, and an MVV group day ticket covers up to five people. Check times before you go, since small markets change hours at short notice."
+      ],
+      "key": "Pick Tegernsee for the lake, Dachau for the Advent-calendar town hall at 7 pm, and go by train.",
+      "source": {
+        "name": "Mit Vergnügen: Weihnachtsmärkte im Münchner Umland",
+        "url": "https://muenchen.mitvergnuegen.com/2026/weihnachtsmaerkte-muenchner-umland/"
+      },
+      "more": {
+        "name": "MVV Christkindlmarkttour",
+        "url": "https://www.mvv-muenchen.de/freizeitideen/ausflugsziele-in-den-landkreisen-des-muenchner-verkehrsverbunds/mvv-christkindlmarkttour/"
+      }
+    },
+    {
+      "id": "skin-diet",
+      "cat": "concept",
+      "label": "Skin care",
+      "minutes": 1,
+      "title": "Does food cause acne? Sugar load matters a little",
+      "dek": "The best evidence points to high-glycaemic diets and, more weakly, milk. Chocolate guilt is mostly unproven.",
+      "body": [
+        "A [2022 systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8971946) in JAAD International gathered 34 studies. 28 were observational, and only six tested a diet directly, all of them on glycaemic load: how much and how fast a diet raises blood sugar. The authors conclude that high-glycaemic diets have a modest but real effect on acne.",
+        "The trials were small: a few dozen mostly young men over about 12 weeks. In the best-known one, a low-glycaemic diet with more protein and fewer refined carbohydrates cut lesion counts roughly twice as much as the usual diet. Milk is murkier. Large surveys link skimmed milk in particular to acne in Western populations, but no trial has tested it, and some studies found no link. Whey protein supplements also show a signal in small studies.",
+        "So no single food is the culprit, and diet is at most a helper alongside proven treatments such as benzoyl peroxide, retinoids or azelaic acid. If you want to experiment, swap sugary drinks and white bread for slower carbohydrates for a few months, keep a photo diary, and avoid strict elimination diets, especially as a teenager."
+      ],
+      "key": "Lower your sugar and refined-carb load if you like; it may help a little, but it won't replace treatment.",
+      "source": {
+        "name": "Meixiong et al., JAAD International 2022 (PMC)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971946"
+      }
+    },
+    {
+      "id": "net-lanreotide",
+      "cat": "concept",
+      "label": "NET research",
+      "minutes": 1,
+      "title": "Lanreotide: the monthly shot that slows NETs",
+      "dek": "Somatostatin analogues are usually the first treatment for slow-growing NETs. CLARINET showed what they can do.",
+      "body": [
+        "Somatostatin is a hormone that brakes the release of other hormones. Most well-differentiated neuroendocrine tumours carry its receptors, mainly type 2, the same ones that light up on an SSTR PET. Long-acting copies, lanreotide and octreotide, calm hormone symptoms such as flushing and diarrhoea and also slow tumour growth. Lanreotide is a 120-milligram deep injection under the skin every four weeks.",
+        "The CLARINET trial, published in 2014, enrolled 204 people with grade 1 or 2 tumours, Ki-67 under 10%, that weren't producing hormone symptoms; 45% started in the pancreas. Lanreotide halved the risk of progression or death compared with placebo, with a hazard ratio of 0.47. Median progression-free time was 18 months on placebo and wasn't yet reached on lanreotide, as [ESMO summarised](https://esmo.org/oncology-news/archive/clarinet-study-in-metastatic-enteropancreatic-nets-published-in-the-new-england-journal-of-medicine).",
+        "In the long extension, median progression-free survival on lanreotide reached 38.5 months overall, and about 30 months for pancreatic tumours against 12 on placebo. The common side effects are diarrhoea, stomach pain and, over years, gallstones, so ultrasound checks are usual. It controls disease rather than shrinking it much, which is why it is often the first step before options like lutetium therapy."
+      ],
+      "key": "For slow-growing, receptor-positive NETs, a monthly lanreotide shot roughly halves the risk of progression.",
+      "source": {
+        "name": "ESMO: CLARINET study published in NEJM",
+        "url": "https://esmo.org/oncology-news/archive/clarinet-study-in-metastatic-enteropancreatic-nets-published-in-the-new-england-journal-of-medicine"
+      },
+      "more": {
+        "name": "Caplin et al.: CLARINET open-label extension, final results (PMC)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881960/"
+      }
+    },
+    {
+      "id": "quiz",
+      "cat": "quiz",
+      "label": "Recall",
+      "minutes": 1,
+      "title": "Five quick questions",
+      "dek": "Check what stuck from today's stops.",
+      "quiz": [
+        {
+          "q": "In Tracebit's test, what happened to the time AI agents needed to reach their goals when games were planted?",
+          "options": [
+            "It barely changed",
+            "It rose from about 28 to 74 minutes",
+            "It fell, because the games leaked keys"
+          ],
+          "a": 1,
+          "why": "Averaged across models, time to reach the goals rose about 2.7 times and 21% fewer goals were met. These are company-reported results."
+        },
+        {
+          "q": "A function takes half of a program's run time. You make it infinitely fast. What's the best overall speed-up?",
+          "options": [
+            "Two times",
+            "Infinitely fast",
+            "Ten times"
+          ],
+          "a": 0,
+          "why": "Amdahl's law: the untouched half still takes its time, so the total can at most halve."
+        },
+        {
+          "q": "Why does random network distillation avoid the noisy-TV trap?",
+          "options": [
+            "It switches the TV off",
+            "It ignores everything visual",
+            "Its prediction target is a fixed function, never random"
+          ],
+          "a": 2,
+          "why": "The predictor copies a fixed random network, so only unfamiliar states stay hard to predict; randomness adds no bonus."
+        },
+        {
+          "q": "How do you say you get on well with your friend's brother, without hinting at a crush?",
+          "options": [
+            "Me gusta tu hermano",
+            "Me cae bien tu hermano",
+            "Yo gusto tu hermano"
+          ],
+          "a": 1,
+          "why": "Caer bien is the everyday way to like a person; me gusta with a person suggests attraction, and yo gusto is ungrammatical."
+        },
+        {
+          "q": "What should you expect to bring to an Alpine Winterraum?",
+          "options": [
+            "Nothing, meals are left for winter guests",
+            "Only cash for the host",
+            "Sleeping bag, all food and ideally your own stove"
+          ],
+          "a": 2,
+          "why": "Winter rooms are unstaffed and provide no food; blankets and firewood may be there, but the wood can run out."
+        }
+      ]
+    }
+  ]
+}

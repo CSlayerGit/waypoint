@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "Tetris traps, carved radishes and winter rooms",
+    "file": "feed/2026-12-14.json",
+    "lessons": [
+      "Noisy-TV problem (curiosity, RND)",
+      "Amdahl's law",
+      "Caer bien (gustar-type verbs)",
+      "Noche de Rábanos",
+      "Alpine winter rooms (Winterraum)",
+      "Hot water bottle in the sleeping bag",
+      "Stroke recognition (FAST)",
+      "Freistellungsauftrag",
+      "Resturlaub lapse rules (§7 BUrlG)",
+      "Diet and acne (glycaemic load, dairy)",
+      "Lanreotide for NETs (CLARINET)"
+    ],
+    "audio": true
+  },
+  {
     "date": "2026-12-13",
     "title": "Thinking for hours, two-tonne robots and fir or spruce",
     "file": "feed/2026-12-13.json",
