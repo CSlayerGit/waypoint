@@ -2325,6 +2325,344 @@
     "s": 0.207,
     "by": "auto"
    }
+  ],
+  "2026-12-15|camp-cold-pool": [
+   {
+    "d": "2026-12-08",
+    "id": "camp-winter",
+    "t": "Winter camping: insulate from the ground up",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.227,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-camp-condensation",
+    "t": "Why your winter tent gets wet inside, and the fix",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.223,
+    "by": "auto"
+   }
+  ],
+  "2026-12-15|concept-riemann": [
+   {
+    "d": "2026-12-07",
+    "id": "news-math",
+    "t": "AI-made maths is getting bigger, and harder to check",
+    "l": "AI × maths",
+    "c": "news",
+    "s": 0.112,
+    "by": "manual"
+   }
+  ],
+  "2026-12-15|es-llevar": [
+   {
+    "d": "2026-12-09",
+    "id": "es-pretimp",
+    "t": "Preterite or imperfect? Snapshot versus backdrop",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.156,
+    "by": "auto"
+   }
+  ],
+  "2026-12-15|es-nochebuena": [
+   {
+    "d": "2026-12-08",
+    "id": "es-posadas",
+    "t": "Las Posadas: Mexico's nine nights before Christmas",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.141,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "es-nahuatl",
+    "t": "Aguacate, tomate, coyote: Spanish words from Nahuatl",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.233,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "es-rabanos",
+    "t": "Noche de Rábanos: Oaxaca's one-night radish art",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.195,
+    "by": "auto"
+   }
+  ],
+  "2026-12-15|field-birch-bark": [
+   {
+    "d": "2026-12-10",
+    "id": "field-feather",
+    "t": "Feather sticks: dry tinder from a wet winter wood",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.379,
+    "by": "auto"
+   }
+  ],
+  "2026-12-15|law-stille-tag": [
+   {
+    "d": "2026-12-08",
+    "id": "useful-fireworks",
+    "t": "New Year fireworks in Germany: the rules in brief",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.047,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-13",
+    "id": "law-handstrauss",
+    "t": "Fir twigs from the forest: what's allowed",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.157,
+    "by": "auto"
+   }
+  ],
+  "2026-12-15|money-av-depot": [
+   {
+    "d": "2026-12-12",
+    "id": "money-fruehstart",
+    "t": "Frühstart-Rente: €10 a month for every child",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.327,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "money-vorab",
+    "t": "ETF tax in January: check your cash and allowance now",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.266,
+    "by": "auto"
+   }
+  ],
+  "2026-12-15|munich-krippen": [
+   {
+    "d": "2026-12-08",
+    "id": "munich-dec",
+    "t": "Munich this December: markets, Krampus and Tollwood",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.216,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "munich-stonehenge",
+    "t": "Stonehenge comes to Munich, solstice included",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.191,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "munich-krampus",
+    "t": "Tomorrow: 300 Krampus figures through the old town",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.17,
+    "by": "auto"
+   }
+  ],
+  "2026-12-15|net-captem": [
+   {
+    "d": "2026-12-12",
+    "id": "net-cabozantinib",
+    "t": "Cabozantinib: a kinase blocker for advanced NETs",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.365,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "net-radioligand",
+    "t": "Radioligand therapy for NETs: an approval and a setback",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.319,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "net-lanreotide",
+    "t": "Lanreotide: the monthly shot that slows NETs",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.274,
+    "by": "auto"
+   }
+  ],
+  "2026-12-15|news-erh-proof": [
+   {
+    "d": "2026-12-07",
+    "id": "news-math",
+    "t": "AI-made maths is getting bigger, and harder to check",
+    "l": "AI × maths",
+    "c": "news",
+    "s": 0.35,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-13",
+    "id": "oss-anneal",
+    "t": "Anneal: Google's proof checker for unsafe Rust",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.143,
+    "by": "auto"
+   }
+  ],
+  "2026-12-15|oss-nvdriver": [
+   {
+    "d": "2026-12-07",
+    "id": "oss-strata",
+    "t": "Strata: run big models on your own machine",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.249,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-13",
+    "id": "oss-anneal",
+    "t": "Anneal: Google's proof checker for unsafe Rust",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.234,
+    "by": "auto"
+   }
+  ],
+  "2026-12-15|robot-cogact2": [
+   {
+    "d": "2026-12-07",
+    "id": "robot-spirit",
+    "t": "Spirit v1.8: a robot model that needs 10× less data",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.198,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "robot-bfl-mimic",
+    "t": "FLUX maker Black Forest Labs buys robot-hand startup",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.204,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "robot-amd-robotec",
+    "t": "AMD buys Robotec.ai to test robots in simulation",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.204,
+    "by": "auto"
+   }
+  ],
+  "2026-12-15|robot-faraday": [
+   {
+    "d": "2026-12-12",
+    "id": "robot-bfl-mimic",
+    "t": "FLUX maker Black Forest Labs buys robot-hand startup",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.196,
+    "by": "auto"
+   }
+  ],
+  "2026-12-15|skin-marks": [
+   {
+    "d": "2026-12-11",
+    "id": "skin-azelaic",
+    "t": "Azelaic acid: gentle on acne and on dark marks",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.379,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "skin-acne",
+    "t": "Acne: what the dermatology guideline recommends",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.281,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "skin-purge",
+    "t": "Purging or breaking out? Starting a retinoid",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.266,
+    "by": "auto"
+   }
+  ],
+  "2026-12-15|theory-verifier-gap": [
+   {
+    "d": "2026-12-13",
+    "id": "theory-test-time",
+    "t": "Test-time compute: why thinking longer helps",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.252,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "theory-hallucinate",
+    "t": "Why language models guess: hallucination as a grading bug",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.165,
+    "by": "auto"
+   }
+  ],
+  "2026-12-15|useful-bleeding": [
+   {
+    "d": "2026-12-14",
+    "id": "useful-stroke-fast",
+    "t": "Stroke: spot it with FAST, then call 112",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.28,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-07",
+    "id": "useful-cpr",
+    "t": "Hands-only CPR: five steps that save lives",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.2,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "useful-choking",
+    "t": "Choking: cough, back blows, then abdominal thrusts",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.189,
+    "by": "auto"
+   }
   ]
  },
  "rejected": [
@@ -2450,7 +2788,24 @@
   "2026-12-14|robot-zainar > 2026-12-10|robot-burro",
   "2026-12-14|theory-noisy-tv > 2026-12-09|theory-diffusion",
   "2026-12-14|theory-noisy-tv > 2026-12-12|theory-double-descent",
-  "2026-12-14|useful-stroke-fast > 2026-11-38|x-useful-burns"
+  "2026-12-14|useful-stroke-fast > 2026-11-38|x-useful-burns",
+  "2026-12-15|camp-cold-pool > 2026-12-10|camp-water",
+  "2026-12-15|concept-riemann > 2026-12-08|concept-rule3",
+  "2026-12-15|concept-riemann > 2026-12-10|concept-shiftstack",
+  "2026-12-15|concept-riemann > 2026-12-14|concept-amdahl",
+  "2026-12-15|es-llevar > 2026-11-38|x-es-ojala",
+  "2026-12-15|es-llevar > 2026-12-11|es-cuando",
+  "2026-12-15|es-nochebuena > 2026-12-11|es-mande",
+  "2026-12-15|field-birch-bark > 2026-12-07|field-cold",
+  "2026-12-15|field-birch-bark > 2026-12-13|field-conifers",
+  "2026-12-15|law-stille-tag > 2026-11-38|x-munich-skate",
+  "2026-12-15|law-stille-tag > 2026-12-14|munich-umland-markets",
+  "2026-12-15|money-av-depot > 2026-12-13|money-zusatzbeitrag",
+  "2026-12-15|oss-nvdriver > 2026-11-38|x-oss-magnitude",
+  "2026-12-15|robot-cogact2 > 2026-12-11|robot-world-mechanics",
+  "2026-12-15|robot-faraday > 2026-12-08|robot-liability",
+  "2026-12-15|robot-faraday > 2026-12-11|robot-world-mechanics",
+  "2026-12-15|theory-verifier-gap > 2026-12-08|theory-detect"
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

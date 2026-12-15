@@ -1,0 +1,431 @@
+{
+ "date": "2026-12-15",
+ "title": "Machine-checked maths, robots from photos, Nochebuena",
+ "cards": [
+  {
+   "id": "news-erh-proof",
+   "cat": "news",
+   "label": "AI × maths",
+   "minutes": 1.5,
+   "title": "OpenAI claims a machine-checked proof of the ERH",
+   "dek": "A 145-page manuscript and 200,000 lines of Lean passed every computer check. Whether it proves the right thing is still open.",
+   "body": [
+    "On 12 December OpenAI published a 145-page manuscript claiming a proof of the extended Riemann hypothesis, one of 12 new AI-written manuscripts in its maths repository. The claim: for every number field, all the non-trivial zeros of its Dedekind zeta function lie on the line where the real part is one half. The ordinary Riemann hypothesis is the simplest case, the field of rational numbers.",
+    "It comes with a formal proof in the Lean language: 1,083 files, about 200,000 lines, resting only on the standard Mathlib library. Waterloo mathematician [Michael Rubinstein](https://www.math.uwaterloo.ca/~mrubinst/openai_erh/) recompiled it and ran it through five independent proof checkers, plus a full replay that rechecked all 820,536 declarations in Mathlib. Every check passed. Andrew Sutherland at MIT reports the same.",
+    "That still isn't acceptance. Both stress that a computer can only confirm the Lean statements follow from Lean's axioms, not that they say what the famous conjectures say. No human has digested the argument yet: number theorist Abhishek Saha called it a psychedelic dream, [The Decoder reports](https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/), and it leans on two more AI-written papers of over 100 and over 200 pages. Rival claims from AxiomMath and Levent Alpöge appeared in recent weeks too."
+   ],
+   "key": "A clean machine check proves the Lean statement. Experts still have to confirm it is the right statement.",
+   "source": {
+    "name": "Michael Rubinstein: OpenAI's proof of the ERH",
+    "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/"
+   },
+   "more": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+   }
+  },
+  {
+   "id": "robot-faraday",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "Faraday Future quits cars to bet on robots",
+   "dek": "After nearly $4 billion and fewer than 20 FF 91s delivered, the EV start-up wants to sell its whole car business.",
+   "body": [
+    "Faraday Future's board has approved selling the entire automotive business and leaving electric-car manufacturing, and it has hired an investment bank to run the sale. The company announced it late on 13 December, US time. By its own count it spent nearly $4 billion over 12 years; [Electrek](https://electrek.co/2026/12/14/faraday-future-exits-ev-manufacturing-sells-car-business/) counts fewer than 20 FF 91 cars delivered, at $309,000 each.",
+    "What's left is a bet on what it calls physical AI: AI software for robots, an in-car platform called VisiCabin, and stakes in robotics companies. In October it moved its robot unit into a separately listed subsidiary, FF EAI Robotics, in an all-stock deal valued at about $200 million, while keeping control. Its humanoid and four-legged robots launched in February.",
+    "The numbers explain the urgency. At the end of September it had $7.2 million in cash against $111.9 million in short-term liabilities, and its filings flag doubt that it can keep going. Third-quarter revenue was $1.15 million, mostly from robots. The company says several companies are interested in the car business, but names none."
+   ],
+   "key": "When a struggling carmaker rebrands as a robotics company, check the cash: here $7.2M against $112M due soon.",
+   "source": {
+    "name": "Electrek",
+    "url": "https://electrek.co/2026/12/14/faraday-future-exits-ev-manufacturing-sells-car-business/"
+   },
+   "more": {
+    "name": "TechNode",
+    "url": "https://technode.com/2026/12/14/faraday-future-to-exit-car-manufacturing-and-sell-automotive-business/"
+   }
+  },
+  {
+   "id": "robot-cogact2",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "CogACT2 learns robot moves from still photos",
+   "dek": "Microsoft's 2.4-billion-parameter robot model mixes 9,800 hours of demos with 24 million ordinary images.",
+   "body": [
+    "Microsoft Research Asia and university partners have published [CogACT2](https://microsoft.github.io/CogACT2/), a vision-language-action model: it looks through cameras, reads an instruction and outputs arm and hand motions. With 2.4 billion parameters it is small by today's standards, and it plans a chunk of 30 actions in about 93 milliseconds on a single gaming graphics card.",
+    "The new trick is called ImageAct. Robot demonstrations are expensive, so the team takes ordinary photos of rooms and objects, about 24 million of them, uses their 3D geometry to place a virtual robot in the scene, and generates goals like touch, pick up, push or rotate this object. The authors note this teaches geometry, not proof that a motion would physically work. It is mixed with 9,844 hours of real robot demos and some first-person human video.",
+    "On the LIBERO simulation benchmark it scores 99.4%, against 96.9% for Physical Intelligence's pi 0.5. The authors also report strong results on three real robots, including a 12-step tea-making task; those are their own tests. The [paper](https://arxiv.org/pdf/2611.37948) promises open code and models, so check the licence once they land."
+   ],
+   "key": "Cheap data is the robotics race: CogACT2 turns photos into training signal, but a photo can't show whether a grip would hold.",
+   "source": {
+    "name": "CogACT2 project page",
+    "url": "https://microsoft.github.io/CogACT2/"
+   },
+   "more": {
+    "name": "CogACT2 paper (arXiv)",
+    "url": "https://arxiv.org/pdf/2611.37948"
+   }
+  },
+  {
+   "id": "oss-nvdriver",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "minutes": 1,
+   "title": "nvdriver: a Rust kernel driver for Nvidia GPUs",
+   "dek": "An AI-assisted, reverse-engineered stand-in for Nvidia's Linux kernel module that keeps CUDA working. So far it's proven on one GPU.",
+   "image": {
+    "src": "https://opengraph.githubassets.com/1/nvdriver/nvdriver",
+    "alt": "GitHub social card for the nvdriver/nvdriver repository, a Rust Linux kernel driver for Nvidia GPUs",
+    "width": 1200,
+    "height": 630,
+    "credit": "nvdriver/nvdriver",
+    "creditUrl": "https://github.com/nvdriver/nvdriver"
+   },
+   "body": [
+    "[nvdriver](https://github.com/nvdriver/nvdriver) replaces Nvidia's proprietary kernel module on Linux with one written in Rust, while leaving Nvidia's own user-space libraries untouched. So CUDA, PyTorch, nvidia-smi and llama.cpp run on top of it unchanged. The author describes it as clean-room work from reverse-engineering notes; [Phoronix](https://phoronix.com/news/NVDRIVER-0.1) notes AI did much of the heavy lifting.",
+    "Be precise about what's proven. Only the Tesla V100 data-centre card has been tested on real hardware, eight of them. Newer families up to Blackwell are wired up but checked only in emulation, and nobody has driven a display with it yet. The headline gain of about 27% in memory bandwidth comes mostly from overclocking the memory by default, from 877 to 1,107 megahertz, something a data centre should only do on purpose.",
+    "To try it you need x86 Linux with kernel headers, Rust with the bare-metal x86 target, and Nvidia's user-space libraries. The README suggests a first run inside a throwaway virtual machine with the GPU passed through, using `tools/vm/run_vfio_guest.py`, before `./install.sh` touches your real system. GitHub lists it under the MIT licence, with about 8,700 stars in under three weeks.",
+    "Also trending: rscode, an attempt to rebuild Visual Studio Code in Rust, passed 9,000 stars."
+   ],
+   "key": "Try it only in a disposable VM, and treat the benchmark wins as a memory overclock until someone tests at stock clocks.",
+   "source": {
+    "name": "nvdriver README",
+    "url": "https://raw.githubusercontent.com/QuixiAI/nvdriver/master/README.md"
+   },
+   "more": {
+    "name": "Hardware Busters on the benchmarks",
+    "url": "https://hwbusters.com/news/nvdriver-is-an-ai-built-rust-driver-for-nvidia-gpus-and-its-benchmark-wins-lean-on-a-memory-overclock/"
+   }
+  },
+  {
+   "id": "theory-verifier-gap",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "minutes": 1,
+   "title": "The generator–verifier gap: why checking beats finding",
+   "dek": "Much of AI progress rests on one asymmetry: checking an answer is often far easier than producing it.",
+   "body": [
+    "In complexity theory, NP is the class of problems whose solutions can be checked quickly, even if finding them may be hard. A Sudoku takes effort to solve and seconds to check. AI systems exploit the same asymmetry: sample many candidate answers, let a verifier keep the good ones, and you can beat what the generator gets right on its own. The difference is called the generator–verifier gap.",
+    "This week's maths news is the extreme case. Finding the claimed proof of the extended Riemann hypothesis took enormous compute, while one checker replayed all 200,000 lines in under an hour. A proof checker is a perfect verifier, but only for the question as typed. If the formal statement is subtly off, it will happily certify the wrong theorem.",
+    "With language models as verifiers, the gap is fuzzier. A 2025 study from Salesforce and Dartmouth, [Variation in Verification](https://arxiv.org/html/2509.17995v1), tested 14 open models plus GPT-4o. Verifiers certified correct answers more reliably on easy problems, and caught weak generators' mistakes far more easily than strong ones'. Scaling up the verifier alone could not overcome the hardest problems."
+   ],
+   "key": "A verifier multiplies a generator's power only when it checks the right thing reliably; otherwise it just adds confidence.",
+   "source": {
+    "name": "Zhou et al., Variation in Verification (arXiv 2025)",
+    "url": "https://arxiv.org/html/2509.17995v1"
+   }
+  },
+  {
+   "id": "concept-riemann",
+   "cat": "concept",
+   "label": "Concept",
+   "minutes": 1,
+   "title": "The Riemann hypothesis, in one picture",
+   "dek": "Why a claim about where a function equals zero is really a claim about how the primes are spread.",
+   "body": [
+    "The Riemann zeta function starts as a simple sum: one, plus one over two to the power s, plus one over three to the s, and so on. In 1859 Bernhard Riemann extended it to complex numbers and showed that its zeros feed an exact formula for counting primes. It has easy zeros at minus two, minus four, minus six and so on. All the others, the non-trivial zeros, lie in a strip where the real part is between zero and one.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-15/critical-strip.svg",
+      "kind": "diagram",
+      "alt": "Diagram of the complex plane: a shaded critical strip between real parts 0 and 1, a dashed critical line at real part one half with the first five non-trivial zeros marked at heights 14.13, 21.02, 25.01, 30.42 and 32.94, and trivial zeros at minus 2, minus 4 and minus 6 on the real axis",
+      "width": 640,
+      "height": 400,
+      "caption": "Every non-trivial zero found so far sits on the critical line."
+     }
+    },
+    "Riemann guessed that every non-trivial zero sits exactly on the middle line, real part one half. More than ten trillion zeros have been computed, and all lie on it; the first is at a height of about 14.13. If the hypothesis is true, the count of primes stays as close to its smooth estimate as it possibly can, with an error of roughly the square root of x. Zeros off the line would make primes clump more wildly.",
+    "The extended version in today's news asks the same question for number fields, number systems that add roots such as the square root of two. Computer scientists care too: assuming the [generalised hypothesis](https://en.wikipedia.org/wiki/Generalized_Riemann_hypothesis), Miller's primality test is guaranteed to run in polynomial time. It is one of the Clay Institute's Millennium Problems, with a million-dollar prize, and recent AI-assisted claims are still under review."
+   ],
+   "key": "The Riemann hypothesis says the primes are spread as evenly as they possibly could be.",
+   "source": {
+    "name": "Wikipedia: Riemann hypothesis",
+    "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+   }
+  },
+  {
+   "id": "es-llevar",
+   "cat": "language",
+   "label": "Spanish",
+   "minutes": 1,
+   "title": "Llevo dos años: saying how long with llevar",
+   "dek": "Spanish has a neat way to say 'I've been doing this for…' without any perfect tense.",
+   "body": [
+    "English uses 'have been doing' for something that started in the past and is still going. Spanish often uses llevar, literally to carry, plus a stretch of time plus a gerund. Llevo dos años estudiando español: I've been studying Spanish for two years. Llevamos tres horas esperando: we've been waiting for three hours. To ask, say ¿cuánto tiempo llevas trabajando aquí?",
+    "For something you've gone without, swap the gerund for sin plus an infinitive: llevo dos años sin fumar, I haven't smoked for two years. The [RAE's guide](https://www.rae.es/dpd/llevar) calls this the normal negative. Move it into the past with the imperfect: llevábamos un mes planeando la fiesta cuando se canceló, we'd been planning the party for a month when it was cancelled.",
+    "The older pattern, hace dos años que estudio español, means the same and is understood everywhere. The RAE also notes that in some parts of Latin America people use tener instead of llevar here, so you may hear tengo dos años viviendo aquí. Llevar is the safe default."
+   ],
+   "key": "Try it: say how long you've been learning Spanish, starting with 'Llevo…' and ending with 'estudiando español'.",
+   "source": {
+    "name": "Elon.io: llevar + gerund",
+    "url": "https://elon.io/grammar/spanish-latin-america/verbs/periphrastic/llevar-gerund"
+   },
+   "more": {
+    "name": "RAE, Diccionario panhispánico de dudas: llevar",
+    "url": "https://www.rae.es/dpd/llevar"
+   }
+  },
+  {
+   "id": "es-nochebuena",
+   "cat": "language",
+   "label": "Spanish and Mexico",
+   "minutes": 1,
+   "title": "Nochebuena: the Mexican flower named for Christmas Eve",
+   "dek": "The poinsettia is a wild Mexican shrub first, and its red 'petals' aren't petals.",
+   "body": [
+    "In Mexico the poinsettia is la flor de nochebuena, after Nochebuena, Christmas Eve. Its Nahuatl name is cuetlaxóchitl, usually explained as a flower that wilts, or a leather flower. It grows wild in the dry tropical forests of the Pacific side, from Sinaloa down to Chiapas, with an ancestral home in northern Guerrero, and it was cultivated long before the Spanish arrived.",
+    "The red parts are brácteas, bracts: leaves that change colour around the tiny real flowers in the middle. In 1829 the American envoy Joel Roberts Poinsett collected specimens near Taxco and sent them home, which is how the English name was born. Today Mexico marks 8 December as its Día Nacional de la Nochebuena.",
+    "It's big business too. Agriculture ministry data cited by [Expansión](https://expansion.mx/tendencias/2025/12/08/8-de-diciembre-dia-nacional-de-la-nochebuena-mexico) put output above 16 million plants, grown in states including Morelos, Michoacán, Puebla and Mexico City, in more than 100 varieties. Handy words: la maceta, the flower pot; regar, to water; and la cena de Nochebuena, the big Christmas Eve dinner."
+   ],
+   "key": "Nochebuena means both 24 December and the plant; cuetlaxóchitl is its Nahuatl name, and the red parts are bracts.",
+   "source": {
+    "name": "Expansión: Día Nacional de la Nochebuena",
+    "url": "https://expansion.mx/tendencias/2025/12/08/8-de-diciembre-dia-nacional-de-la-nochebuena-mexico"
+   },
+   "more": {
+    "name": "La Jornada: Cuetlaxóchitl",
+    "url": "https://www.jornada.com.mx/2011/12/08/sociedad/050n1soc"
+   }
+  },
+  {
+   "id": "field-birch-bark",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Birch bark: the tinder that lights when damp",
+   "dek": "The papery outer layer is packed with waxy compounds that burn hot, even in a wet Central European winter.",
+   "body": [
+    "Birch is easy to spot in winter: white, papery bark with dark horizontal marks. That thin outer layer is rich in betulin, a waxy compound that can make up a fifth to a third of the bark's dry weight, according to a [McGill explainer](https://www.mcgill.ca/bioengineering-hyperbook/article/chemistry-trees-2025/birch). Along with natural oils it burns hot and smoky and sheds water, so birch bark often catches when the grass and twigs around it are soaked.",
+    "Harvest it responsibly. Peeling bark from a living birch damages the tree, so look for dead branches and fallen trunks, where the bark often stays intact long after the wood inside has rotted. A palm-sized piece is plenty. Scrape or crumble the white outer layer into a fluffy nest of fine shavings and thin curls; the finer the pieces, the faster they catch a spark.",
+    "Then build up gradually: the bark nest, then pencil-thin dead twigs, then thumb-thick sticks. In Germany you generally may not light open fires in or near woodland without permission, so practise in a garden fire bowl or at an official fire spot. A few dry strips in a zip bag make a light, reliable addition to your winter kit."
+   ],
+   "key": "Try it: pocket a few strips from a fallen birch on your next walk and test them with a ferro rod at home.",
+   "source": {
+    "name": "Survival-Kompass: birch bark",
+    "url": "https://survival-kompass.de/en/birch-bark"
+   },
+   "more": {
+    "name": "McGill: the chemistry of birch",
+    "url": "https://www.mcgill.ca/bioengineering-hyperbook/article/chemistry-trees-2025/birch"
+   }
+  },
+  {
+   "id": "camp-cold-pool",
+   "cat": "field",
+   "label": "Camping",
+   "minutes": 1,
+   "title": "Don't pitch in the hollow: cold-air pools",
+   "dek": "On clear, still winter nights the coldest place in the landscape is often the lowest one.",
+   "body": [
+    "On a clear, calm night the ground radiates heat into space and chills the air touching it. That cold air is denser, so it slides downhill like water and collects in valley floors and basins, forming a cold-air pool capped by a temperature inversion. The layer can be many tens of metres deep, takes hours to clear after sunrise, and under a stubborn winter high can last for days.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-15/cold-air-pool.svg",
+      "kind": "diagram",
+      "alt": "Cross-section of a valley: arrows show cold air sliding down both slopes into a shaded cold-air pool on the valley floor, where a tent is marked as the coldest spot; a second tent sits on a bench a little above the floor, labelled camp here",
+      "width": 640,
+      "height": 340,
+      "caption": "Cold air drains downhill and pools at the bottom; a bench a little higher stays warmer."
+     }
+    },
+    "That flips the usual logic. A spot a little way up the slope, such as a bench above the valley floor, is often warmer than the flat meadow at the bottom and still sheltered from big winds, as a [University of British Columbia course](https://www.eoas.ubc.ca/courses/atsc113/snow/met_concepts/06-met_concepts/06a-cold-air-pooling/) explains. Backpacking guide [Andrew Skurka](https://andrewskurka.com/campsite-selection-part-2-zone-features/) has found valley-bottom camps up to ten degrees colder than nearby higher ones.",
+    "Low spots and the edges of streams and lakes are also damper, so frost and tent condensation get worse there. Trees help: a canopy overhead reflects heat back down, while an open meadow under the stars loses it fastest. A light breeze reduces condensation, but a strong wind steals heat, so look for shelter from it."
+   ],
+   "key": "On clear, calm nights, camp a little above the valley floor, ideally under trees, not in the lowest open hollow.",
+   "source": {
+    "name": "UBC ATSC 113: cold-air pooling",
+    "url": "https://www.eoas.ubc.ca/courses/atsc113/snow/met_concepts/06-met_concepts/06a-cold-air-pooling/"
+   },
+   "more": {
+    "name": "Wikipedia: Cold-air pool",
+    "url": "https://en.wikipedia.org/wiki/Cold-air_pool"
+   }
+  },
+  {
+   "id": "useful-bleeding",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1,
+   "title": "Severe bleeding: press hard, then a tourniquet",
+   "dek": "Heavy bleeding can kill within minutes. The 2025 European first-aid guidelines give a clear order of steps.",
+   "body": [
+    "If blood is spurting or pooling fast, make sure you are safe, call 112 or get someone else to call, and press hard directly on the wound. The 2025 first-aid guidelines of the European Resuscitation Council, as published by the UK's [Resuscitation Council](https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines), describe an escalating approach: firm direct pressure first, then dressings, then tourniquets.",
+    "Put a dressing straight onto the wound, ideally a haemostatic one that helps blood clot, and keep pressing firmly. In a deep wound you may need to pack the dressing into it. No first-aid kit? Any clean cloth will do; stopping the bleeding matters most. Once it is under control, wrap it with a pressure bandage.",
+    "If bleeding from an arm or leg won't stop with pressure, apply a tourniquet as soon as possible, 5 to 7 centimetres above the wound and not over a joint. Tighten it until the bleeding stops, even though that hurts, and write down the time. Never loosen it yourself; only medical staff should. Sometimes a second one above the first is needed. A first-aid course lets you practise with a real tourniquet."
+   ],
+   "key": "Call 112 and press hard; for limb bleeding that pressure can't stop, a tourniquet 5–7 cm above the wound, then note the time.",
+   "source": {
+    "name": "Resuscitation Council UK: 2025 first aid guidelines",
+    "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines"
+   }
+  },
+  {
+   "id": "money-av-depot",
+   "cat": "useful",
+   "label": "Money",
+   "minutes": 1,
+   "title": "Altersvorsorgedepot: Riester's ETF successor arrives",
+   "dek": "From 1 January a state-subsidised pension depot can hold ETFs, with up to €540 a year in top-ups.",
+   "body": [
+    "Germany's new private pension, the Altersvorsorgedepot, can be opened from 1 January 2027; [Finanztip](https://www.finanztip.de/daily/av-depot-endgueltig-beschlossen/) reports it has cleared parliament for good. Unlike Riester it needs no capital guarantee, so money can go into ETFs, funds and bonds from an approved list. Single stocks, crypto and leveraged products are out, and effective costs are capped at 1% a year.",
+    "The basic subsidy has two steps. On the first €360 you pay in each year, the state adds 50 cents per euro, so €180. On contributions above that, up to €1,800, it adds 25 cents per euro. Pay in the full €1,800 and you get €540, or 30%. Each child adds up to €300 a year. The minimum is €10 a month, contributions are tax-deductible, and payouts are taxed later, in retirement.",
+    "Almost everyone in the statutory pension system can use it, and so can the self-employed, who were shut out of Riester. Existing Riester contracts keep running and can be moved into the new depot without repaying past subsidies. Payouts start between 65 and 70, as a withdrawal plan to age 85, a lifelong annuity or a mix, with up to 30% as a lump sum. Compare providers' costs before you sign."
+   ],
+   "key": "Paying in €30 a month, €360 a year, already earns the full 50% match on the first step: €180 from the state.",
+   "source": {
+    "name": "Biallo: Altersvorsorgedepot kommt 2027",
+    "url": "https://www.biallo.de/geldanlage/news/altersvorsorgedepot-der-riester-nachfolger-kommt-2027/"
+   },
+   "more": {
+    "name": "Finanztip: AV-Depot beschlossen",
+    "url": "https://www.finanztip.de/daily/av-depot-endgueltig-beschlossen/"
+   }
+  },
+  {
+   "id": "law-stille-tag",
+   "cat": "concept",
+   "label": "German law",
+   "minutes": 1,
+   "title": "Heiligabend from 2 pm: Bavaria's last quiet day",
+   "dek": "On 24 December Bavarian law makes the afternoon and evening a 'stiller Tag': no public dance parties until midnight.",
+   "body": [
+    "Bavaria's holiday law, the [Feiertagsgesetz](https://www.gesetze-bayern.de/Content/Document/BayFTG/true), names nine stille Tage, quiet days: Ash Wednesday, Maundy Thursday, Good Friday, Holy Saturday, All Saints' Day, the national day of mourning, the Sunday of the dead, Buß- und Bettag and Heiliger Abend. On most of them the protection starts at 2 am. Christmas Eve is the exception: it runs only from 2 pm to midnight.",
+    "During that time, public entertainment events are allowed only if they respect the serious character of the day. The city of Munich reads that as a ban on public dancing: clubs and bars may open but the dance floor stays empty, and gaming arcades must close. Sports events are allowed on Christmas Eve. Organisers who break the rules risk a fine of up to €10,000.",
+    "Private celebrations aren't covered. A party for personally invited guests, dancing included, isn't public, according to [muenchen.de](https://www.muenchen.de/aktuell/stille-feiertage-infos-zum-tanzverbot-muenchen). It counts as public once anyone can join, for example by signing up at the door. Towns can grant exemptions for important reasons, but Munich says it doesn't grant them for dance or disco events."
+   ],
+   "key": "In Bavaria, Christmas Eve is a quiet day from 2 pm: public dance events are off, private parties with invited guests are fine.",
+   "source": {
+    "name": "Bayerisches Feiertagsgesetz (BayFTG), Art. 3",
+    "url": "https://www.gesetze-bayern.de/Content/Document/BayFTG/true"
+   },
+   "more": {
+    "name": "muenchen.de: Stille Tage",
+    "url": "https://www.muenchen.de/aktuell/stille-feiertage-infos-zum-tanzverbot-muenchen"
+   }
+  },
+  {
+   "id": "munich-krippen",
+   "cat": "concept",
+   "label": "Munich",
+   "minutes": 1,
+   "title": "Sixty nativity scenes in a darkened museum basement",
+   "dek": "The Bayerisches Nationalmuseum's famous crib collection is only on show from November to January.",
+   "body": [
+    "In the basement of the [Bayerisches Nationalmuseum](https://www.muenchen.de/sehenswuerdigkeiten/museen/bayerisches-nationalmuseum) on Prinzregentenstraße waits one of Munich's best winter treats: more than 60 staged nativity scenes with countless figures, made between 1700 and 1850 in Naples, Sicily, Bavaria, Tyrol and the wider Alps. The rooms are kept dark and each scene is lit on its own, like a tiny stage.",
+    "The highlights are the elaborate Neapolitan cribs of the old nobility, which are less about a quiet stable than about crowded street life, with market stalls, animals and travellers. Since last winter there's a modern addition too: a nativity ensemble by the Sicilian artist Angela Tripi, donated to the museum, as its [press release](https://www.bayerisches-nationalmuseum.de/assets/files/2025-11_26_Erweiterung-der-Krippensammlung.pdf) describes.",
+    "It's open Tuesday to Sunday from 10 am to 5 pm, and until 8 pm on Thursdays; Mondays it's closed. Entry is €7, €6 reduced, and free for under-18s. According to muenchen.de, regular guided tours run on Sundays at 11 am and Thursdays at 6 pm."
+   ],
+   "key": "Try it: go on a Thursday evening, when the museum stays open until 8 pm, and join the 6 pm tour.",
+   "source": {
+    "name": "muenchen.de: Bayerisches Nationalmuseum",
+    "url": "https://www.muenchen.de/sehenswuerdigkeiten/museen/bayerisches-nationalmuseum"
+   },
+   "more": {
+    "name": "BNM press release: crib collection",
+    "url": "https://www.bayerisches-nationalmuseum.de/assets/files/2025-11_26_Erweiterung-der-Krippensammlung.pdf"
+   }
+  },
+  {
+   "id": "skin-marks",
+   "cat": "concept",
+   "label": "Skin care",
+   "minutes": 1,
+   "title": "Red or brown? Acne marks need different fixes",
+   "dek": "The flat spots left after a pimple heals are usually not scars, and their colour tells you which kind you have.",
+   "body": [
+    "When a pimple heals it often leaves a flat mark. A review in the [American Journal of Clinical Dermatology](https://link.springer.com/doi/10.1007/s40257-021-00633-4) describes two kinds that occur in all skin tones. Post-inflammatory erythema, or PIE, is pink to red and more common in lighter skin. Post-inflammatory hyperpigmentation, or PIH, is tan to dark brown, from extra pigment, and more common in darker skin.",
+    "Neither is a true scar, because the skin surface isn't dented. But they can last a long time: brown marks in the top layer of skin can persist for up to a year, and deeper blue-grey ones for years. The review notes that patients often find the marks more distressing than the acne itself.",
+    "The first step is treating the acne, since every new inflamed spot can leave a new mark, and not picking. For brown marks, a [clinical review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8776661) calls topical retinoids first-line when acne and dark marks occur together, unless you're pregnant; in one 16-week trial tazarotene cut a PIH score by about half. Daily sunscreen helps stop marks darkening. Stubborn red marks are worth asking a dermatologist about."
+   ],
+   "key": "Red marks or brown marks: treat the acne, don't pick, wear sunscreen, and ask about a retinoid for brown ones.",
+   "source": {
+    "name": "Elbuluk et al., Am J Clin Dermatol 2021",
+    "url": "https://link.springer.com/doi/10.1007/s40257-021-00633-4"
+   },
+   "more": {
+    "name": "Callender et al., retinoids and PIH (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8776661"
+   }
+  },
+  {
+   "id": "net-captem",
+   "cat": "concept",
+   "label": "NET research",
+   "minutes": 1,
+   "title": "CAPTEM: the two-pill chemo for pancreatic NETs",
+   "dek": "A randomised US trial found adding capecitabine to temozolomide delays progression, at the cost of more side effects.",
+   "body": [
+    "CAPTEM pairs two oral chemotherapy drugs, capecitabine and temozolomide, and is widely used for pancreatic neuroendocrine tumours that are growing. The ECOG-ACRIN E2211 trial, published in the [Journal of Clinical Oncology](https://pmc.ncbi.nlm.nih.gov/articles/PMC9995105), was the first randomised test of whether the pair beats temozolomide alone. It enrolled 144 people with advanced low- or intermediate-grade pancreatic NETs that had progressed within the past year.",
+    "At the planned interim analysis, the median time without progression was 22.7 months on CAPTEM against 14.4 months on temozolomide alone, which met the trial's goal. With longer follow-up the gap held at 23.2 versus 15.1 months but was no longer statistically significant, and overall survival was similar, 58.7 versus 53.8 months. Tumours shrank in roughly a third to two-fifths of patients in both groups.",
+    "The price is toxicity: serious side effects, mostly blood counts and the gut, hit 45% on CAPTEM against 22% on temozolomide alone. Each 28-day cycle has capecitabine twice daily on days 1 to 14 and temozolomide on days 10 to 14. Tumours low in the DNA-repair enzyme MGMT responded far more often, 52% versus 15%. Treatment choice belongs with a specialist NET centre."
+   ],
+   "key": "In E2211, CAPTEM bought about eight extra months before progression, at roughly twice the rate of serious side effects.",
+   "source": {
+    "name": "Kunz et al., J Clin Oncol (E2211)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9995105"
+   }
+  },
+  {
+   "id": "quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Five quick questions",
+   "dek": "Check what stuck from today's stops.",
+   "quiz": [
+    {
+     "q": "What did the computer checks of OpenAI's extended Riemann hypothesis proof actually confirm?",
+     "options": [
+      "That the Lean statements follow from Lean's axioms",
+      "That mathematicians have accepted the proof",
+      "That the formal statements match the manuscript exactly"
+     ],
+     "a": 0,
+     "why": "Proof checkers confirm the formal statements follow from the axioms. Whether those statements say what the conjecture says still needs human experts."
+    },
+    {
+     "q": "On a clear, calm winter night, where is the warmer place to pitch a tent?",
+     "options": [
+      "On the flat valley floor",
+      "Right beside the stream",
+      "On a bench a little above the valley floor"
+     ],
+     "a": 2,
+     "why": "Cold, dense air drains downhill and pools at the bottom, so a spot a little higher is often several degrees warmer and less damp."
+    },
+    {
+     "q": "How do you say 'I haven't smoked for two years' with llevar?",
+     "options": [
+      "Llevo dos años fumando",
+      "Llevo dos años sin fumar",
+      "Llevé dos años no fumar"
+     ],
+     "a": 1,
+     "why": "For something you've gone without, llevar + time takes sin + infinitive."
+    },
+    {
+     "q": "Where should a tourniquet go on a bleeding leg?",
+     "options": [
+      "Directly over the wound",
+      "5 to 7 cm above the wound, not over a joint",
+      "Over the nearest joint, for grip"
+     ],
+     "a": 1,
+     "why": "The 2025 guidelines say 5–7 cm above the injury, not over a joint, tightened until the bleeding stops, with the time noted."
+    },
+    {
+     "q": "If you pay the full €1,800 a year into an Altersvorsorgedepot, how much basic subsidy do you get?",
+     "options": [
+      "€180",
+      "€540",
+      "€900"
+     ],
+     "a": 1,
+     "why": "50% on the first €360 (€180) plus 25% on the next €1,440 (€360) makes €540."
+    }
+   ]
+  }
+ ]
+}

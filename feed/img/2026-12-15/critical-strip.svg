@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Overpass, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <!-- critical strip 0<Re<1 : x from 300 to 460 -->
+  <rect x="300" y="30" width="160" height="300" fill="#a8551b" fill-opacity="0.12"/>
+  <!-- axes -->
+  <line x1="40" y1="330" x2="600" y2="330" stroke="#13242e" stroke-width="2"/>
+  <line x1="300" y1="345" x2="300" y2="22" stroke="#13242e" stroke-width="2"/>
+  <polygon points="600,330 590,325 590,335" fill="#13242e"/>
+  <polygon points="300,18 295,28 305,28" fill="#13242e"/>
+  <text x="606" y="335" font-size="15" fill="#13242e">Re</text>
+  <text x="310" y="22" font-size="15" fill="#13242e">Im</text>
+  <!-- critical line Re=1/2 at x=380 -->
+  <line x1="380" y1="330" x2="380" y2="30" stroke="#c8106f" stroke-width="3" stroke-dasharray="8 5"/>
+  <!-- zeros: scale 9px per unit, y = 330 - 9*t -->
+  <g fill="#c8106f">
+    <circle cx="380" cy="202.8" r="6"/>
+    <circle cx="380" cy="140.8" r="6"/>
+    <circle cx="380" cy="104.9" r="6"/>
+    <circle cx="380" cy="56.2" r="6"/>
+    <circle cx="380" cy="33.6" r="6"/>
+  </g>
+  <g font-size="14" fill="#13242e">
+    <text x="392" y="207">14.13</text>
+    <text x="392" y="145">21.02</text>
+    <text x="392" y="109">25.01</text>
+    <text x="392" y="61">30.42</text>
+    <text x="392" y="40">32.94</text>
+  </g>
+  <!-- trivial zeros at -2,-4,-6 : 80px per unit? use 40px per unit from x=300 -->
+  <g fill="#13242e">
+    <circle cx="220" cy="330" r="6"/>
+    <circle cx="140" cy="330" r="6"/>
+    <circle cx="60" cy="330" r="6"/>
+  </g>
+  <g font-size="14" fill="#13242e" text-anchor="middle">
+    <text x="220" y="356">−2</text>
+    <text x="140" y="356">−4</text>
+    <text x="60" y="356">−6</text>
+    <text x="300" y="362">0</text>
+    <text x="380" y="356" fill="#c8106f" font-weight="700">½</text>
+    <text x="460" y="356">1</text>
+  </g>
+  <line x1="460" y1="326" x2="460" y2="334" stroke="#13242e" stroke-width="2"/>
+  <text x="140" y="300" font-size="14" fill="#13242e" text-anchor="middle">trivial zeros</text>
+  <text x="140" y="316" font-size="14" fill="#13242e" text-anchor="middle">(easy, understood)</text>
+  <text x="470" y="250" font-size="15" fill="#a8551b" font-weight="700">critical strip</text>
+  <text x="470" y="268" font-size="14" fill="#a8551b">all non-trivial zeros</text>
+  <text x="470" y="285" font-size="14" fill="#a8551b">lie somewhere in here</text>
+  <text x="40" y="60" font-size="15" fill="#c8106f" font-weight="700">critical line, real part ½</text>
+  <text x="40" y="80" font-size="14" fill="#13242e">The hypothesis: every</text>
+  <text x="40" y="97" font-size="14" fill="#13242e">non-trivial zero sits on it</text>
+  <text x="320" y="390" font-size="13" fill="#4a5960" text-anchor="middle">Heights of the first five non-trivial zeros of the Riemann zeta function</text>
+</svg>

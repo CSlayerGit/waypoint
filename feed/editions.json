@@ -1,164 +1,183 @@
 [
-  {
-    "date": "2026-12-14",
-    "title": "Tetris traps, carved radishes and winter rooms",
-    "file": "feed/2026-12-14.json",
-    "lessons": [
-      "Noisy-TV problem (curiosity, RND)",
-      "Amdahl's law",
-      "Caer bien (gustar-type verbs)",
-      "Noche de Rábanos",
-      "Alpine winter rooms (Winterraum)",
-      "Hot water bottle in the sleeping bag",
-      "Stroke recognition (FAST)",
-      "Freistellungsauftrag",
-      "Resturlaub lapse rules (§7 BUrlG)",
-      "Diet and acne (glycaemic load, dairy)",
-      "Lanreotide for NETs (CLARINET)"
-    ],
-    "audio": true
-  },
-  {
-    "date": "2026-12-13",
-    "title": "Thinking for hours, two-tonne robots and fir or spruce",
-    "file": "feed/2026-12-13.json",
-    "lessons": [
-      "Test-time compute scaling",
-      "Residual vector quantisation (audio tokens)",
-      "Spanish diminutives (-ito/-cito)",
-      "Pastorelas",
-      "Spruce vs fir vs yew identification",
-      "Lithium batteries in the cold",
-      "Frostbite first aid",
-      "Zusatzbeitrag Sonderkündigung",
-      "Handstrauß rule (§39 BNatSchG)",
-      "Salicylic acid for acne",
-      "SSTR PET imaging for NETs"
-    ],
-    "audio": true
-  },
-  {
-    "date": "2026-12-12",
-    "title": "Cell switches, Krampus runs and thin ice",
-    "file": "feed/2026-12-12.json",
-    "lessons": [
-      "Double descent",
-      "Protein phosphorylation (kinases)",
-      "Accidental se (se me olvidó)",
-      "Seven-point piñata",
-      "Snowshoe technique and terrain",
-      "Sleeping bag temperature ratings (ISO 23537)",
-      "Thin ice safety and rescue",
-      "Frühstart-Rente",
-      "Tenant heating rights (minimum temperature)",
-      "Niacinamide for acne",
-      "Cabozantinib for NETs (CABINET)"
-    ],
-    "audio": true
-  },
-  {
-    "date": "2026-12-11",
-    "title": "Rare diagnoses, robot minds and tracks in snow",
-    "file": "feed/2026-12-11.json",
-    "lessons": [
-      "Lewis signalling games",
-      "Base rate fallacy (Bayes)",
-      "Cuando + subjunctive",
-      "¿Mande? in Mexican Spanish",
-      "Reading animal tracks in snow",
-      "Deadman snow anchors",
-      "Carbon monoxide poisoning first aid",
-      "Bunching work costs (Arbeitnehmer-Pauschbetrag)",
-      "Gift exchange vs Widerrufsrecht",
-      "Azelaic acid",
-      "Alpha-emitter radioligands for NETs"
-    ],
-    "audio": true
-  },
-  {
-    "date": "2026-12-10",
-    "title": "A dwarf planet, honest guesses and frozen bottles",
-    "file": "feed/2026-12-10.json",
-    "lessons": [
-      "Why LLMs hallucinate (0-1 grading)",
-      "Shift-and-stack",
-      "Ser vs estar meaning change",
-      "Ahorita in Mexican Spanish",
-      "Feather sticks",
-      "Keeping water from freezing",
-      "Hypothermia first aid",
-      "Vorabpauschale",
-      "Situational winter tyre rule",
-      "Benzoyl peroxide concentration",
-      "Active surveillance of small pNETs"
-    ],
-    "audio": true
-  },
-  {
-    "date": "2026-12-09",
-    "title": "A brake for AI, robot feelings and icy trails",
-    "file": "feed/2026-12-09.json",
-    "lessons": [
-      "Diffusion models (denoising)",
-      "Sim-to-real / domain randomisation",
-      "Preterite vs imperfect",
-      "Nahuatl loanwords in Spanish",
-      "Microspikes (Grödel) on icy trails",
-      "Gas canister stoves in the cold",
-      "Choking first aid",
-      "Handwerkerbonus (§35a EStG)",
-      "Retinoid purging",
-      "Lu-177 radioligand therapy for NETs"
-    ],
-    "audio": true
-  },
-  {
-    "date": "2026-12-08",
-    "title": "Stolen keys, perfect shots and nine nights of Posadas",
-    "file": "feed/2026-12-08.json",
-    "lessons": [
-      "Limits of AI detection (total variation)",
-      "Rule of three",
-      "Por vs para",
-      "Las Posadas",
-      "Avalanche danger scale",
-      "Winter sleeping pads (R-value)",
-      "German New Year fireworks rules",
-      "Acne treatment guideline"
-    ],
-    "audio": true
-  },
-  {
-    "date": "2026-11-38",
-    "title": "Extra: plain-text forecasts, fast robots, ojalá",
-    "file": "feed/2026-11-38.json",
-    "lessons": [
-      "Pinball (quantile) loss",
-      "Word error rate / edit distance",
-      "Ojalá + subjunctive",
-      "Día de la Virgen de Guadalupe",
-      "Winter turnaround time",
-      "Tent condensation",
-      "Burns first aid (cooling)",
-      "Verlustbescheinigung (loss certificate)",
-      "Munich snow-clearing duty",
-      "Acne moisturiser in winter",
-      "pNET Ki-67 grading"
-    ],
-    "extra": true,
-    "audio": true
-  },
-  {
-    "date": "2026-12-07",
-    "title": "Cracked codes, a fallen prize, and how to stay warm",
-    "file": "feed/2026-12-07.json",
-    "lessons": [
-      "Minimum Description Length",
-      "Post-quantum cryptography / LWE",
-      "The 98% vocabulary rule (Zipf)",
-      "C.O.L.D. winter layering",
-      "Hands-only CPR"
-    ],
-    "audio": true
-  }
+ {
+  "date": "2026-12-15",
+  "title": "Machine-checked maths, robots from photos, Nochebuena",
+  "file": "feed/2026-12-15.json",
+  "lessons": [
+   "Generator–verifier gap",
+   "Riemann hypothesis (critical line)",
+   "Llevar + gerund (duration)",
+   "Nochebuena / cuetlaxóchitl",
+   "Birch bark tinder",
+   "Cold-air pools (campsite choice)",
+   "Severe bleeding and tourniquets",
+   "Altersvorsorgedepot (AV-Depot)",
+   "Stille Tage: Heiligabend (BayFTG)",
+   "Acne marks: PIE vs PIH",
+   "CAPTEM for pNETs (E2211)"
+  ],
+  "audio": true
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Tetris traps, carved radishes and winter rooms",
+  "file": "feed/2026-12-14.json",
+  "lessons": [
+   "Noisy-TV problem (curiosity, RND)",
+   "Amdahl's law",
+   "Caer bien (gustar-type verbs)",
+   "Noche de Rábanos",
+   "Alpine winter rooms (Winterraum)",
+   "Hot water bottle in the sleeping bag",
+   "Stroke recognition (FAST)",
+   "Freistellungsauftrag",
+   "Resturlaub lapse rules (§7 BUrlG)",
+   "Diet and acne (glycaemic load, dairy)",
+   "Lanreotide for NETs (CLARINET)"
+  ],
+  "audio": true
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Thinking for hours, two-tonne robots and fir or spruce",
+  "file": "feed/2026-12-13.json",
+  "lessons": [
+   "Test-time compute scaling",
+   "Residual vector quantisation (audio tokens)",
+   "Spanish diminutives (-ito/-cito)",
+   "Pastorelas",
+   "Spruce vs fir vs yew identification",
+   "Lithium batteries in the cold",
+   "Frostbite first aid",
+   "Zusatzbeitrag Sonderkündigung",
+   "Handstrauß rule (§39 BNatSchG)",
+   "Salicylic acid for acne",
+   "SSTR PET imaging for NETs"
+  ],
+  "audio": true
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Cell switches, Krampus runs and thin ice",
+  "file": "feed/2026-12-12.json",
+  "lessons": [
+   "Double descent",
+   "Protein phosphorylation (kinases)",
+   "Accidental se (se me olvidó)",
+   "Seven-point piñata",
+   "Snowshoe technique and terrain",
+   "Sleeping bag temperature ratings (ISO 23537)",
+   "Thin ice safety and rescue",
+   "Frühstart-Rente",
+   "Tenant heating rights (minimum temperature)",
+   "Niacinamide for acne",
+   "Cabozantinib for NETs (CABINET)"
+  ],
+  "audio": true
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Rare diagnoses, robot minds and tracks in snow",
+  "file": "feed/2026-12-11.json",
+  "lessons": [
+   "Lewis signalling games",
+   "Base rate fallacy (Bayes)",
+   "Cuando + subjunctive",
+   "¿Mande? in Mexican Spanish",
+   "Reading animal tracks in snow",
+   "Deadman snow anchors",
+   "Carbon monoxide poisoning first aid",
+   "Bunching work costs (Arbeitnehmer-Pauschbetrag)",
+   "Gift exchange vs Widerrufsrecht",
+   "Azelaic acid",
+   "Alpha-emitter radioligands for NETs"
+  ],
+  "audio": true
+ },
+ {
+  "date": "2026-12-10",
+  "title": "A dwarf planet, honest guesses and frozen bottles",
+  "file": "feed/2026-12-10.json",
+  "lessons": [
+   "Why LLMs hallucinate (0-1 grading)",
+   "Shift-and-stack",
+   "Ser vs estar meaning change",
+   "Ahorita in Mexican Spanish",
+   "Feather sticks",
+   "Keeping water from freezing",
+   "Hypothermia first aid",
+   "Vorabpauschale",
+   "Situational winter tyre rule",
+   "Benzoyl peroxide concentration",
+   "Active surveillance of small pNETs"
+  ],
+  "audio": true
+ },
+ {
+  "date": "2026-12-09",
+  "title": "A brake for AI, robot feelings and icy trails",
+  "file": "feed/2026-12-09.json",
+  "lessons": [
+   "Diffusion models (denoising)",
+   "Sim-to-real / domain randomisation",
+   "Preterite vs imperfect",
+   "Nahuatl loanwords in Spanish",
+   "Microspikes (Grödel) on icy trails",
+   "Gas canister stoves in the cold",
+   "Choking first aid",
+   "Handwerkerbonus (§35a EStG)",
+   "Retinoid purging",
+   "Lu-177 radioligand therapy for NETs"
+  ],
+  "audio": true
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Stolen keys, perfect shots and nine nights of Posadas",
+  "file": "feed/2026-12-08.json",
+  "lessons": [
+   "Limits of AI detection (total variation)",
+   "Rule of three",
+   "Por vs para",
+   "Las Posadas",
+   "Avalanche danger scale",
+   "Winter sleeping pads (R-value)",
+   "German New Year fireworks rules",
+   "Acne treatment guideline"
+  ],
+  "audio": true
+ },
+ {
+  "date": "2026-11-38",
+  "title": "Extra: plain-text forecasts, fast robots, ojalá",
+  "file": "feed/2026-11-38.json",
+  "lessons": [
+   "Pinball (quantile) loss",
+   "Word error rate / edit distance",
+   "Ojalá + subjunctive",
+   "Día de la Virgen de Guadalupe",
+   "Winter turnaround time",
+   "Tent condensation",
+   "Burns first aid (cooling)",
+   "Verlustbescheinigung (loss certificate)",
+   "Munich snow-clearing duty",
+   "Acne moisturiser in winter",
+   "pNET Ki-67 grading"
+  ],
+  "extra": true,
+  "audio": true
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Cracked codes, a fallen prize, and how to stay warm",
+  "file": "feed/2026-12-07.json",
+  "lessons": [
+   "Minimum Description Length",
+   "Post-quantum cryptography / LWE",
+   "The 98% vocabulary rule (Zipf)",
+   "C.O.L.D. winter layering",
+   "Hands-only CPR"
+  ],
+  "audio": true
+ }
 ]
