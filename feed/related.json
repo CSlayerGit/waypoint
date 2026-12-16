@@ -2663,6 +2663,333 @@
     "s": 0.189,
     "by": "auto"
    }
+  ],
+  "2026-12-16|camp-melt-snow": [
+   {
+    "d": "2026-12-10",
+    "id": "camp-water",
+    "t": "Keep your water liquid on a winter overnight",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.339,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "camp-hot-bottle",
+    "t": "A hot water bottle is the best winter-bag upgrade",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.328,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "camp-canister",
+    "t": "Why gas stoves sputter in the cold, and the fixes",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.205,
+    "by": "auto"
+   }
+  ],
+  "2026-12-16|es-inocentes": [
+   {
+    "d": "2026-12-08",
+    "id": "es-posadas",
+    "t": "Las Posadas: Mexico's nine nights before Christmas",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.148,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "es-ahorita",
+    "t": "Ahorita: Mexico's 'right now' that can mean later",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.175,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-es-guadalupe",
+    "t": "12 December: Mexico's biggest pilgrimage",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.157,
+    "by": "auto"
+   }
+  ],
+  "2026-12-16|es-si-clauses": [
+   {
+    "d": "2026-11-38",
+    "id": "x-es-ojala",
+    "t": "Ojalá: one word, three kinds of wishing",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.3,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "es-cuando",
+    "t": "Cuando llegues: the subjunctive for things not yet done",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.279,
+    "by": "auto"
+   }
+  ],
+  "2026-12-16|field-snow-fire": [
+   {
+    "d": "2026-12-10",
+    "id": "field-feather",
+    "t": "Feather sticks: dry tinder from a wet winter wood",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.32,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "field-birch-bark",
+    "t": "Birch bark: the tinder that lights when damp",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.304,
+    "by": "auto"
+   }
+  ],
+  "2026-12-16|law-weihnachtsgeld": [
+   {
+    "d": "2026-12-14",
+    "id": "law-resturlaub",
+    "t": "Leftover holiday: does it vanish on 31 December?",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.299,
+    "by": "auto"
+   }
+  ],
+  "2026-12-16|money-tax-2027": [
+   {
+    "d": "2026-12-09",
+    "id": "money-handwerker",
+    "t": "Tradesperson bills: pay before 31 December to save tax",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.363,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "money-pauschbetrag",
+    "t": "Work costs under €1,230? Bunch them into one year",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.325,
+    "by": "auto"
+   }
+  ],
+  "2026-12-16|munich-between-years": [
+   {
+    "d": "2026-12-08",
+    "id": "munich-dec",
+    "t": "Munich this December: markets, Krampus and Tollwood",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.228,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-munich-skate",
+    "t": "Ice skating in Munich: two rinks to try",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.221,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "munich-umland-markets",
+    "t": "Last Advent weekend: Christmas markets out of town",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.189,
+    "by": "auto"
+   }
+  ],
+  "2026-12-16|net-everolimus": [
+   {
+    "d": "2026-12-12",
+    "id": "net-cabozantinib",
+    "t": "Cabozantinib: a kinase blocker for advanced NETs",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.451,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "net-captem",
+    "t": "CAPTEM: the two-pill chemo for pancreatic NETs",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.395,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "net-lanreotide",
+    "t": "Lanreotide: the monthly shot that slows NETs",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.349,
+    "by": "auto"
+   }
+  ],
+  "2026-12-16|news-sparbliterate": [
+   {
+    "d": "2026-12-14",
+    "id": "news-game-decoys",
+    "t": "Planted video games slowed down AI hacking agents",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.142,
+    "by": "auto"
+   }
+  ],
+  "2026-12-16|oss-hyperframes": [
+   {
+    "d": "2026-12-09",
+    "id": "oss-devtools-mcp",
+    "t": "Chrome DevTools MCP: let your coding agent see the browser",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.286,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "oss-openui",
+    "t": "OpenUI: let a model stream real interface components",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.226,
+    "by": "auto"
+   }
+  ],
+  "2026-12-16|robot-lg-ul3115": [
+   {
+    "d": "2026-12-15",
+    "id": "robot-cogact2",
+    "t": "CogACT2 learns robot moves from still photos",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.226,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "robot-ethics",
+    "t": "China proposes an off switch for robot emotions",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.214,
+    "by": "auto"
+   }
+  ],
+  "2026-12-16|robot-microduck": [
+   {
+    "d": "2026-12-09",
+    "id": "concept-sim2real",
+    "t": "Sim-to-real: why robots train in a messy fake world",
+    "l": "Concept",
+    "c": "concept",
+    "s": 0.165,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "robot-amd-robotec",
+    "t": "AMD buys Robotec.ai to test robots in simulation",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.236,
+    "by": "auto"
+   }
+  ],
+  "2026-12-16|skin-antibiotics": [
+   {
+    "d": "2026-12-08",
+    "id": "skin-acne",
+    "t": "Acne: what the dermatology guideline recommends",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.461,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "skin-bpo",
+    "t": "Benzoyl peroxide: 2.5% usually works as well as 10%",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.425,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-13",
+    "id": "skin-salicylic",
+    "t": "Salicylic acid: a pore-unclogger with thin evidence",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.311,
+    "by": "auto"
+   }
+  ],
+  "2026-12-16|theory-refusal-direction": [
+   {
+    "d": "2026-12-11",
+    "id": "robot-world-mechanics",
+    "t": "World Mechanics raises $30M to look inside robot AI",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.041,
+    "by": "manual"
+   }
+  ],
+  "2026-12-16|useful-anaphylaxis": [
+   {
+    "d": "2026-12-14",
+    "id": "useful-stroke-fast",
+    "t": "Stroke: spot it with FAST, then call 112",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.273,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "useful-bleeding",
+    "t": "Severe bleeding: press hard, then a tourniquet",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.251,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-07",
+    "id": "useful-cpr",
+    "t": "Hands-only CPR: five steps that save lives",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.245,
+    "by": "auto"
+   }
   ]
  },
  "rejected": [
@@ -2805,7 +3132,25 @@
   "2026-12-15|robot-cogact2 > 2026-12-11|robot-world-mechanics",
   "2026-12-15|robot-faraday > 2026-12-08|robot-liability",
   "2026-12-15|robot-faraday > 2026-12-11|robot-world-mechanics",
-  "2026-12-15|theory-verifier-gap > 2026-12-08|theory-detect"
+  "2026-12-15|theory-verifier-gap > 2026-12-08|theory-detect",
+  "2026-12-16|concept-figure-eight > 2026-12-08|concept-rule3",
+  "2026-12-16|concept-figure-eight > 2026-12-10|concept-shiftstack",
+  "2026-12-16|concept-figure-eight > 2026-12-15|concept-riemann",
+  "2026-12-16|es-inocentes > 2026-12-09|es-nahuatl",
+  "2026-12-16|es-si-clauses > 2026-12-15|es-llevar",
+  "2026-12-16|field-snow-fire > 2026-12-11|camp-deadman",
+  "2026-12-16|law-weihnachtsgeld > 2026-12-09|money-handwerker",
+  "2026-12-16|law-weihnachtsgeld > 2026-12-12|law-heating",
+  "2026-12-16|money-tax-2027 > 2026-12-14|money-freistellung",
+  "2026-12-16|news-sparbliterate > 2026-12-07|news-crypto",
+  "2026-12-16|news-sparbliterate > 2026-12-09|news-msft-law",
+  "2026-12-16|oss-hyperframes > 2026-12-10|oss-context-mode",
+  "2026-12-16|robot-lg-ul3115 > 2026-12-12|robot-bfl-mimic",
+  "2026-12-16|robot-microduck > 2026-12-07|robot-spirit",
+  "2026-12-16|robot-microduck > 2026-12-15|robot-cogact2",
+  "2026-12-16|theory-refusal-direction > 2026-12-09|theory-diffusion",
+  "2026-12-16|theory-refusal-direction > 2026-12-12|theory-double-descent",
+  "2026-12-16|theory-refusal-direction > 2026-12-13|theory-test-time"
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

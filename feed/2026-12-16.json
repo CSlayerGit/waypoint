@@ -1,0 +1,441 @@
+{
+ "date": "2026-12-16",
+ "title": "Stripped refusals, a robot duck and three kinds of if",
+ "cards": [
+  {
+   "id": "news-sparbliterate",
+   "cat": "news",
+   "label": "AI safety",
+   "minutes": 1.5,
+   "title": "Tiny weight edits strip refusals; a decoy defence holds",
+   "dek": "Microsoft researchers removed refusal from open models by changing under half a percent of their numbers, then tested a defence that expects exactly that.",
+   "body": [
+    "On 14 December Microsoft Azure's Mark Russinovich [described an experiment](https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/) in which an AI agent, Claude Opus 5.5, was handed the weights of two open models, Qwen3-14B and Qwen3.5-27B, plus tools to watch their activations and edit values, but no training loop. It found edits to just 0.04 to 0.39% of the stored values that made both models stop refusing harmful requests, while general benchmark scores stayed within 0.1 points. The existing abliteration tool Heretic changes 34 to 223 times more values.",
+    "The team packaged the method as a toolkit called Sparbliterate and ran it on seven models from 0.8 to 31 billion parameters, reaching attack success rates of about 72 to 94% on the HarmBench test set. Tools that strip refusal from open weights have existed for years; the news is how surgical it has become.",
+    "The defence, [Fool's Gold](https://arxiv.org/abs/2608.17202), accepts that refusal will be removed. It trains the model so that, once stripped, its answers to dangerous requests look useful but carry a critical flaw. After the agent's edits, 53 to 96% of useful-looking harmful answers still contained the flaw, against 0 to 32% for undefended models. Caveats: these are the company's own results, the research version planted harmless decoy flaws, and the paper covers only chemical and biological hazards, not jailbreak prompts."
+   ],
+   "key": "For open-weight models, safety can't rest on refusals alone: a defence has to survive the refusal being cut out.",
+   "source": {
+    "name": "Microsoft Research blog",
+    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+   },
+   "more": {
+    "name": "Fool's Gold paper (arXiv)",
+    "url": "https://arxiv.org/abs/2608.17202"
+   }
+  },
+  {
+   "id": "robot-lg-ul3115",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "LG's robot brain gets a UL 3115 AI safety certificate",
+   "dek": "The audit covers LG's vision-language-action software and how it is built and run, not the robot's hardware.",
+   "body": [
+    "LG says UL Solutions has certified its vision-language-action software, the model that turns camera images and spoken or typed instructions into robot movements, to the UL 3115 standard. The certificate also covers how LG develops and operates that software. According to LG's 14 December release, the model is built on NVIDIA's Isaac GR00T 1.7, and the evidence came from an early trial of its CLOiD robot at LG's factory in Tennessee. The world-first claim is LG's own.",
+    "UL 3115 is a framework for judging AI-enabled products that sits on top of ordinary product safety standards. According to [UL's description](https://www.ul.com/ko/services/ul-3115-ai-safety-certification-services-ai-enabled-products), it looks at three areas: technical ones such as robustness, risk and quality management and the functional safety of AI features; ethics, such as bias and privacy; and governance, meaning data handling, documentation and lifecycle management.",
+    "Read it for what it is. The certificate says LG's processes passed an audit; it doesn't show that a given robot is safe in every situation. LG published no certificate number and no performance figures from the factory trial, so outsiders can't check the evidence yet."
+   ],
+   "key": "An AI safety certificate audits how a robot's software is built and managed, not how the robot behaves on any given day.",
+   "source": {
+    "name": "Why Humanoid? daily news, 14 December",
+    "url": "https://whyhumanoid.com/news/2026/"
+   },
+   "more": {
+    "name": "UL Solutions: UL 3115",
+    "url": "https://www.ul.com/ko/services/ul-3115-ai-safety-certification-services-ai-enabled-products"
+   }
+  },
+  {
+   "id": "robot-microduck",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "Microduck ships: a $399 robot duck for learning RL",
+   "dek": "Hugging Face's 25-centimetre biped is reaching its first buyers. You train it in simulation and send the skill straight to the robot.",
+   "body": [
+    "Hugging Face CEO Clem Delangue said on 12 December that the first Microducks had started shipping. He gave an output of 1,000 robots a week and a target of 5,000 shipped in December, both company figures with no confirmed total so far. The little biped is made by Pollen Robotics, which Hugging Face bought in 2025, and costs 399 dollars before tax and shipping.",
+    "It stands 25 centimetres tall and carries a camera, lidar sensors and two motion sensors. The idea, as [TechCrunch described](https://techcrunch.com/2026/08/27/hugging-face-is-selling-a-cute-399-open-source-duck-robot-microduck/) at launch, is that you teach it new behaviours with reinforcement learning in simulation, deploy them straight to the robot, then fine-tune and redeploy. Demonstrated tricks include waddling, picking things up with its beak, getting up after a fall, crouching and roller-skating.",
+    "The software development kit, simulation and full training stack are open source on GitHub. The hardware design files are not. That makes it a cheap way to practise the jump from simulation to a real body, which is still the hardest step in robot learning."
+   ],
+   "key": "A small robot that can fall over safely is a forgiving place to learn sim-to-real reinforcement learning.",
+   "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/08/27/hugging-face-is-selling-a-cute-399-open-source-duck-robot-microduck/"
+   },
+   "more": {
+    "name": "Why Humanoid? daily news, 14 December",
+    "url": "https://whyhumanoid.com/news/2026/"
+   }
+  },
+  {
+   "id": "oss-hyperframes",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "minutes": 1,
+   "title": "HyperFrames: write a web page, render a video",
+   "dek": "HeyGen's open-source framework turns HTML, CSS and animations into the same MP4 every time, and it's built for coding agents.",
+   "image": {
+    "src": "https://opengraph.githubassets.com/1/heygen-com/hyperframes",
+    "alt": "GitHub social card for the heygen-com/hyperframes repository, an open-source framework that renders HTML into video",
+    "width": 1200,
+    "height": 630,
+    "credit": "heygen-com/hyperframes",
+    "creditUrl": "https://github.com/heygen-com/hyperframes"
+   },
+   "body": [
+    "[HyperFrames](https://github.com/heygen-com/hyperframes) topped GitHub's daily trending list on 15 December. It treats a video as a web page: titles, captions, charts and footage are HTML, CSS and JavaScript, and animations must be seekable, so the renderer can jump to any moment and capture it frame by frame. The result is deterministic: the same project always renders the same MP4, which makes videos reviewable and editable like code.",
+    "To try it you need Node.js 22.19 or newer and FFmpeg. Run `npx hyperframes init my-video`, then `npx hyperframes preview` for a live preview in the browser and `npx hyperframes render` to get the MP4. Or give your coding agent the skills with `npx skills add heygen-com/hyperframes` and ask it for a ten-second intro. A catalogue of about 450 ready-made blocks covers captions, transitions, charts and maps.",
+    "The framework is Apache 2.0. Keep it apart from HyperFrames Studio, HeyGen's hosted editor, which has a free plan with credits and a paid Pro tier at 25 dollars a month.",
+    "Also trending: Horizon, a from-scratch Rust rewrite of Minecraft Java Edition that needs your own copy of the game and is licensed under the LGPL."
+   ],
+   "key": "Try it: render a ten-second title card with three commands and see whether video as code suits you.",
+   "source": {
+    "name": "HyperFrames README",
+    "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/HEAD/README.md"
+   },
+   "more": {
+    "name": "HyperFrames on GitHub",
+    "url": "https://github.com/heygen-com/hyperframes"
+   }
+  },
+  {
+   "id": "theory-refusal-direction",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "minutes": 1,
+   "title": "Why refusal can be cut out: it lives on one direction",
+   "dek": "Inside many chat models, the decision to refuse is a single arrow in activation space. Remove it, and the refusals go.",
+   "body": [
+    "In 2024 Andy Arditi, Neel Nanda and colleagues [showed](https://arxiv.org/abs/2406.11717) that across 13 open chat models of up to 72 billion parameters, refusal is carried by one direction in the model's internal activations. To find it, you run many harmful and many harmless prompts, average the activations of each group at one layer, and take the difference. That difference vector is the refusal direction.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-16/refusal-direction.svg",
+      "kind": "diagram",
+      "alt": "Diagram of activation space: a cluster of green harmless-prompt points and a cluster of pink harmful-prompt points, an arrow from the harmless average to the harmful average labelled refusal direction, and a prompt's activation moved by a dashed arrow to show the part along that direction being removed",
+      "width": 640,
+      "height": 360,
+      "caption": "Ablation keeps everything about an activation except its push along the refusal direction."
+     }
+    },
+    "Two tests show it is causal. Erase the part of every activation that points along this direction, and the model answers harmful requests. Add the direction instead, and it refuses harmless ones. Because erasing a direction is a linear operation, it can be folded permanently into the weight matrices, which is the trick behind so-called abliteration tools.",
+    "This fits the linear representation idea: many concepts in neural networks behave like directions you can read and steer. It also explains this week's news. A behaviour stored along one direction can be removed with a small, targeted edit, which is why defences such as Fool's Gold no longer rely on refusal at all."
+   ],
+   "key": "If a behaviour lives on one direction, a single projection can delete it.",
+   "source": {
+    "name": "Arditi et al., arXiv 2406.11717",
+    "url": "https://arxiv.org/abs/2406.11717"
+   }
+  },
+  {
+   "id": "concept-figure-eight",
+   "cat": "concept",
+   "label": "Concept",
+   "minutes": 1,
+   "title": "Three bodies, one figure eight",
+   "dek": "The three-body problem is famously chaotic, yet three equal masses can chase each other forever along a single loop.",
+   "body": [
+    "Two bodies under gravity follow neat ellipses. Add a third and there is no general formula: most orbits are chaotic, and tiny changes grow until prediction fails. Still, special repeating solutions exist. In the 1700s Euler and Lagrange found the first ones, with the three bodies spinning around in a straight line or in an equilateral triangle.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-16/figure-eight.svg",
+      "kind": "diagram",
+      "alt": "Diagram of the figure-eight orbit: one dark figure-eight curve with three coloured bodies, A on the lower right, B on the upper left and C at the crossing point in the centre, each with an arrow showing its direction of travel",
+      "width": 640,
+      "height": 340,
+      "caption": "Computed from the standard starting values: equal masses, zero total angular momentum."
+     }
+    },
+    "In 1993 physicist Cris Moore found a stranger one by computer: three equal masses following each other around the same figure-eight curve. In 2000 Alain Chenciner and Richard Montgomery [proved it exists](https://arxiv.org/abs/math/0011268), in the Annals of Mathematics. Their method was variational: among all closed paths with the right symmetry, the one that minimises a quantity called the action has to be a true orbit.",
+    "On its way round, the orbit passes through every line-up in which one body sits exactly midway between the other two. Computations by Carles Simó suggest it is stable, so small nudges don't destroy it. Since then, computer searches have turned up many more periodic three-body orbits."
+   ],
+   "key": "Even in a chaotic system, symmetry and least action can single out a perfectly repeating motion.",
+   "source": {
+    "name": "Chenciner and Montgomery, arXiv math/0011268",
+    "url": "https://arxiv.org/abs/math/0011268"
+   }
+  },
+  {
+   "id": "es-si-clauses",
+   "cat": "language",
+   "label": "Spanish",
+   "minutes": 1,
+   "title": "Si tuviera tiempo: Spanish's three kinds of if",
+   "dek": "Spanish if-sentences come in fixed tense pairs. Learn the three pairs and the two forms that never follow si.",
+   "body": [
+    "For something real or likely, use si with the present indicative, then the present or future: si tengo tiempo, te llamo, if I have time, I'll call you. Nothing special happens to the verb after si here.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-16/si-clauses.svg",
+      "kind": "diagram",
+      "alt": "Table of three kinds of Spanish if-sentences: real uses si plus present indicative then present or future, as in si tengo tiempo, te llamo; imagined uses si plus imperfect subjunctive then conditional, as in si tuviera tiempo, viajaría más; past unreal uses si plus pluperfect subjunctive then conditional perfect, as in si hubiera tenido tiempo, habría ido",
+      "width": 640,
+      "height": 330,
+      "caption": "Each kind of if has its own pair of tenses."
+     }
+    },
+    "For something imagined or unlikely, use the imperfect subjunctive after si and the conditional in the result: si tuviera tiempo, viajaría más, if I had time, I'd travel more. For a past that didn't happen, step both back: si hubiera tenido tiempo, habría ido, if I had had time, I would have gone. The -se forms, such as tuviese, are also correct and common in Spain.",
+    "Two traps catch learners. The conditional never goes straight after si, so not si tendría, and neither does the present subjunctive, so not si tenga. The halves can swap places, as in no iríamos si lloviera, with a comma only when si comes first. And si with the ordinary imperfect means whenever: si tenía tiempo, llamaba, whenever I had time, I called."
+   ],
+   "key": "Try it: finish si ganara la lotería out loud three times, each with a different conditional verb.",
+   "source": {
+    "name": "Elon.io: si clauses",
+    "url": "https://elon.io/grammar/spanish-spain/verbs/subjunctive/imperfect/si-clauses"
+   },
+   "more": {
+    "name": "University of Kansas: cláusulas con si",
+    "url": "https://acceso.ku.edu/gramatica/unidad6/clausulas_con_si2.shtml"
+   }
+  },
+  {
+   "id": "es-inocentes",
+   "cat": "language",
+   "label": "Spanish and Mexico",
+   "minutes": 1,
+   "title": "¡Inocente palomita! Mexico's 28 December prank day",
+   "dek": "The Día de los Santos Inocentes started as a solemn feast. In Mexico it became the day nobody should lend you money.",
+   "body": [
+    "On 28 December the Catholic Church remembers the Holy Innocents, the children of Bethlehem whom Herod ordered killed, according to the Gospel of Matthew. Over time, as [El Imparcial explains](https://www.elimparcial.com/locurioso/2024/12/26/cual-es-el-origen-del-dicho-inocente-palomita-que-te-dejaste-enganar/), the historical story faded in everyday life and Mexico, like much of the Spanish-speaking world, turned the date into a day of harmless tricks, much like April Fools' Day.",
+    "Whoever falls for one hears inocente palomita que te dejaste engañar: innocent little dove, you let yourself be fooled. Classic tricks include asking to borrow money that will never come back, and fake announcements of a pregnancy, a wedding or a divorce. These days fake news stories are part of it too, and news outlets ask people to keep jokes harmless so they don't cause alarm.",
+    "The phrase is a small grammar lesson. Inocente here means naive rather than not guilty. Palomita is the diminutive of paloma, dove, and its plural palomitas also means popcorn. Te dejaste engañar uses dejarse plus an infinitive: to let yourself be done to, as in dejarse llevar, to get carried away."
+   ],
+   "key": "On 28 December in Mexico, think twice before lending anything, and if you get caught, expect ¡inocente palomita!",
+   "source": {
+    "name": "El Imparcial",
+    "url": "https://www.elimparcial.com/locurioso/2024/12/26/cual-es-el-origen-del-dicho-inocente-palomita-que-te-dejaste-enganar/"
+   },
+   "more": {
+    "name": "ADN40",
+    "url": "https://www.adn40.mx/mexico/2025-12-28/no-seas-una-inocente-palomita-mexico-conmemora-el-dia-santos-inocentes/"
+   }
+  },
+  {
+   "id": "field-snow-fire",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Lighting a fire on snow: build a raft first",
+   "dek": "A fire laid straight on snow melts its way down and drowns. A platform of dead wood or stones keeps it alive.",
+   "body": [
+    "Heat melts the snow under a fire, and the meltwater soaks the coals from below. So stamp out a flat spot sheltered from the wind and [build a platform](https://www.backpacker.com/survival/build-a-fire-on-snow/) first: a layer of wrist-thick dead sticks laid side by side, a second layer across it, or flat stones. Light your tinder on top. Don't build under branches loaded with snow; the rising heat can drop it all onto your fire.",
+    "Gather everything before you strike a match: a fist of fine tinder, then piles of pencil-thin, thumb-thick and wrist-thick wood, about twice what you think you need. Dead branches still attached to standing trees are much drier than anything lying under the snow. A pill bottle of cotton pads smeared with petroleum jelly is a reliable backup starter.",
+    "In deep snow, the Sami long-log fire, or [nuorssjo](https://paulkirtley.co.uk/2018/nuorssjo-the-best-log-fire/), solves the problem with size: the lower log is the platform, and the upper log burns slowly against it for hours. In Germany, fires in or near woodland generally need the landowner's permission and are often banned, so practise at a designated fire spot and keep this skill for emergencies."
+   ],
+   "key": "Never light directly on snow: give the fire a raft of dead wood or stone to stand on.",
+   "source": {
+    "name": "Backpacker",
+    "url": "https://www.backpacker.com/survival/build-a-fire-on-snow/"
+   },
+   "more": {
+    "name": "Paul Kirtley: the nuorssjo log fire",
+    "url": "https://paulkirtley.co.uk/2018/nuorssjo-the-best-log-fire/"
+   }
+  },
+  {
+   "id": "camp-melt-snow",
+   "cat": "field",
+   "label": "Camping",
+   "minutes": 1,
+   "title": "Melting snow for water without scorching the pot",
+   "dek": "Snow in a dry pot insulates itself and burns the metal. A splash of liquid water first fixes it.",
+   "body": [
+    "Put snow straight into an empty pot on a stove and the bottom layer melts, gets soaked up by the snow above, and leaves a hollow against the hot metal. The pot scorches, the water tastes burnt, and a thin pot can even burn through. The fix is seed water: start with about a cup of liquid water in the pot, then add snow to it.",
+    "Feed snow in gradually and keep pressing it down into the water. Once the pot is half full of water, you can add bigger clumps. Dense, granular snow from lower layers, or ice, gives far more water for the same heat than fluffy powder. Keep a little water back as the seed for the next batch, and a hot water bottle in your sleeping bag gives you liquid seed water in the morning.",
+    "A wide pot of about two litres heats more evenly, and aluminium beats thin titanium. Melting takes a lot of fuel and time, so do most of it the evening before. Collect clean snow away from the camp toilet area, and bring it to a rolling boil if you want it safe to drink."
+   ],
+   "key": "Always start with a splash of liquid water in the pot, then feed the snow in slowly.",
+   "source": {
+    "name": "SectionHiker",
+    "url": "https://sectionhiker.com/how-to-melt-snow-without-burning-a-hole-in-your-cooking-pot/"
+   },
+   "more": {
+    "name": "Caltech Alpine Club: melting snow",
+    "url": "https://alpine.caltech.edu/resources/guidesadvice/melting-snow"
+   }
+  },
+  {
+   "id": "useful-anaphylaxis",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1,
+   "title": "Anaphylaxis: adrenaline into the thigh, straight away",
+   "dek": "Holiday food means nuts, sesame and shellfish on every table. Here's what the 2025 European first aid guidelines say to do.",
+   "body": [
+    "Suspect anaphylaxis when someone who has just eaten a known allergen, or been stung, develops breathing trouble, from noisy breathing to wheezing; flushing, hives, cold clammy skin or feeling faint; or stomach pain, vomiting or diarrhoea. It can get worse within minutes.",
+    "Call 112. Adrenaline should be given as soon as possible with an auto-injector into the outer thigh, either by the person themselves or by a trained helper. Keep them lying down; if breathing is hard, they may sit up with their legs stretched out. Remove the trigger if you can. If symptoms are still there five minutes after the injection, give a second dose, ideally into the other leg.",
+    "This follows the [European Resuscitation Council's 2025 first aid guidelines](https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines). If the person becomes unresponsive and isn't breathing normally, start CPR. Practising with a trainer pen beats reading: the Red Cross, Johanniter and Malteser all run first aid courses across Germany."
+   ],
+   "key": "Anaphylaxis: call 112, adrenaline into the outer thigh right away, lie them down, and give a second dose after five minutes if there's no improvement.",
+   "source": {
+    "name": "Resuscitation Council UK: 2025 first aid guidelines (ERC)",
+    "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines"
+   }
+  },
+  {
+   "id": "money-tax-2027",
+   "cat": "useful",
+   "label": "Money",
+   "minutes": 1,
+   "title": "The 2027 tax reform: what's planned, and what isn't law yet",
+   "dek": "Higher allowances and more Kindergeld are meant to start in January, but the Bundestag hasn't voted.",
+   "body": [
+    "The cabinet adopted the draft Einkommensteuerreformgesetz 2027 on 2 September. The Bundestag held its first reading on 8 October, and on 16 October the Bundesrat asked for changes. As of 15 December the parliamentary record shows no final Bundestag vote, and the Bundesrat must still consent, according to [PolitikCheck](https://www.politikcheck-deutschland.de/gesetze/338787-einkommensteuerreformgesetz-2027), which tracks the Bundestag's database. The figures below could still change.",
+    "As drafted, the basic tax-free allowance rises from 12,348 euros to 12,564 euros in 2027 and 12,900 euros in 2028. Kindergeld goes from 259 to 267 euros a month per child, then 272. The tax curve is flattened for incomes between 17,800 and 70,600 euros, in two steps. The employee lump sum for work costs rises from 1,230 to 1,430 euros.",
+    "Some of it is paid for elsewhere. The Handwerkerbonus would fall from 20% to 15% of labour costs, capping the saving at 900 euros instead of 1,200, and the flat tax on minijobs, paid by employers, would rise from 2% to 5%. The government's example family, with two children and 60,000 euros of taxable income, saves more than 600 euros a year from 2028."
+   ],
+   "key": "Nothing is final yet, but a craftsman's bill paid before 31 December still falls under today's 20% Handwerkerbonus.",
+   "source": {
+    "name": "Bundesregierung: Einkommensteuerreform 2027",
+    "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/einkommensteuerreform-2027-2451192"
+   },
+   "more": {
+    "name": "PolitikCheck: legislative status",
+    "url": "https://www.politikcheck-deutschland.de/gesetze/338787-einkommensteuerreformgesetz-2027"
+   }
+  },
+  {
+   "id": "law-weihnachtsgeld",
+   "cat": "concept",
+   "label": "German law",
+   "minutes": 1,
+   "title": "Weihnachtsgeld: when a Christmas bonus becomes a right",
+   "dek": "No law makes employers pay it. But three years of paying it without a clear reservation can.",
+   "body": [
+    "There is no statutory right to a Christmas bonus in Germany. A claim comes from a collective agreement, a works agreement or your own contract. The fourth route is betriebliche Übung, or company practice: if an employer pays the bonus three years running without clearly saying it is voluntary, employees can gain a right to it. The Federal Labour Court has held that the amount doesn't have to be the same each year.",
+    "Once that right exists, the employer can't simply stop paying. It needs your agreement or a formal notice changing the contract. Since a 2009 Federal Labour Court ruling, staying silent for three years after the employer announces a new voluntariness clause no longer ends the right, as [Haufe summarises](https://www.haufe.de/id/beitrag/weihnachtsgeld-arbeitsrecht-HI727471@HI522534.html).",
+    "To keep a bonus voluntary, the employer has to say so clearly and unambiguously, for example on the payslip or a notice. If only some staff get it, the criteria must be objective, because the principle of equal treatment applies. A clause can make the bonus depend on still being employed on a set date, but only if it is clear and the bonus isn't simply pay for work already done. This is general information, not legal advice; the works council or a union can check your case."
+   ],
+   "key": "Three years of unconditional Christmas bonuses can turn a gift into a right, so check how yours was labelled.",
+   "source": {
+    "name": "Haufe: Weihnachtsgeld",
+    "url": "https://www.haufe.de/id/beitrag/weihnachtsgeld-arbeitsrecht-HI727471@HI522534.html"
+   },
+   "more": {
+    "name": "Kanzlei Hasselbach: betriebliche Übung",
+    "url": "https://www.kanzlei-hasselbach.de/2021/betriebliche-uebung-weihnachtsgeld/05/"
+   }
+  },
+  {
+   "id": "munich-between-years",
+   "cat": "concept",
+   "label": "Munich",
+   "minutes": 1,
+   "title": "Between the years in Munich: what's on after Christmas",
+   "dek": "Fairy-tale films with live orchestras, a Strauss gala and an art festival in the old parcel hall.",
+   "body": [
+    "Drei Haselnüsse für Aschenbrödel, the 1973 Czech and East German fairy-tale film that German television shows every Christmas, screens with its soundtrack played live at the Isarphilharmonie on 27 and 30 December. The Nutcracker ballet runs at the Prinzregententheater over the holidays and into January.",
+    "For music, there's a Viennese Johann Strauss gala in the Herkulessaal of the Residenz on 30 December, and a New Year's concert in the rococo Cuvilliés-Theater on 1 January. For something less traditional, the FLARE contemporary art festival fills the Alte Paketposthalle from 18 December to 3 January.",
+    "At the Isartor, the Münchner Feuerzangenbowle serves the flaming punch, a rum-soaked sugar loaf dripping into mulled wine, until 6 January, and the Eiszauber rink on Karlsplatz stays open from 10:30 to 10 pm until 10 January. [Munich's tourist office](https://www.muenchen.travel/artikel/muenchen-tipps-fuer/veranstaltungen-zwischen-den-jahren) lists more; it gives no prices, so check the ticket sites before you go."
+   ],
+   "key": "Try it: pick one evening between the years and book it now, before the good seats go.",
+   "source": {
+    "name": "München Tourismus: events between the years",
+    "url": "https://www.muenchen.travel/artikel/muenchen-tipps-fuer/veranstaltungen-zwischen-den-jahren"
+   }
+  },
+  {
+   "id": "skin-antibiotics",
+   "cat": "concept",
+   "label": "Skin care",
+   "minutes": 1,
+   "title": "Acne antibiotics: never alone, always with benzoyl peroxide",
+   "dek": "The 2024 American acne guideline is blunt about resistance: antibiotics need a partner.",
+   "body": [
+    "Antibiotics such as clindamycin and doxycycline calm acne partly by reducing Cutibacterium acnes, the skin bacterium involved. Used on their own, they breed resistant strains. So the American Academy of Dermatology's 2024 guideline, [summarised in American Family Physician](https://www.aafp.org/pubs/afp/issues/2025/1100/practice-guidelines-acne-management.html), says to avoid topical antibiotics as monotherapy, and that oral antibiotics shouldn't be used alone either but combined with topical benzoyl peroxide and other topical treatments.",
+    "Benzoyl peroxide kills bacteria by oxidising them, which bacteria don't develop resistance to, and pairing it with an antibiotic helps keep resistant strains down. That's why combination gels of clindamycin and benzoyl peroxide exist. The guideline also asks doctors to limit how long oral antibiotics are used, to cut resistance and side effects.",
+    "Other points: oral doxycycline is recommended for moderate to severe acne, isotretinoin is strongly recommended for severe, scarring or stubborn acne, and the topical anti-androgen clascoterone gets only a conditional recommendation, because of its high cost. Benzoyl peroxide bleaches fabric, so use white pillowcases."
+   ],
+   "key": "If you're prescribed an antibiotic for acne, it should come with benzoyl peroxide; ask your doctor if it doesn't.",
+   "source": {
+    "name": "American Family Physician: AAD acne guideline",
+    "url": "https://www.aafp.org/pubs/afp/issues/2025/1100/practice-guidelines-acne-management.html"
+   },
+   "more": {
+    "name": "AAD: updated acne guidelines",
+    "url": "https://www.aad.org/news/updated-guidelines-acne-management"
+   }
+  },
+  {
+   "id": "net-everolimus",
+   "cat": "concept",
+   "label": "NET research",
+   "minutes": 1,
+   "title": "Everolimus: the growth-signal blocker tested in RADIANT-3",
+   "dek": "A daily mTOR pill more than doubled the median time before pancreatic NETs grew, though it rarely shrank them.",
+   "body": [
+    "Everolimus blocks mTOR, an enzyme that drives cell growth, cell division and the growth of new blood vessels. The RADIANT-3 trial, published in the [New England Journal of Medicine](https://pmc.ncbi.nlm.nih.gov/articles/4208619) in 2011, randomised 410 people with advanced, growing low- or intermediate-grade pancreatic NETs at 82 centres in 18 countries to 10 milligrams a day or a placebo.",
+    "The median time without progression was 11.0 months on everolimus against 4.6 months on placebo, a hazard ratio of 0.35. After 18 months, 34% were still progression-free against 9%. The drug mainly holds tumours still: only 5% had a partial response, while disease was stable in 73% against 51%.",
+    "Final [overall survival](https://pmc.ncbi.nlm.nih.gov/articles/PMC5791842) was 44.0 against 37.7 months, not a significant difference, but 85% of the placebo group later switched to everolimus, which blurs the comparison. Side effects were common: mouth sores in 64%, rash in 49%, diarrhoea in 34% and fatigue in 31%, plus infections, lung inflammation and high blood sugar. Over half needed a dose cut or pause. Treatment choices belong with a specialist NET centre."
+   ],
+   "key": "In RADIANT-3, everolimus bought about six extra months before progression, mostly by halting growth rather than shrinking tumours.",
+   "source": {
+    "name": "Yao et al., N Engl J Med 2011 (RADIANT-3)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/4208619"
+   },
+   "more": {
+    "name": "Yao et al., J Clin Oncol 2016 (overall survival)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5791842"
+   }
+  },
+  {
+   "id": "quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Five quick questions",
+   "dek": "Check what stuck from today's stops.",
+   "quiz": [
+    {
+     "q": "In Microsoft's experiment, roughly what share of a model's stored values did the AI agent edit to remove refusal?",
+     "options": [
+      "About 10%",
+      "Less than half a percent",
+      "About a third"
+     ],
+     "a": 1,
+     "why": "The edits touched 0.04 to 0.39% of the values, 34 to 223 times fewer than the abliteration tool Heretic."
+    },
+    {
+     "q": "How do researchers find the refusal direction inside a model?",
+     "options": [
+      "By training a new model to refuse",
+      "By reading the system prompt",
+      "By taking the difference between average activations for harmful and harmless prompts"
+     ],
+     "a": 2,
+     "why": "The difference of the two group averages at one layer gives a vector; erasing it stops refusals and adding it causes them."
+    },
+    {
+     "q": "Which Spanish sentence is correct?",
+     "options": [
+      "Si tuviera dinero, compraría una casa.",
+      "Si tendría dinero, compraría una casa.",
+      "Si tenga dinero, compraría una casa."
+     ],
+     "a": 0,
+     "why": "An imagined condition takes the imperfect subjunctive after si and the conditional in the result. The conditional and present subjunctive never follow si."
+    },
+    {
+     "q": "What should go into the pot before you start melting snow?",
+     "options": [
+      "A lid only",
+      "A splash of liquid water",
+      "Nothing, the pot must be dry"
+     ],
+     "a": 1,
+     "why": "Seed water stops the bottom layer wicking away and the pot scorching."
+    },
+    {
+     "q": "After an adrenaline auto-injector, when do the 2025 guidelines say to give a second dose?",
+     "options": [
+      "Immediately, into the same spot",
+      "Only if a doctor arrives",
+      "If symptoms persist after five minutes, ideally into the other leg"
+     ],
+     "a": 2,
+     "why": "If symptoms are still there five minutes after the first injection, give a second dose, ideally in the opposite thigh."
+    }
+   ]
+  }
+ ]
+}
