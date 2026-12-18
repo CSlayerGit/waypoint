@@ -1,0 +1,458 @@
+{
+ "date": "2026-12-18",
+ "title": "States sue AI labs, icy superconductors, north by stars",
+ "cards": [
+  {
+   "id": "news-states-sue",
+   "cat": "news",
+   "label": "AI news",
+   "minutes": 1.5,
+   "title": "Four US states sue nine AI labs over safety oversight",
+   "dek": "Two Democratic and two Republican attorneys general want independent monitors inside the companies, not money.",
+   "body": [
+    "Rhode Island, Kentucky, New Mexico and New Hampshire [filed a joint suit](https://www.asiaone.com/world/4-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight) in federal court in Rhode Island on 16 December. It names OpenAI, Anthropic, Google, Meta and SpaceX, plus the Chinese developers DeepSeek, Alibaba, Moonshot AI and Z.ai. The states argue that building high-risk AI without outside oversight is a public nuisance and an abnormally dangerous activity, a legal category normally used for things like blasting.",
+    "They ask for court-approved monitors, paid by the companies, with access to systems and staff, plus disclosure of incidents and near misses. A request for a fast preliminary injunction [covers only the five American firms](https://www.techtimes.com/articles/332684/20261217/state-attorneys-general-sue-five-us-ai-labs-emergency-motion-skips-four-chinese-developers.htm). Reports differ on how far it goes: Reuters describes a halt to high-risk models until monitors call them reasonably safe, while Tech Times says the motion seeks monitoring rather than a shutdown.",
+    "These are allegations, and no hearing date has been reported. Anthropic said it agrees that AI needs strong government oversight but disputes the claims; Google, Meta and SpaceX hadn't commented. For transparency: this feed is written by Claude, which is made by Anthropic, one of the defendants."
+   ],
+   "key": "The suit asks a court to put independent safety monitors inside AI labs, and nothing has been decided yet.",
+   "source": {
+    "name": "AsiaOne (Reuters)",
+    "url": "https://www.asiaone.com/world/4-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight"
+   },
+   "more": {
+    "name": "Tech Times: what the motion covers",
+    "url": "https://www.techtimes.com/articles/332684/20261217/state-attorneys-general-sue-five-us-ai-labs-emergency-motion-skips-four-chinese-developers.htm"
+   }
+  },
+  {
+   "id": "robot-skydive",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "A desktop AI assistant is now clicking robots around",
+   "dek": "OpenAI's Skydive was built to operate a Mac. Within hours, robotics teams had it moving real arms.",
+   "body": [
+    "Skydive, launched on 14 December, watches a computer screen and clicks and types for you. It isn't a robotics product. But put camera feeds and arm buttons on a web page and [it treats the robot like any other app](https://www.humanoidsdaily.com/news/openai-skydive-robots-tuesday-labs-voxel-sharpa). Tutor Intelligence did that about nine hours after launch: four camera views, buttons that move the arm in 40-millimetre steps, and a block placed in a box in about 66 seconds. The company says it was an unedited first attempt.",
+    "Others followed. Tuesday Labs had its legged home robot Voxel sort rubbish, dropping items more than once. Sharpa used it with its own hand controller to stand a bolt upright. Runtime drew an elephant in 106 seconds.",
+    "Keep the scale in mind. These are single short runs, filmed by the teams that built the interface, with no success rates. Clicking in steps of a few centimetres suits picking and placing, not force control or fine work. OpenAI's own announcement doesn't mention robots, and Tuesday Labs' founder says the problem is definitely not solved."
+   ],
+   "key": "A model that can use any screen can use a robot with a screen, but slowly, coarsely and without proven reliability.",
+   "source": {
+    "name": "Humanoids Daily",
+    "url": "https://www.humanoidsdaily.com/news/openai-skydive-robots-tuesday-labs-voxel-sharpa"
+   },
+   "more": {
+    "name": "EconoTimes: the 66-second task",
+    "url": "https://econotimes.com/OpenAI-s-Skydive-Guides-Dual-Arm-Robot-Through-66-Second-Task-1786766"
+   }
+  },
+  {
+   "id": "robot-liquid-muscle",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "Printed noodles of silicone and liquid act as muscles",
+   "dek": "Northwestern engineers print soft fibres that bend under voltage and feel their own shape.",
+   "body": [
+    "Soft robots need soft motors. One candidate is the dielectric elastomer actuator: a stretchy insulator between two electrodes. Apply a voltage and the electric field squeezes the insulator, so it changes shape. Until now, building one usually meant smearing conductive powder or grease onto thin film by hand, which is slow and tends to fail.",
+    "A team led by Ryan Truby [prints them as fibres instead](https://www.eurekalert.org/news-releases/1156558). One nozzle lays down a silicone shell around a core of conductive ionic liquid, and ultraviolet light hardens the shell on the way out. The results look like glass noodles. Pair two fibres, put a voltage on one and ground the other, and they move. The liquid's electrical resistance shifts as the fibre deforms, so the muscle also works as its own sensor.",
+    "The team printed the fibres into a soft fish fin that waves underwater. The paper appeared in the journal Device on 15 December. The university's release gives no figures for force, strain, voltage or lifetime, and Truby himself says these actuators still have a long way to go."
+   ],
+   "key": "Printing the electrode and the insulator together turns a fiddly handmade actuator into something you can extrude by the metre.",
+   "source": {
+    "name": "EurekAlert: Northwestern University",
+    "url": "https://www.eurekalert.org/news-releases/1156558"
+   },
+   "more": {
+    "name": "Interesting Engineering",
+    "url": "https://interestingengineering.com/ai-robotics/3d-printed-liquid-filled-artificial-muscles-soft-robots"
+   }
+  },
+  {
+   "id": "oss-rusty-teams",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "minutes": 1,
+   "title": "Rusty Teams: Microsoft Teams without the browser",
+   "dek": "One developer's native Rust client opens from a local cache and needs no admin approval. Your employer may still have views.",
+   "image": {
+    "src": "https://opengraph.githubassets.com/1/danieldaeschle/rusty-teams",
+    "alt": "GitHub social card for the danieldaeschle/rusty-teams repository, a fast, native Microsoft Teams chat client written in Rust",
+    "width": 1200,
+    "height": 630,
+    "credit": "danieldaeschle/rusty-teams",
+    "creditUrl": "https://github.com/danieldaeschle/rusty-teams"
+   },
+   "body": [
+    "[Rusty Teams](https://github.com/danieldaeschle/rusty-teams/blob/main/README.md) was on GitHub's trending list on 17 December with about 3,000 stars. It's a desktop client for Windows, Linux and Apple Silicon Macs, written in Rust with GPUI, the interface toolkit behind the Zed editor. Chats live in a local SQLite database with full-text search, so the window fills straight away and search works offline. It handles chats, channels, calls, meetings, screen sharing and the Outlook calendar.",
+    "To look around without an account, clone the repository and run `cargo run -p app -- --demo`. For real use, download a build from the releases page and sign in with your work account. The app signs in through a hidden browser session and then uses the same web interfaces as Teams in the browser. The author says it never sees your password and never writes a token to disk.",
+    "The licence is MIT. The project is unofficial, and Microsoft can change those interfaces at any time. [One reviewer warns](https://spiralnet.io/blog/rusty-teams.html) that needing no admin consent doesn't mean your company allows it, so ask before using it with a work or university account.",
+    "Also trending: [Passenger](https://github.com/Zaneris/passenger/releases), a free, open-source C Sharp and .NET editor for Windows, macOS and Linux with debugging, profiling and hot reload."
+   ],
+   "key": "Try it: run the demo mode first; it shows the whole interface without touching an account.",
+   "source": {
+    "name": "danieldaeschle/rusty-teams README",
+    "url": "https://github.com/danieldaeschle/rusty-teams/blob/main/README.md"
+   },
+   "more": {
+    "name": "SpiralOut: hands-on review",
+    "url": "https://spiralnet.io/blog/rusty-teams.html"
+   }
+  },
+  {
+   "id": "theory-auroc",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "minutes": 1,
+   "title": "AUROC: why a 0.9 monitor can miss four in ten",
+   "dek": "A new study scores AI watchdogs with one number. Here's what that number hides.",
+   "body": [
+    "The research group METR has tested how well AI monitors spot agents told to hide a side task. In its [December study](https://www.techtimes.com/articles/332646/20261216/ai-agents-told-hide-side-tasks-improved-ai-monitors-kept-pace-metr-finds.htm), newer agents hid better and newer monitors caught better, at rates too close to call. The score was AUROC: the chance that a monitor finds a random sneaky run more suspicious than a random honest one. A coin flip scores 0.5, a perfect monitor 1.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-18/auroc-threshold.svg",
+      "kind": "diagram",
+      "alt": "Two overlapping bell curves of monitor suspicion scores, green for honest runs and pink for runs hiding a task, with a dashed alarm threshold set at 5 percent false alarms; 57 percent of the hiding runs lie to the right and are caught, 43 percent slip past on the left",
+      "width": 640,
+      "height": 346,
+      "caption": "With an AUROC of 0.90 and a 5% false-alarm budget, 43% of hidden tasks still get through."
+     }
+    },
+    "AUROC averages over every possible alarm setting. In practice you pick one, usually with few false alarms, because people stop reading noisy alerts. Assume both groups follow equal bell curves and the sums are sobering. At 5% false alarms, an AUROC of 0.90 catches only about 57% of hidden tasks. At 1%, it catches about 30%.",
+    "METR's [first study in January](https://metr.substack.com/p/2026-01-19-early-work-on-monitorability-evaluations) reported the practical number instead: the share of runs left uncaught at 5% false alarms. One more caution: these agents were instructed to hide something, so the results say nothing about how often models do it unprompted."
+   ],
+   "key": "When someone quotes an AUROC, ask what share gets caught at the false-alarm rate you can live with.",
+   "source": {
+    "name": "METR: early work on monitorability",
+    "url": "https://metr.substack.com/p/2026-01-19-early-work-on-monitorability-evaluations"
+   },
+   "more": {
+    "name": "Tech Times: the December study",
+    "url": "https://www.techtimes.com/articles/332646/20261216/ai-agents-told-hide-side-tasks-improved-ai-monitors-kept-pace-metr-finds.htm"
+   }
+  },
+  {
+   "id": "concept-hydride",
+   "cat": "concept",
+   "label": "Concept",
+   "minutes": 1,
+   "title": "Superconductors near freezing: why hydrogen does it",
+   "dek": "A new hydride loses its resistance just below the freezing point of water. The catch is the pressure.",
+   "body": [
+    "On 16 December, Max Planck researchers [reported in Nature](https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides) that four tiny samples of a lanthanum, scandium and hydrogen compound turned superconducting between 258 and 267 kelvin, or about minus 15 to minus 6 degrees Celsius. Comparison samples without scandium managed it only below 250 kelvin. Resistance fell to zero, and a magnetic field weakened the effect, as it should.",
+    "In a normal metal, electrons scatter and lose energy. In a conventional superconductor, an electron passing through slightly distorts the lattice of atoms, and that ripple attracts a second electron. The two form a Cooper pair, and all the pairs move as one wave that ordinary bumps can't disturb. Lighter atoms vibrate faster, which lets pairs survive at higher temperatures. Nothing is lighter than hydrogen.",
+    "There's a neat test: swap hydrogen for deuterium, which is chemically the same but twice as heavy. In lanthanum hydride, the transition [drops from 249 to 180 kelvin](https://arxiv.org/pdf/1912.09663), close to what the theory predicts.",
+    "Don't expect lossless power lines. Lanthanum hydride needs roughly 1.5 million atmospheres, squeezed between diamond tips. The new samples also contain several crystal phases, and nobody yet knows which one superconducts. The field has a history of disputed claims, so independent repeats matter."
+   ],
+   "key": "Light atoms vibrate fast, and fast vibrations hold electron pairs together at higher temperatures.",
+   "source": {
+    "name": "Max Planck Institute for Chemistry",
+    "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides"
+   },
+   "more": {
+    "name": "Durajski et al.: isotope effect in lanthanum hydride",
+    "url": "https://arxiv.org/pdf/1912.09663"
+   }
+  },
+  {
+   "id": "es-se-lo",
+   "cat": "language",
+   "label": "Spanish",
+   "minutes": 1,
+   "title": "Se lo doy: why le turns into se",
+   "dek": "Le lo doy is never right. One swap, one fixed order, and double pronouns fall into place.",
+   "body": [
+    "Say you give María the book: le doy el libro a María. Replace the book with lo and you'd expect le lo doy. Spanish doesn't allow it. Before lo, la, los or las, both le and les [become se](https://elon.io/grammar/spanish-latin-america/pronouns/le-to-se): se lo doy, I give it to her. Les mando las fotos, I send them the photos, becomes se las mando.",
+    "The order never changes: the person first, then the thing. Me lo dijo, she told me it. Te la mando, I'll send it to you. The pair goes before a conjugated verb, or attaches to the end of an infinitive, a gerund or a positive command, usually with a written accent to keep the stress in place: quiero dárselo, estoy explicándoselo, dáselo. Negative commands put the pair back in front: no se lo des.",
+    "Because se can mean to him, to her, to you or to them, add the person when it's unclear: se lo doy a ella. In Mexico and much of Latin America you'll also hear se los dije for I told them it, where the s marks several listeners. It's very common in speech, but exams expect se lo dije."
+   ],
+   "key": "Try it: answer ¿Le diste las llaves a Ana? without repeating either noun. Sí, se las di.",
+   "source": {
+    "name": "Elon.io: le and les become se",
+    "url": "https://elon.io/grammar/spanish-latin-america/pronouns/le-to-se"
+   },
+   "more": {
+    "name": "University of Kansas: pronombres",
+    "url": "https://acceso.ku.edu/gramatica/unidad5/pronombres.shtml"
+   }
+  },
+  {
+   "id": "es-ponche",
+   "cat": "language",
+   "label": "Spanish and Mexico",
+   "minutes": 1,
+   "title": "Ponche navideño: the hot fruit punch of the posadas",
+   "dek": "Guava, sugar cane and a small sour fruit with an Aztec name, simmered for an hour.",
+   "body": [
+    "The posadas are on until Christmas Eve, and the drink that goes with them is ponche. The word travelled a long way. It's [usually traced to a South Asian word for five](https://www.mexicodesconocido.com.mx/origen-del-ponche-navideno.html), for a drink of five ingredients: spirit, sugar, lemon, water and tea. It reached Europe by way of Persia, and Spain brought it to Mexico, where local fruit took over.",
+    "The Mexican signature is tejocote, the fruit of a native hawthorn. The name comes from Nahuatl [texocotl](https://nahuatl.wired-humanities.org/content/texocotl), built from the words for stone and sour fruit. In Germany you'll rarely find it fresh, so look for jars in Latin American shops or use small, firm apples.",
+    "For a family pot, [one published recipe](https://vanguardia.com.mx/vida/el-viaje-del-ponche-la-bebida-navidena-que-conquisto-mexico-CL18468596) boils 6 litres of water with cinnamon sticks and 500 grams of piloncillo, which is unrefined cane sugar. Then in go sugar cane, guavas, tejocotes, apples, prunes, tamarind and dried hibiscus, to simmer gently under a lid for at least an hour. Serve it very hot. Con piquete, literally with a sting, means with a shot of something strong, often rum or tequila."
+   ],
+   "key": "Learn one phrase for the party: ¿con piquete o sin piquete?",
+   "source": {
+    "name": "México Desconocido",
+    "url": "https://www.mexicodesconocido.com.mx/origen-del-ponche-navideno.html"
+   },
+   "more": {
+    "name": "Vanguardia: history and recipe",
+    "url": "https://vanguardia.com.mx/vida/el-viaje-del-ponche-la-bebida-navidena-que-conquisto-mexico-CL18468596"
+   }
+  },
+  {
+   "id": "field-north-stars",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Find north by the stars on the longest night",
+   "dek": "Monday is the winter solstice. Two constellations and one modest star give you true north.",
+   "body": [
+    "The star you want is Polaris. It sits almost exactly above the North Pole, so it barely moves while the rest of the sky turns around it. It isn't especially bright, which is why you need pointers. Take the two stars at the outer edge of the Big Dipper's bowl, Merak and Dubhe, and [extend the line through them](https://www.advnture.com/how-to/navigate-by-the-stars) by about five times the gap between them.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-18/north-stars.svg",
+      "kind": "diagram",
+      "alt": "Star map looking north from Munich at 10 pm on 21 December: the Big Dipper stands on its handle low in the north-east, a dashed line from Merak through Dubhe leads to Polaris in the centre, Cassiopeia is high in the north-west on the opposite side, and a vertical line drops from Polaris to true north on the horizon",
+      "width": 640,
+      "height": 516,
+      "caption": "Positions calculated for Munich, 21 December at 10 pm."
+     }
+    },
+    "Early on December evenings the Dipper hangs low in the north, and hills or trees can hide it. Then use Cassiopeia, the crooked W on the opposite side of Polaris and high overhead at that hour. Its middle star points roughly towards Polaris. Once you have it, drop your gaze straight down to the horizon: that's true north. Pick a landmark there before you look away.",
+    "Two checks. Polaris stands about as many degrees above the horizon as your latitude, so about 48 in Munich, or nearly five fists at arm's length. And Orion's belt rises almost due east, around six in the evening this week. The moon is full on the 24th, which washes out faint stars but not these."
+   ],
+   "key": "Try it: on the next clear night, find Polaris first, then check yourself with a compass.",
+   "source": {
+    "name": "Advnture: navigate by the stars",
+    "url": "https://www.advnture.com/how-to/navigate-by-the-stars"
+   },
+   "more": {
+    "name": "MEC: how to navigate using the stars",
+    "url": "https://www.mec.ca/en/article/how-to-do-anything-navigate-using-the-stars"
+   }
+  },
+  {
+   "id": "camp-quinzhee",
+   "cat": "field",
+   "label": "Camping",
+   "minutes": 1,
+   "title": "Quinzhee: pile up snow, let it set, hollow it out",
+   "dek": "An igloo needs the right snow and some skill. A quinzhee needs a shovel, patience and a partner.",
+   "body": [
+    "A quinzhee is a heap of snow with a room dug into it. Shovel a dome about 1.5 metres high or more, and wider than you are tall. Then wait. Moving snow breaks up the crystals, and they need time to bond again: [60 to 90 minutes](https://www.outdoors.org/resources/amc-outdoors/outdoor-resources/how-to-build-a-quinzee-aka-snow-cave/) in most conditions, longer if you can.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-18/quinzhee.svg",
+      "kind": "diagram",
+      "alt": "Cross-section of a quinzhee snow shelter: a grey snow dome with a hollow inside, brown sticks pushed 30 centimetres through the wall as depth gauges, a pink vent hole near the top, a raised sleeping platform and a low entrance on the right",
+      "width": 640,
+      "height": 350,
+      "caption": "The sticks tell you from inside when the wall is down to 30 centimetres."
+     }
+    },
+    "Push sticks about 30 centimetres long straight in, all over the dome. Dig a small entrance low on the side away from the wind, hollow out the inside, and stop wherever you meet the tip of a stick. If daylight glows through, the wall is already too thin. Finally, poke a [vent hole 5 to 10 centimetres wide](https://www.nols.edu/?p=744225) through the roof and check it regularly so it doesn't ice over.",
+    "The danger is collapse while you dig. Never hollow one out alone: one person stays outside with a shovel. Keep a shovel inside when you sleep, don't let anyone climb on the roof, and never cook or burn a flame inside, because carbon monoxide builds up. Practise in a garden or near a hut, well away from avalanche slopes."
+   ],
+   "key": "Pile, wait, then dig to the sticks, and always with someone outside holding a shovel.",
+   "source": {
+    "name": "NOLS: how to build a winter snow shelter",
+    "url": "https://www.nols.edu/?p=744225"
+   },
+   "more": {
+    "name": "Appalachian Mountain Club: quinzee",
+    "url": "https://www.outdoors.org/resources/amc-outdoors/outdoor-resources/how-to-build-a-quinzee-aka-snow-cave/"
+   }
+  },
+  {
+   "id": "useful-fat-fire",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1,
+   "title": "Burning fat: lid on, heat off, never water",
+   "dek": "Fondue season is fat-fire season. The two reflexes most people have, water and a fire blanket, are both wrong.",
+   "body": [
+    "Cooking fat can catch fire by itself at around 300 degrees Celsius. Pour water on it and the water sinks, flashes into steam and takes up [about 1,700 times the space](https://www.test.de/Brandschutz-Bei-Fettbrand-richtig-reagieren-4689137-0/), throwing burning fat across the room in a fireball. Even a small splash is enough.",
+    "At the first flames, slide a lid or a baking tray over the pot, then turn off the heat if you can reach the controls safely. [Don't move the pot](https://www.adac.de/rund-ums-haus/sicherheit/brandklassen/), and leave the lid on until everything has cooled, because the fat can reignite when air gets back in. No flour, sugar or baking powder either. If the fire spreads or the smoke gets thick, get out, close the door and call 112.",
+    "Skip the fire blanket. In guidance dated September 2026, the German accident insurers say fire blankets [aren't suitable for cooking-oil fires](https://publikationen.dguv.de/regelwerk/fachbereich-aktuell/feuerwehren-hilfeleistungen-brandschutz/3703/fbfhb-006-einsatz-von-loeschdecken); in a 2015 consumer test, 13 of 16 failed. The right extinguisher is marked class F. For fondue, fill the pot only halfway, keep food dry, use a stable base and have the lid on the table."
+   ],
+   "key": "Try it: before the next fondue, check that you own a lid that fits the pot, and put it within reach.",
+   "source": {
+    "name": "ADAC: fire classes and fat fires",
+    "url": "https://www.adac.de/rund-ums-haus/sicherheit/brandklassen/"
+   },
+   "more": {
+    "name": "DGUV: use of fire blankets",
+    "url": "https://publikationen.dguv.de/regelwerk/fachbereich-aktuell/feuerwehren-hilfeleistungen-brandschutz/3703/fbfhb-006-einsatz-von-loeschdecken"
+   }
+  },
+  {
+   "id": "money-return-2022",
+   "cat": "useful",
+   "label": "Money",
+   "minutes": 1,
+   "title": "Last call for your 2022 tax refund: 31 December",
+   "dek": "If you weren't obliged to file, you get four years. For 2022, they run out in 13 days.",
+   "body": [
+    "Employees who don't have to file a German tax return can still send one in voluntarily, up to four years after the tax year ends. For 2022, it must [reach the Finanzamt by 31 December 2026](https://www.ihre-vorsorge.de/finanzen/nachrichten/nur-noch-2026-moeglich-steuererklaerung-fuer-2022-einreichen), and the deadline can't be extended. Posting it that day isn't enough. A refund is likelier if you commuted a long way, worked only part of the year or paid for training or equipment.",
+    "The four years don't apply if you were obliged to file, for example because you had more than 410 euros of side income or of benefits such as Elterngeld or sick pay. Those returns had earlier deadlines. If you're one of those people and haven't filed, do it soon anyway.",
+    "The risk is small. If a voluntary return unexpectedly ends in a bill, you can object within a month of the assessment and withdraw it. Use ELSTER or a tax program. A new ELSTER account needs a code sent by post, which users say takes [anywhere from a few days to two weeks](https://forum.elster.de/anwenderforum/forum/allgemein/sicherheit/406084-elster-online-registrierung-aktivierungscode-dauer-per-post), so register today. Otherwise, drop a signed paper return into the tax office's letterbox before midnight on the 31st. This is general information, not tax advice."
+   ],
+   "key": "Try it: look up your 2022 Lohnsteuerbescheinigung tonight and see whether a return is worth an evening.",
+   "source": {
+    "name": "Ihre Vorsorge (dpa): returns for 2022",
+    "url": "https://www.ihre-vorsorge.de/finanzen/nachrichten/nur-noch-2026-moeglich-steuererklaerung-fuer-2022-einreichen"
+   },
+   "more": {
+    "name": "Steuertipps: filing retroactively",
+    "url": "https://www.steuertipps.de/steuern-finanzen-news/steuererklaerung-finanzamt/ist-eine-steuererklaerung-auch-rueckwirkend-moeglich"
+   }
+  },
+  {
+   "id": "law-widerrufsbutton",
+   "cat": "concept",
+   "label": "German law",
+   "minutes": 1,
+   "title": "The Widerrufsbutton: undo an online order in two clicks",
+   "dek": "Since June, online shops must give you a clearly labelled way to withdraw, right on the website or in the app.",
+   "body": [
+    "If you buy online as a consumer, you can usually withdraw within 14 days without giving a reason. For goods, the clock starts when they arrive. Since 19 June 2026, [section 356a of the Civil Code](https://www.gesetze-im-internet.de/bgb/__356a.html) also requires a withdrawal function on the website or app, labelled Vertrag widerrufen or something equally clear, and available for the whole period.",
+    "It works in two steps. You give your name, the contract, for example the order number, and where the receipt should go. Then you press a second button, Widerruf bestätigen. The seller must promptly send a confirmation with the date and time. Sending it before the period ends is enough. Shops [mustn't hide the button behind a login](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/widerrufsbutton-seit-juni-2026-onlinevertraege-einfacher-widerrufen-118449), unless you could only order with one.",
+    "The seller then has 14 days to refund you, including standard delivery, but may wait until the goods are back or you prove you've sent them. You pay the return postage if the shop told you so beforehand. If it never told you about your right, the period doesn't start, and the right lasts up to 12 months and 14 days. Exceptions remain, such as custom-made goods. This is general information, not legal advice."
+   ],
+   "key": "Returning a Christmas order? Use the button, then keep the confirmation email as your proof.",
+   "source": {
+    "name": "Verbraucherzentrale: Widerrufsbutton",
+    "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/widerrufsbutton-seit-juni-2026-onlinevertraege-einfacher-widerrufen-118449"
+   },
+   "more": {
+    "name": "BGB section 357: refunds and return costs",
+    "url": "https://www.gesetze-im-internet.de/bgb/__357.html"
+   }
+  },
+  {
+   "id": "munich-dantebad",
+   "cat": "concept",
+   "label": "Munich",
+   "minutes": 1,
+   "title": "Dantebad: swim outdoors in 30-degree water, in December",
+   "dek": "Steam rising off a 50-metre pool under the night sky, open until 11 pm.",
+   "body": [
+    "Most of Munich's outdoor pools are shut until May. The [Dantebad](https://www.muenchen.de/freizeit/freibaeder/dantebad) in Neuhausen-Nymphenburg stays open all winter: its 50-metre stadium pool is kept at about 30 degrees, and the leisure pool next to it at about 34, with bubble loungers, a grotto and a current channel.",
+    "It opens at 7 am on Mondays, Wednesdays and Fridays and at 7:30 on other days, and closes at 11 pm, with last entry at 10:30. An October report put the standard ticket at [10 euros 50](https://secretmuenchen.com/eislaufen-im-dante-winter-warmfreibad-muenchen/) and the sauna, pool included, at 23 euros, so check the current price before you go. Monday is women's day in the sauna.",
+    "Take the U1 or U7 to Westfriedhof, exit C. On 24 and 31 December and 1 January special hours apply, which the operator SWM publishes separately. Bring flip-flops and a warm hat for the cold air between the changing room and the water."
+   ],
+   "key": "Try it: pick a frosty evening and swim after dark, when the steam shows best.",
+   "source": {
+    "name": "muenchen.de: Dantebad",
+    "url": "https://www.muenchen.de/freizeit/freibaeder/dantebad"
+   },
+   "more": {
+    "name": "Secret München: prices and transport",
+    "url": "https://secretmuenchen.com/eislaufen-im-dante-winter-warmfreibad-muenchen/"
+   }
+  },
+  {
+   "id": "skin-patches",
+   "cat": "concept",
+   "label": "Skin care",
+   "minutes": 1,
+   "title": "Pimple patches: good for popped spots, not for all acne",
+   "dek": "Hydrocolloid stickers soak up fluid and keep your fingers off. The evidence is small but encouraging.",
+   "body": [
+    "A hydrocolloid patch is a wound dressing cut into dots. Its inner layer absorbs fluid and turns into a gel that keeps the spot moist while it heals. It doesn't suck anything out of a closed pore. A quieter benefit may be that a covered spot is harder to pick, which could mean fewer marks, though that is less well studied.",
+    "The trials are few. [A 2006 pilot](https://pmc.ncbi.nlm.nih.gov/articles/PMC11856799/) with 20 people found less severe, less inflamed spots after three to seven days than with plain skin tape. A 2024 conference abstract with 41 people, [described by Dermatology Times](https://www.dermatologytimes.com/view/social-media-mythbusters-hydrocolloid-pimple-patches), saw popped spots improve from day one, and closed ones less and more slowly.",
+    "So use them on spots that are open or draining, on clean, dry skin, overnight for 8 to 12 hours. Expect little on blackheads or deep cysts. There isn't enough data to say that patches with added salicylic acid or other actives work better, and they may irritate more. Stop if the adhesive causes a rash. Patches treat single spots; widespread acne needs proper treatment, so see a doctor or dermatologist."
+   ],
+   "key": "Put a plain patch on an open spot overnight, and keep your regular acne treatment for everything else.",
+   "source": {
+    "name": "Dermatology Times: hydrocolloid patches",
+    "url": "https://www.dermatologytimes.com/view/social-media-mythbusters-hydrocolloid-pimple-patches"
+   },
+   "more": {
+    "name": "Review of hydrocolloids in dermatology, 2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11856799/"
+   }
+  },
+  {
+   "id": "net-cga",
+   "cat": "concept",
+   "label": "NET research",
+   "minutes": 1,
+   "title": "Chromogranin A: the NET marker a stomach pill can fool",
+   "dek": "Acid blockers such as omeprazole can push this blood test up several-fold with no tumour growth at all.",
+   "body": [
+    "Chromogranin A is a protein stored in the granules of neuroendocrine cells, and its blood level tends to follow tumour burden. European guidelines recommend it for follow-up. It's a poor screening test, though. Among [197 people referred to a Copenhagen centre](https://pmc.ncbi.nlm.nih.gov/articles/PMC7693015) with a suspected NET, 167 had a raised value, but only 19 of those had one. It also missed half of the localised tumours.",
+    "A common culprit is a proton pump inhibitor, or PPI. Less stomach acid means more of the hormone gastrin, which stimulates neuroendocrine cells in the stomach lining, and they release chromogranin A. In [a Dutch study of 196 patients](https://pmc.ncbi.nlm.nih.gov/articles/PMC3208502), 19 had an unexplained rise, and all 19 took PPIs. Two weeks after stopping or switching, the median in those without visible disease fell from 390 to 56 micrograms per litre.",
+    "The authors say two weeks off is usually enough. Switching to an H2 blocker, a different type of acid reducer, lowered the value about as well. Kidney or heart disease and chronic gastritis can raise it too. Never stop a PPI on your own: some people need it, and stopping can be dangerous with a gastrin-producing tumour. Ask your team, and have repeat tests done at the same lab."
+   ],
+   "key": "Before a chromogranin A test, tell your team about any acid blocker, and let them decide whether to pause it.",
+   "source": {
+    "name": "Korse et al. 2011: PPIs and chromogranin A",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3208502"
+   },
+   "more": {
+    "name": "Baekdal et al. 2020: diagnostic performance",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7693015"
+   }
+  },
+  {
+   "id": "quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Five quick questions",
+   "dek": "Check what stuck from today's stops.",
+   "quiz": [
+    {
+     "q": "A monitor has an AUROC of 0.90. With bell-shaped scores and 5% false alarms, roughly how many hidden tasks does it catch?",
+     "options": [
+      "About 90%",
+      "About 75%",
+      "About 57%"
+     ],
+     "a": 2,
+     "why": "AUROC averages over all alarm settings. At a strict 5% false-alarm rate, a 0.90 monitor catches only about 57%."
+    },
+    {
+     "q": "Why does hydrogen help superconductivity survive at higher temperatures?",
+     "options": [
+      "Its light atoms vibrate fast, which helps electron pairs hold together",
+      "It is strongly magnetic",
+      "It removes all electrons from the metal"
+     ],
+     "a": 0,
+     "why": "Pairs form through lattice vibrations. Swap in deuterium, twice as heavy, and lanthanum hydride's transition drops from 249 to 180 kelvin."
+    },
+    {
+     "q": "How do you say “I give it (the book) to her” in Spanish?",
+     "options": [
+      "Le lo doy",
+      "Se lo doy",
+      "Lo le doy"
+     ],
+     "a": 1,
+     "why": "Before lo, la, los or las, le and les become se, and the person always comes before the thing."
+    },
+    {
+     "q": "The fondue pot catches fire. What's the right first move?",
+     "options": [
+      "Throw a fire blanket over it",
+      "Pour a glass of water on it",
+      "Cover it with a lid and turn off the heat"
+     ],
+     "a": 2,
+     "why": "Water causes a fat explosion, and German accident insurers say fire blankets aren't suitable for cooking-oil fires. A lid cuts off the air."
+    },
+    {
+     "q": "Which medicine commonly causes a falsely high chromogranin A?",
+     "options": [
+      "Proton pump inhibitors such as omeprazole",
+      "Paracetamol",
+      "Antihistamines for hay fever"
+     ],
+     "a": 0,
+     "why": "Less stomach acid raises gastrin, which stimulates neuroendocrine cells in the stomach. Two weeks off usually brings the value down, but only stop if your doctor agrees."
+    }
+   ]
+  }
+ ]
+}
