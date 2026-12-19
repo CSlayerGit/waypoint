@@ -1,0 +1,454 @@
+{
+ "date": "2026-12-19",
+ "title": "Orphaned agent skills, blind robots, Alpine SOS",
+ "cards": [
+  {
+   "id": "news-rotsquatting",
+   "cat": "news",
+   "label": "AI security",
+   "minutes": 1,
+   "title": "AI agent skills point at names nobody owns",
+   "dek": "Researchers claimed some of the abandoned names. Agents downloaded the packages over 200,000 times in two days.",
+   "body": [
+    "A skill is a file that tells an AI agent how to do a job, often including what to install. On 15 December, Bloom Security reported that many skills name packages, repositories or images that no longer exist. Anyone can register such a name, and the agent will install whatever the new owner publishes. Bloom calls it [skill rotsquatting](https://labs.cloudsecurityalliance.org/research/csa-research-note-skill-rotsquatting-agent-supply-chain-2026/).",
+    "Its scan covered five marketplaces and about 1.09 million skills on GitHub. It found 10,185 skills with at least one dead reference, and 2,692 names that anybody could claim. Bloom took some of them and uploaded harmless, clearly marked placeholders. Those were pulled more than 200,000 times in the first 48 hours.",
+    "Be careful with that last number. Downloads include mirrors, scanners and build servers, and Bloom, which sells security products, hasn’t explained how it linked traffic to large companies. Its blog and its code repository also give different totals. No real attack of this kind has been reported so far."
+   ],
+   "key": "Try it: open one skill or agent instruction file you use, check that every package it names still exists, and pin exact versions.",
+   "source": {
+    "name": "Cloud Security Alliance research note",
+    "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-skill-rotsquatting-agent-supply-chain-2026/"
+   },
+   "more": {
+    "name": "Let’s Data Science",
+    "url": "https://letsdatascience.com/news/bloom-security-details-rotsquatting-risk-in-ai-agent-tooling-d79b4e14"
+   }
+  },
+  {
+   "id": "robot-pi1",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "Pi 1: a robot model measured in minutes of work",
+   "dek": "Physical Intelligence says its new model gets halfway through jobs that take a person seven minutes.",
+   "body": [
+    "How do you say how good a general robot is? Physical Intelligence, which released its model Pi 1, written π1, on 16 December, [borrows an idea from software agents](https://hol.org/blog/physical-intelligence-pi1). A skilled operator does each task by remote control on the same robot, and the time is noted. The model’s horizon is the task length at which its average progress falls to 50 percent.",
+    "By that measure, Pi 1 reaches just under seven minutes. The company’s previous model managed 39 seconds and the one before it 8 seconds. The test used more than 300 written instructions in scenes the robot hadn’t seen. The model writes a plan in words first, then moves, and keeps checking how far it has got.",
+    "Seven minutes is the halfway mark, not a promise that the job gets done. The company chose the scenes, wrote the prompts and scored the results itself. There are no public weights, and access is through a partner programme with a waiting list."
+   ],
+   "key": "When you read a robot’s time horizon, remember it marks the point of half success, not reliable success.",
+   "source": {
+    "name": "HOL: Physical Intelligence releases π1",
+    "url": "https://hol.org/blog/physical-intelligence-pi1"
+   },
+   "more": {
+    "name": "Physical Intelligence",
+    "url": "https://www.pi.website/"
+   }
+  },
+  {
+   "id": "robot-atlas",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "Atlas finishes 98% of parts jobs, at half speed",
+   "dek": "Boston Dynamics tested its humanoid on real factory orders. Accuracy is close. Pace isn’t.",
+   "body": [
+    "Car plants need parts laid out in the exact order the cars come down the line. In a week-long trial at Hyundai’s plant near Savannah, Georgia, [Atlas did that job end to end](https://www.humanoidsdaily.com/news/boston-dynamics-atlas-hmgma-end-to-end-sequencing-pilot): it took orders from the factory’s own system, picked trim pieces from supplier carts, scanned the barcodes and filled the right slots. It worked in a separate test cell, not on the live line.",
+    "Boston Dynamics says 98 percent of jobs were completed. A person had to help in 9.5 percent of cases, about once every 20 minutes, mostly by giving it a hint in plain language instead of steering it. The catch is speed. Atlas placed roughly 30 parts an hour and needs to be about twice as fast.",
+    "All figures come from the company, and [one write-up says](https://theterminal.space/hardware/atlas-hyundai-98-percent-30-parts-hour-pilot) the trial covered a single type of part in four variants. Boston Dynamics is aiming for a production-ready robot in 2027. Hyundai’s plan has Atlas doing this work from 2028."
+   ],
+   "key": "For factory robots, ask three things: how often it succeeds, how often it needs help, and how many parts an hour it moves.",
+   "source": {
+    "name": "Humanoids Daily",
+    "url": "https://www.humanoidsdaily.com/news/boston-dynamics-atlas-hmgma-end-to-end-sequencing-pilot"
+   }
+  },
+  {
+   "id": "oss-ardia",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "minutes": 1,
+   "title": "Ardia: an open browser with Arc’s sidebar",
+   "dek": "Tabs down the side, an ad blocker built in, and sync that goes through your own iCloud.",
+   "image": {
+    "src": "https://opengraph.githubassets.com/1/ardia-browser/ardia",
+    "alt": "GitHub social card for the ardia-browser/ardia repository, a free, open-source Chromium browser with a vertical sidebar",
+    "width": 1200,
+    "height": 630,
+    "credit": "ardia-browser/ardia",
+    "creditUrl": "https://github.com/ardia-browser/ardia"
+   },
+   "body": [
+    "[Ardia](https://github.com/ardia-browser/ardia/blob/main/README.md) is a free browser built on Chromium, the engine behind Chrome. It borrows the vertical sidebar that made Arc popular, includes the uBlock Origin ad blocker, and according to its makers strips out Google’s background connections. The project also advertises a command-line tool so your own AI agents can drive the browser. It was on GitHub’s trending list this week.",
+    "Sync is end-to-end encrypted and stored in your own iCloud Drive, so the project runs no server for it. On a Mac with Apple Silicon and macOS 14 or later, install it with `brew install ardia-browser/tap/ardia`. Linux packages exist too. [One review](https://macfolio.com/blog/ardia-browser-review) calls the Windows, Linux and iPhone versions early.",
+    "The app is distributed under the GPL 3.0 licence, while Ardia’s own code is Apache 2.0. Two cautions. Streaming sites with copy protection open in Apple’s WebKit engine instead. And a browser needs fast security updates, which is a lot to ask of a young project, so try it next to your main browser first.",
+    "Also trending: [openpilot](https://github.com/commaai/openpilot), comma.ai’s open-source driver assistance, which supports more than 300 car models."
+   ],
+   "key": "Try it: use Ardia for a week of reading, and keep banking and passwords in your usual browser.",
+   "source": {
+    "name": "ardia-browser/ardia README",
+    "url": "https://github.com/ardia-browser/ardia/blob/main/README.md"
+   },
+   "more": {
+    "name": "Macfolio review",
+    "url": "https://macfolio.com/blog/ardia-browser-review"
+   }
+  },
+  {
+   "id": "theory-partial",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "minutes": 1,
+   "title": "Acting blind: why copying an expert can fail",
+   "dek": "A humanoid finds a football without cameras. The way it was trained holds a lesson about hidden information.",
+   "body": [
+    "A paper [honoured at this month’s Humanoids conference](https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners) trains a robot to trap a ball, lift a suitcase and step onto a skateboard using [only its joint sensors and a motion sensor](https://arxiv.org/abs/2608.29487). It never sees the object. Theory calls this partial observability: the true state is hidden, so the best action depends on what you’ve sensed and done so far, not just on this instant.",
+    "One popular recipe is to train a teacher that sees everything, then have a blind student copy it. In simulation, that student trapped the ball only 31 percent of the time on average. A teacher that knows where the ball is walks straight to it. It never searches, so the student never learns to.",
+    "The better recipe keeps the robot itself blind but gives extra information to the critic, the part that scores actions during training and is thrown away afterwards. This is called [asymmetric actor-critic](https://arxiv.org/abs/1710.06542). Now feeling around with a foot pays off, because it leads to reward. Success rose to about 93 percent, with just a tenth of a second of memory.",
+    "The authors tested on a real humanoid too, but as demonstrations, without success rates."
+   ],
+   "key": "If the learner can’t see what the expert sees, copying the expert skips the most important skill: finding out.",
+   "source": {
+    "name": "Blind Dexterity (arXiv)",
+    "url": "https://arxiv.org/abs/2608.29487"
+   },
+   "more": {
+    "name": "Robohub: Humanoids 2026 awards",
+    "url": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners"
+   }
+  },
+  {
+   "id": "concept-rho",
+   "cat": "concept",
+   "label": "Concept",
+   "minutes": 1.5,
+   "title": "Why a 256-bit curve gives 128 bits of safety",
+   "dek": "An AI-written attack on elliptic curves made news this week. To judge it, you need one old trick: wait for a collision.",
+   "body": [
+    "Elliptic-curve keys protect web traffic and Bitcoin. The public key is a starting point added to itself a secret number of times, and finding that number means searching about 2 to the power 256 options. But nobody has to try them all. In a room of 23 people, two probably share a birthday, even though a year has 365 days. Coincidences show up after roughly the square root of the number of options.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-19/rho-walk.svg",
+      "kind": "diagram",
+      "alt": "Diagram of Pollard’s rho: a walk of grey dots starts at the lower left, climbs a tail and enters a loop, forming the Greek letter rho; the pink point where tail and loop meet is reached by two different routes, which reveals the secret key",
+      "width": 640,
+      "height": 360,
+      "caption": "The walk must revisit a point sooner or later. Arriving there by two routes gives away the key."
+     }
+    },
+    "Pollard’s rho method uses exactly that. It hops from point to point in a way that looks random but is fixed, and keeps track of how it got there. Once it lands on the same point by two routes, simple algebra gives the secret. That takes [about the square root of the group size](https://microsoft.com/en-us/research/wp-content/uploads/2014/01/644.pdf), so 2 to the power 128 steps. Still hopeless in practice, and that’s the design.",
+    "Now the news. Kaiyi Zhang’s paper, [mostly written by GPT-6.3 Astra](https://www.implicator.ai/tsinghua-mathematician-kaiyi-zhang-says-he-used-gpt-6-3/), claims a method whose cost grows more slowly as keys get longer. At 256 bits, he [roughly estimates 2 to the power 151 steps](https://thenextweb.com/news/gpt-6-3-astra-elliptic-curve-attack-kaiyi-zhang), about eight million times slower than rho. A critic reportedly puts the proven bound far higher still. The paper itself says no human has fully checked and understood it."
+   ],
+   "key": "Collisions arrive after about the square root of the possibilities, so a key needs twice as many bits as the safety you want.",
+   "source": {
+    "name": "Bos, Costello, Miele: a practical security analysis",
+    "url": "https://microsoft.com/en-us/research/wp-content/uploads/2014/01/644.pdf"
+   },
+   "more": {
+    "name": "Quantum Zeitgeist on the new preprint",
+    "url": "https://quantumzeitgeist.substack.com/p/ai-elliptic-curve-discrete-log-attack"
+   }
+  },
+  {
+   "id": "es-ya-todavia",
+   "cat": "language",
+   "label": "Spanish",
+   "minutes": 1,
+   "title": "Ya, ya no, todavía, todavía no: four tiny switches",
+   "dek": "Already, not any more, still, not yet. Two words and a no cover all of them.",
+   "body": [
+    "Think of a light switch. [Ya says it has flipped](https://learn.spanish.wlingua.com/ya-todavia-and-aun/): ya comí, I’ve already eaten. Todavía says it hasn’t: todavía estoy comiendo, I’m still eating. Adding no gives you the other two. Todavía no he comido, I haven’t eaten yet. Ya no como carne, I don’t eat meat any more.",
+    "The classic mix-up is between the last two. Todavía no fumo would mean you don’t smoke yet, as if you planned to start. Ya no fumo means you’ve quit. If you want any more, start with ya. If you want yet, start with todavía.",
+    "Two extras. Ya with the present often means now or right away, so ya voy is I’m coming. And [aún can replace todavía](https://learn.bowdoin.edu/spanish-grammar/newgr/ats/56.htm) in both uses, with a slightly more formal ring. Watch the accent: aún means still, while aun without it means even, as in aun así, even so."
+   ],
+   "key": "Try it: say one thing you already do, one you still do, one you don’t do yet and one you no longer do.",
+   "source": {
+    "name": "Wlingua: ya, todavía and aún",
+    "url": "https://learn.spanish.wlingua.com/ya-todavia-and-aun/"
+   },
+   "more": {
+    "name": "Bowdoin: Spanish grammar",
+    "url": "https://learn.bowdoin.edu/spanish-grammar/newgr/ats/56.htm"
+   }
+  },
+  {
+   "id": "mx-aguinaldo",
+   "cat": "language",
+   "label": "Spanish and Mexico",
+   "minutes": 1,
+   "title": "Aguinaldo: Mexico’s legal Christmas bonus is due",
+   "dek": "By law it must be paid before 20 December. That makes today the last day.",
+   "body": [
+    "In Mexico, a Christmas bonus isn’t a kindness from the boss. Article 87 of the federal labour law gives every employee an aguinaldo of [at least 15 days’ pay](https://www.cronista.com/mexico/finanzas-economia/aguinaldo-2026-la-fecha-limite-para-recibir-el-pago-cuantos-dias-corresponden-y-que-pueden-hacer-los-trabajadores-si-no-lo-cobran/), due before 20 December. If you’ve worked less than a year, or already left, you get a proportional share. Someone on 500 pesos a day who started on 1 July is [owed about 3,781 pesos](https://calcu.mx/aguinaldo-2026).",
+    "If it doesn’t arrive, workers have one year to claim it, and the public defender for workers, Profedet, advises them for free. Expect to hear ¿ya te cayó el aguinaldo?, literally has the bonus fallen to you yet. Caer is the everyday verb for money landing in your account.",
+    "The word is much older than the law. The Spanish academy’s historical dictionary first defines it as [a gift at Christmas or New Year](https://www.rae.es/tdhle/aguinaldo), and lists a Christmas song among its other meanings. It suggests a Latin origin, hoc in anno, in this year, but adds a question mark."
+   ],
+   "key": "Learn one line for today: ¿Ya te cayó el aguinaldo? Todavía no.",
+   "source": {
+    "name": "El Cronista México",
+    "url": "https://www.cronista.com/mexico/finanzas-economia/aguinaldo-2026-la-fecha-limite-para-recibir-el-pago-cuantos-dias-corresponden-y-que-pueden-hacer-los-trabajadores-si-no-lo-cobran/"
+   },
+   "more": {
+    "name": "RAE historical dictionary: aguinaldo",
+    "url": "https://www.rae.es/tdhle/aguinaldo"
+   }
+  },
+  {
+   "id": "field-distress",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Six signals a minute: the Alpine distress call",
+   "dek": "No phone reception and someone is hurt. A torch or a whistle still works, if you know the rhythm.",
+   "body": [
+    "First try 112. It works across the EU, and your phone can use any network it finds. Austria’s mountain rescue also answers on 140 and Switzerland’s on 1414. If there’s no reception, a group can [send two uninjured people](https://www.alpenverein.de/artikel/wie-funktioniert-das-notruf_29889ad0-4363-4b8f-b52e-a5d0fecd7168) to look for some while the rest stay with the casualty.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-19/distress-signal.svg",
+      "kind": "diagram",
+      "alt": "Timeline of the Alpine distress signal: six pink marks spread over the first minute, one every ten seconds, then an empty minute of pause, then six marks again; below it, three green marks in one minute show the reply",
+      "width": 640,
+      "height": 300,
+      "caption": "Call with six, pause a minute, repeat. Three a minute means you’ve been heard."
+     }
+    },
+    "If nobody gets through, use the [Alpine distress signal](https://www.alpenverein.de/artikel/notruf-und-rettung-in-den-alpen_3802c636-0bd1-4f83-a33a-e9b266bd51d8): six signals within one minute, so one every ten seconds. Wait one minute, then repeat. Anything visible or audible counts, such as a head torch, a whistle, shouting or a bright jacket. The answer is three signals a minute. Keep going until rescuers reach you.",
+    "When a helicopter comes, [make the yes sign](https://www.naturerlebnis.bayern.de/naturvertraeglich_unterwegs/ratgeber_freizeit_natur/doc/bergrettung.pdf): stand still with both arms raised in a Y. One arm up and one down means no, we don’t need help. Secure loose gear, keep your back to the wind, and don’t approach until the rotor has stopped or the crew waves you in."
+   ],
+   "key": "Pack a whistle and a head torch today, even for a short hike: the sun sets around 4:20 this week.",
+   "source": {
+    "name": "German Alpine Club: emergency calls in the Alps",
+    "url": "https://www.alpenverein.de/artikel/notruf-und-rettung-in-den-alpen_3802c636-0bd1-4f83-a33a-e9b266bd51d8"
+   },
+   "more": {
+    "name": "German Alpine Club: SOS EU ALP app",
+    "url": "https://www.alpenverein.de/artikel/notfall-app-sos-eu-alp_69098d79-169b-40df-8bca-daa419eeced6"
+   }
+  },
+  {
+   "id": "camp-snow-pitch",
+   "cat": "field",
+   "label": "Camping",
+   "minutes": 1,
+   "title": "Pitching on snow: stamp, wait, then build a wall",
+   "dek": "Soft snow melts and sags under you. Ten minutes of stomping buys a flat, firm bed.",
+   "body": [
+    "Fresh snow is mostly air. Lie on it and your warmth and weight carve a hollow you can’t smooth out later. So [pack the site down first](https://www.rei.com/learn/expert-advice/winter-camping.html), with snowshoes, skis or just boots, over an area larger than the tent so you can walk around it. Check for buried rocks, level it with a shovel, then give it time to harden while you make tea.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-19/snow-pitch.svg",
+      "kind": "diagram",
+      "alt": "Side view of a tent on a stamped snow platform: wind blows from the left against a snow wall as high as the tent, standing 1.2 to 1.8 metres away; a small trench is dug in front of the door on the right",
+      "width": 640,
+      "height": 320,
+      "caption": "Keep a gap between wall and tent, or drifting snow fills it."
+     }
+    },
+    "If it’s windy, build a wall. [Backpacker’s advice](https://www.backpacker.com/gear-item/winter-camping-tips-the-perfect-tent-pitch/?scope=anon) is to make it about 30 centimetres thick and as high as the tent, and to leave 1.2 to 1.8 metres between them. A small trench in front of the door lets you sit and pull your boots on.",
+    "In snowfall, get up and brush the tent off, and dig drifts away from the lower walls so air can move under the flysheet. Keep the vents open and don’t cook inside: [carbon monoxide can kill](https://services.thebmc.co.uk/winter-camping). Shovel gently near the fabric, stay well away from avalanche slopes, and camp only where it’s allowed."
+   ],
+   "key": "Stamp wider than the tent, let it set, and keep the lower edge and the vents clear all night.",
+   "source": {
+    "name": "REI: winter camping basics",
+    "url": "https://www.rei.com/learn/expert-advice/winter-camping.html"
+   },
+   "more": {
+    "name": "Backpacker: the perfect tent pitch",
+    "url": "https://www.backpacker.com/gear-item/winter-camping-tips-the-perfect-tent-pitch/?scope=anon"
+   }
+  },
+  {
+   "id": "useful-seizure",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1,
+   "title": "Seizure: cushion the head, time it, don’t hold on",
+   "dek": "It looks frightening and usually stops by itself within minutes. Your job is to prevent injuries and watch the clock.",
+   "body": [
+    "If someone falls and their body jerks, note the time. [Move hard objects away](https://epilepsysociety.org.uk/sites/default/files/2025-10/FirstAidNovember2025.pdf) and leave the person where they are, unless they’re in danger, for example on a road. Put something soft under the head and loosen anything tight around the neck.",
+    "Two old reflexes do harm. Don’t hold the person down. And put nothing in their mouth: they can’t swallow their tongue, but you can break teeth or lose a finger. No food or drink until they’re fully awake.",
+    "When the jerking stops, check that they’re breathing normally and roll them onto their side. If they aren’t, call 112 and start CPR. Stay and talk calmly, because people often wake up confused. [Call an ambulance](https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit) if it’s their first seizure or you don’t know, if it lasts more than five minutes, if another one follows before they recover, or if they’re injured or struggling to breathe. In Germany and the rest of the EU, that’s 112."
+   ],
+   "key": "Calm, cushion, clock, and then onto the side. A first aid course lets you practise the last step.",
+   "source": {
+    "name": "NHS: what to do if someone has a seizure",
+    "url": "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit"
+   },
+   "more": {
+    "name": "Epilepsy Society first aid (PDF)",
+    "url": "https://epilepsysociety.org.uk/sites/default/files/2025-10/FirstAidNovember2025.pdf"
+   }
+  },
+  {
+   "id": "money-minwage",
+   "cat": "useful",
+   "label": "Money",
+   "minutes": 1,
+   "title": "Minimum wage hits €14.60: check your Minijob",
+   "dek": "From 1 January the limit rises too. A fixed monthly sum that was fine in December can be illegal in January.",
+   "body": [
+    "The German minimum wage goes [from 13.90 to 14.60 euros an hour](https://sos-arbeitsrecht.de/2026/11/24/mindestlohn-2027/) on 1 January 2027. Because the Minijob limit is tied to it, that rises as well, from 603 to 633 euros a month. In both years it works out at about 43 hours a month, or ten hours a week.",
+    "The trap is a fixed monthly payment. Say you work 43 hours for a flat 603 euros. That’s 14.02 euros an hour, which is below the new minimum. Your employer has to raise the pay to about 628 euros or cut the hours to 41. Most student jobs are covered, but some internships, such as compulsory ones, are exempt.",
+    "These figures are fixed. The wider tax reform we covered on Wednesday isn’t: [as of 15 December](https://www.infranken.de/ratgeber/karriere-geld/steuerveraenderungen-2027-freibetraege-kindergeld-minijobs-handwerkerbonus-art-6412369) it was still going through parliament, including the higher allowance for work costs. So don’t plan with those numbers yet. This is general information, not tax or legal advice."
+   ],
+   "key": "Try it: divide your January pay by the hours you work. Below 14.60, talk to your employer.",
+   "source": {
+    "name": "SOS Arbeitsrecht: minimum wage 2027",
+    "url": "https://sos-arbeitsrecht.de/2026/11/24/mindestlohn-2027/"
+   },
+   "more": {
+    "name": "inFranken: tax changes 2027",
+    "url": "https://www.infranken.de/ratgeber/karriere-geld/steuerveraenderungen-2027-freibetraege-kindergeld-minijobs-handwerkerbonus-art-6412369"
+   }
+  },
+  {
+   "id": "law-licence",
+   "cat": "concept",
+   "label": "German law",
+   "minutes": 1,
+   "title": "Driving licence from 2002–2004? Swap it by 19 January",
+   "dek": "The next group of old card licences expires in a month. The fine is small, but holiday trouble isn’t.",
+   "body": [
+    "Germany is replacing old licences in stages. Next up are [cards issued in 2002, 2003 or 2004](https://www.adac.de/verkehr/rund-um-den-fuehrerschein/aktuelles/fristen-fuehrerschein-umtausch), which must be exchanged by 19 January 2027. What counts is the issue date in field 4a on the front, not the day you passed your test. Cards from 1999 to 2001 were due last January, and those from 2005 to 2007 follow in January 2028. Anyone born before 1953 has until 2033.",
+    "You need your ID card or passport, a biometric photo and the old licence. It costs about 25 euros plus the photo, with no test and no medical check for cars and motorbikes. [Waiting times vary a lot](https://presse.adac.de/regionalclubs/suedbayern/fuehrerscheinumtausch-2027.html) from one office to the next, so book now.",
+    "If you miss the date, you may still drive a car or motorbike, because only the card expires, not your right to drive. A police check can cost you a 10-euro fine, though, and you may run into problems abroad, above all when renting a car. The new card is valid for 15 years. This is general information, not legal advice."
+   ],
+   "key": "Try it: look at field 4a on your licence, then ask your parents to check theirs.",
+   "source": {
+    "name": "ADAC: licence exchange deadlines",
+    "url": "https://www.adac.de/verkehr/rund-um-den-fuehrerschein/aktuelles/fristen-fuehrerschein-umtausch"
+   },
+   "more": {
+    "name": "ADAC Südbayern",
+    "url": "https://presse.adac.de/regionalclubs/suedbayern/fuehrerscheinumtausch-2027.html"
+   }
+  },
+  {
+   "id": "munich-sledding",
+   "cat": "concept",
+   "label": "Munich",
+   "minutes": 1,
+   "title": "Sledding in Munich: which hill for which day",
+   "dek": "No car, no lift, no ticket. Once there’s enough snow, the city has slopes for toddlers and for daredevils.",
+   "body": [
+    "For a proper run, go to the [Luitpoldpark](https://www.muenchen.de/freizeit/rodeln-schlittenfahren). Its hill drops nearly 30 metres, is among the steepest in town, and faces north, so the snow lasts longer. The west side is gentler. The Ostpark hill is the opposite: sunny, but quick to melt and then to ice over, which makes it fast.",
+    "The Olympiaberg has everything from mild to steep, but leave its flanks to experienced riders, because some runs end at a road or in the lake. In the Englischer Garten, the short drops below the Monopteros are steep at the top and easy for small children further down. From the centre, the Maximiliansanlagen are a few minutes’ walk from the Max-Weber-Platz and Lehel U-Bahn stations.",
+    "For space, try the [Aubinger Lohe](https://stadt.muenchen.de/infos/wintersport-strecken-anlagen.html) in the west, about 25 metres high. You sled at your own risk everywhere. The city pads some trees with straw bales, so look for them before the first run, and stay off frozen lakes."
+   ],
+   "key": "North-facing Luitpoldpark keeps its snow longest, so start there after a thaw.",
+   "source": {
+    "name": "muenchen.de: sledding hills",
+    "url": "https://www.muenchen.de/freizeit/rodeln-schlittenfahren"
+   },
+   "more": {
+    "name": "City of Munich: winter sports",
+    "url": "https://stadt.muenchen.de/infos/wintersport-strecken-anlagen.html"
+   }
+  },
+  {
+   "id": "skin-malassezia",
+   "cat": "concept",
+   "label": "Skin care",
+   "minutes": 1,
+   "title": "Itchy, identical bumps? It may not be acne",
+   "dek": "A yeast can inflame hair follicles and look just like acne, and acne antibiotics can make it worse.",
+   "body": [
+    "[Malassezia folliculitis](https://dermnetnz.org/topics/malassezia-folliculitis), often called fungal acne, isn’t acne at all. Malassezia yeasts live on everyone’s skin. When they overgrow inside hair follicles, they cause crops of small bumps on the upper back, chest, shoulders, forehead or hairline.",
+    "Three clues point to it. The bumps all look alike, while acne is a mix of sizes. There are no blackheads or whiteheads. And it itches. Heat, sweat, oily skin, greasy creams, steroids and antibiotics all favour the yeast. That last one matters, since someone treated for acne with antibiotics may get more bumps, not fewer.",
+    "A doctor can often tell by looking, or by [checking a skin scraping](https://my.clevelandclinic.org/health/diseases/22833-pityrosporum-folliculitis) under a microscope. Treatment is antifungal, for example ketoconazole or selenium sulphide on the skin, or tablets for stubborn cases. It usually clears within weeks but often comes back. You can have both conditions at once, so get it checked, and don’t stop prescribed medicine on your own."
+   ],
+   "key": "Same size, itchy and no blackheads: ask a dermatologist about yeast before trying another acne product.",
+   "source": {
+    "name": "DermNet: Malassezia folliculitis",
+    "url": "https://dermnetnz.org/topics/malassezia-folliculitis"
+   },
+   "more": {
+    "name": "Cleveland Clinic",
+    "url": "https://my.clevelandclinic.org/health/diseases/22833-pityrosporum-folliculitis"
+   }
+  },
+  {
+   "id": "net-men1",
+   "cat": "concept",
+   "label": "NET basics",
+   "minutes": 1,
+   "title": "When a pancreatic NET runs in the family: MEN1",
+   "dek": "About one in ten pancreatic NETs comes from an inherited syndrome, and finding it helps the whole family.",
+   "body": [
+    "Most pancreatic neuroendocrine tumours happen by chance. [Around 10 percent](https://pmc.ncbi.nlm.nih.gov/articles/PMC7340802) are part of an inherited syndrome, most often multiple endocrine neoplasia type 1, or MEN1. One gene that normally restrains cell growth is faulty, and each child of a carrier has a 50 percent chance of inheriting it.",
+    "The clue is often elsewhere in the body. Over 90 percent of people with MEN1 develop overactive parathyroid glands by age 60, which raises blood calcium and can cause kidney stones. Up to 70 percent get tumours in the pancreas or gut, and 30 to 40 percent in the pituitary gland. Two of these three, or one plus a close relative with MEN1, is enough for a diagnosis.",
+    "Doctors refer people with such signs for genetic counselling before any test. Relatives who don’t carry the variant can stop screening, while carriers get regular checks. Experts [still debate how early to start](https://pmc.ncbi.nlm.nih.gov/articles/PMC8783614) in healthy children. This is background, not medical advice, and only a specialist can say whether testing makes sense for you."
+   ],
+   "key": "Useful question for an appointment: was my blood calcium checked, and should I see a genetic counsellor?",
+   "source": {
+    "name": "Geurts 2020: inherited syndromes and PNETs",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7340802"
+   },
+   "more": {
+    "name": "Newey & Newell-Price 2022: MEN1 surveillance",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783614"
+   }
+  },
+  {
+   "id": "quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Five quick questions",
+   "dek": "Answer from memory first, then check.",
+   "quiz": [
+    {
+     "q": "Why can an abandoned package name in an AI agent’s skill be dangerous?",
+     "options": [
+      "It slows the agent down",
+      "Anyone can register it, and the agent installs what they publish",
+      "It uses up the agent’s memory"
+     ],
+     "a": 1,
+     "why": "The skill still names it, so whoever claims the name decides what gets installed."
+    },
+    {
+     "q": "Roughly how many steps does Pollard’s rho need against a 256-bit curve?",
+     "options": [
+      "2 to the power 256",
+      "2 to the power 151",
+      "2 to the power 128"
+     ],
+     "a": 2,
+     "why": "Collisions appear after about the square root of the possibilities, which halves the bits."
+    },
+    {
+     "q": "How do you say “I don’t smoke any more”?",
+     "options": [
+      "Ya no fumo",
+      "Todavía no fumo",
+      "Aún fumo"
+     ],
+     "a": 0,
+     "why": "Ya no means no longer. Todavía no fumo would mean you don’t smoke yet."
+    },
+    {
+     "q": "You send the Alpine distress signal. What does the answer look like?",
+     "options": [
+      "Six signals a minute",
+      "One long signal",
+      "Three signals a minute"
+     ],
+     "a": 2,
+     "why": "Six a minute calls for help, and three a minute means it was received."
+    },
+    {
+     "q": "Someone is having a seizure. What should you not do?",
+     "options": [
+      "Hold them down",
+      "Cushion their head",
+      "Note the time"
+     ],
+     "a": 0,
+     "why": "Holding someone down can injure them. Protect the head, time it, and roll them onto their side afterwards."
+    }
+   ]
+  }
+ ]
+}

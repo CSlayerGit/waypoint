@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-19",
+  "title": "Orphaned agent skills, blind robots, Alpine SOS",
+  "file": "feed/2026-12-19.json",
+  "lessons": [
+   "Partial observability and asymmetric actor-critic",
+   "Pollard's rho (birthday paradox, square-root security)",
+   "Ya / ya no / todavía / todavía no",
+   "Aguinaldo (LFT art. 87)",
+   "Alpine distress signal",
+   "Pitching a tent on snow (platform, wind wall)",
+   "Seizure first aid",
+   "Minimum wage and Minijob limit 2027",
+   "Driving licence exchange deadlines",
+   "Malassezia folliculitis",
+   "MEN1 and hereditary pNETs"
+  ],
+  "audio": true
+ },
+ {
   "date": "2026-12-18",
   "title": "States sue AI labs, icy superconductors, north by stars",
   "file": "feed/2026-12-18.json",
