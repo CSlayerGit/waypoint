@@ -1,0 +1,439 @@
+{
+ "date": "2026-12-20",
+ "title": "Unwatched AI agents, the longest night, shops shut",
+ "cards": [
+  {
+   "id": "news-oversight",
+   "cat": "news",
+   "label": "AI news",
+   "minutes": 1,
+   "title": "OpenAI's researchers often miss what their agents did",
+   "dek": "The company quizzed its own staff about choices their coding agents had made. On the big ones, they got about half right.",
+   "body": [
+    "AI agents now make many small research decisions, such as which loss function to use. On 18 December, OpenAI published a study of [how well its own researchers keep track](https://mediarelease.co/us/mr03994-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-res-18122026.html). In a sample of its logs, agents made 16 times more of these choices in November than in April, while overall traffic grew 8 times.",
+    "Then came a quiz: which of these three things did your agent do? Ninety-four researchers got 540 questions and said they weren't sure on 43 percent. When they did answer, 45 percent were right, and guessing would give 33. For the decisions they rated most important, it was 51 percent. How confident people felt said nothing about how well they scored.",
+    "Agents also left things out. They mentioned just under half of their notable decisions in the final report, and one silently dropped all the images and other non-text data from a training set. The study has limits: it is OpenAI studying OpenAI, the quiz came after the fact, and [no data was released](https://letsdatascience.com/news/openai-measures-how-well-researchers-oversee-codex-research-aa23583f)."
+   ],
+   "key": "Try it: end every agent task by asking for a list of the decisions it made that you didn't ask for.",
+   "source": {
+    "name": "OpenAI's release text, via MediaRelease",
+    "url": "https://mediarelease.co/us/mr03994-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-res-18122026.html"
+   },
+   "more": {
+    "name": "Let's Data Science",
+    "url": "https://letsdatascience.com/news/openai-measures-how-well-researchers-oversee-codex-research-aa23583f"
+   }
+  },
+  {
+   "id": "robot-workspace-memory",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "A robot that remembers which drawer was open",
+   "dek": "Most robot models act on what the camera sees right now. A small memory model fixes that without slowing the arm down.",
+   "body": [
+    "Put a cube back in the drawer it came from. Easy for you, hard for a robot that only looks at the current picture, because nothing in view says which drawer it was. Feeding in the whole video is slow, and asking a large AI model at every step is slower.",
+    "Researchers at MIT and Carnegie Mellon [moved the big models into training](https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201). There, two vision-language models watch recordings and mark what was worth remembering. A small network, called a Workspace Model, learns to squeeze the past into a compact summary that keeps those details. On the robot, only the small network runs.",
+    "The team reports about 92 percent success on cube tasks, in simulation and on a real arm. That is roughly 25 points better than the next best method, which searched for key frames. These are the authors' own tests on simple objects. Long histories still cost a lot of computing, and they want to fix that next."
+   ],
+   "key": "Good memory is less about storing everything and more about learning what will matter later.",
+   "source": {
+    "name": "MIT News",
+    "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
+   },
+   "more": {
+    "name": "Interesting Engineering",
+    "url": "https://interestingengineering.com/ai-robotics/mits-robot-memory-model"
+   }
+  },
+  {
+   "id": "robot-china-id",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "China gives robots an ID number and a rulebook",
+   "dek": "Two announcements in two days: a 20-character code for each machine, and a plan for 100 humanoid standards.",
+   "body": [
+    "From 1 February 2027, a Chinese national standard defines [a 20-character code for robots](https://www.martincid.com/technology-sv/china-robot-id-code-20-character-samr-standard/), reported this week. Five characters name the maker, seven describe the product, six identify the single unit, and two are for extension and error checking. The code sits on a chip inside the robot and is printed on the body. If a machine fails, you can trace who built it and when.",
+    "It isn't compulsory yet. The standard is [a recommended one](https://pasqualepillitteri.it/en/news/44068/china-robot-digital-id-20-character-code), and a separate proposal from the industry ministry would make registration mandatory. No date has been set for that.",
+    "On 18 December, the same ministry and eight other departments also published [a plan for humanoid robots](https://english.www.gov.cn/news/202612/18/content_WS6b252929c6d00ca5f9a0f0af.html): at least 100 key standards by 2028, covering parts, computing, whole robots, safety and ethics. The ministry says China built more than 40,000 humanoids in the first half of 2026 and expects over 100,000 for the year. Those are government figures, with no method given."
+   ],
+   "key": "Standards are dull but powerful: whoever writes them often decides what everyone else has to build.",
+   "source": {
+    "name": "Xinhua via gov.cn",
+    "url": "https://english.www.gov.cn/news/202612/18/content_WS6b252929c6d00ca5f9a0f0af.html"
+   },
+   "more": {
+    "name": "Martin Cid Magazine",
+    "url": "https://www.martincid.com/technology-sv/china-robot-id-code-20-character-samr-standard/"
+   }
+  },
+  {
+   "id": "oss-anarlog",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "minutes": 1,
+   "title": "Anarlog: meeting notes without a bot in the call",
+   "dek": "It records your computer's own audio, writes the summary, and can keep everything on your machine.",
+   "image": {
+    "src": "https://opengraph.githubassets.com/1/fastrepl/anarlog",
+    "alt": "GitHub social card for the fastrepl/anarlog repository, an open-source, local-first AI notepad for private meetings",
+    "width": 1200,
+    "height": 630,
+    "credit": "fastrepl/anarlog",
+    "creditUrl": "https://github.com/fastrepl/anarlog"
+   },
+   "body": [
+    "Many AI note-takers join your call as an extra participant. [Anarlog](https://github.com/fastrepl/anarlog/blob/main/README.md), once called Hyprnote, listens to the sound on your own device instead. You type rough notes, and it turns them and the transcript into a clean summary. Notes live in a local database, recordings are normal files, and you can export to Markdown. It was trending on GitHub yesterday with about 11,000 stars.",
+    "You choose how private it gets. Supported Macs can transcribe on the device, and summaries can come from a local model through Ollama or LM Studio, from your own API key, or from a paid cloud. There are versions for macOS, Windows and Linux on its [download page](https://anarlog.so/download). The app is under the MIT licence, while a separate enterprise folder is commercial.",
+    "Check one setting first. The project's README says syncing is off by default, but [one review](https://theterminal.space/software/anarlog-local-first-meeting-notepad-what-leaves-device) says it is on in the paid plan. And ask before you record: in Germany, secretly recording a private conversation is [a criminal offence](https://www.gesetze-im-internet.de/stgb/__201.html).",
+    "Also trending: Argus, a Windows task manager written in Rust, high on [this week's list](https://gitstock.org/trending/weekly/2026-12-19)."
+   ],
+   "key": "Try it: record yourself explaining a lecture topic for five minutes, and see what the summary missed.",
+   "source": {
+    "name": "fastrepl/anarlog README",
+    "url": "https://github.com/fastrepl/anarlog/blob/main/README.md"
+   },
+   "more": {
+    "name": "The Terminal: what leaves your machine",
+    "url": "https://theterminal.space/software/anarlog-local-first-meeting-notepad-what-leaves-device"
+   }
+  },
+  {
+   "id": "theory-debate",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "minutes": 1,
+   "title": "Debate: letting two AIs check each other for you",
+   "dek": "If you can't follow everything an agent did, maybe you can judge an argument about it.",
+   "body": [
+    "Today's first story shows the problem: people lose track of work that machines do for them. One idea from 2018 is [debate](https://www.arxiv.org/abs/1805.00899). Two AIs argue opposite sides, and a human picks the winner. The hope is that spotting a lie is easier than finding the truth, because the opponent points straight at it.",
+    "Theory gives this some weight. A judge with limited time, checking a single answer, can handle only problems that have a short proof. With two perfect debaters, the same judge can settle a much larger class, including questions like who wins a board game under perfect play. Each move in the debate narrows the dispute until only one small claim is left to check.",
+    "Practice is more mixed. In a 2024 study, judges were right [77 percent of the time with debate](https://arxiv.org/pdf/2409.16636), against 68 percent when one AI argued a single side. But [a Google DeepMind study](https://arxiv.org/html/2407.04622v1) found little or no gain over simply letting the judge answer, unless the debaters knew something the judge didn't. The perfect play in the theorem is also a big assumption."
+   ],
+   "key": "Try it: ask a second model to find the weakest point in the first one's answer, then check only that point.",
+   "source": {
+    "name": "Irving, Christiano, Amodei: AI safety via debate",
+    "url": "https://www.arxiv.org/abs/1805.00899"
+   },
+   "more": {
+    "name": "Kenton et al. 2024",
+    "url": "https://arxiv.org/html/2407.04622v1"
+   }
+  },
+  {
+   "id": "concept-solstice",
+   "cat": "concept",
+   "label": "Concept",
+   "minutes": 1.5,
+   "title": "Tomorrow is the shortest day, but not the darkest evening",
+   "dek": "Sunsets have been getting later since 11 December. Mornings keep getting darker until New Year.",
+   "body": [
+    "The winter solstice falls tomorrow, 21 December, at about 9:50 in the evening. Munich gets 8 hours and 21 minutes of daylight. You'd expect the earliest sunset and the latest sunrise on that day too, but neither happens then.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-20/solstice-sunset.svg",
+      "kind": "diagram",
+      "alt": "Two line charts for Munich from 1 December to mid-January: sunset is earliest on 11 December at 16:20 and then climbs, sunrise is latest on 1 January at 8:04; a dashed green line marks the shortest day, 21 December, which lies between them",
+      "width": 640,
+      "height": 400,
+      "caption": "The shortest day sits between the earliest sunset and the latest sunrise. Times calculated for Munich."
+     }
+    },
+    "The reason is that clocks and the Sun disagree. A clock day is always 24 hours. A solar day, from one noon to the next, [varies by up to half a minute](https://aa.usno.navy.mil/faq/rs_solstices). Around now it runs long, so the Sun's midday slips later every day, and it drags both sunrise and sunset with it.",
+    "Two things cause the long days. Earth is near its closest point to the Sun and moves fastest, so it has to turn a little further to face the Sun again. The tilt of the axis adds to that. Near the solstice, the day length barely changes, so this small drift wins. [The gap shrinks](https://www.timeanddate.com/astronomy/earliest-sunset.html) the further you live from the equator."
+   ],
+   "key": "The evenings are already getting lighter. The mornings need until January.",
+   "source": {
+    "name": "US Naval Observatory: sunrise and sunset near the solstices",
+    "url": "https://aa.usno.navy.mil/faq/rs_solstices"
+   },
+   "more": {
+    "name": "timeanddate.com",
+    "url": "https://www.timeanddate.com/astronomy/earliest-sunset.html"
+   }
+  },
+  {
+   "id": "es-saber-conocer",
+   "cat": "language",
+   "label": "Spanish",
+   "minutes": 1,
+   "title": "Saber or conocer? Knowing a fact, knowing a face",
+   "dek": "English has one verb for both. Spanish makes you choose, and in the past tense the meaning shifts again.",
+   "body": [
+    "Use [saber for information and skills](https://www.spanishdict.com/guide/saber-vs-conocer): things you could write down or have learned to do. Sé dónde vive, I know where she lives. With an infinitive it means can, in the sense of know how to: sé nadar, I can swim.",
+    "Use conocer for familiarity with people, places and things you've experienced. Conozco Oaxaca means you've been there. With people, add the personal a: conozco a Marta. If you can finish the sentence with that, where or how to, it's saber. If you could say I'm familiar with, it's conocer.",
+    "In the preterite, both usually describe the moment the knowing began. Supe la verdad is I found out the truth. Conocí a Marta en Múnich is I met Marta in Munich. For the state of already knowing, use the imperfect: ya lo sabía, I already knew. One handy phrase to finish: [que yo sepa](https://www.spanishdict.com/guide/saber-vs-conocer), as far as I know."
+   ],
+   "key": "Try it: say one place you know, one person you know and one thing you know how to do.",
+   "source": {
+    "name": "SpanishDict: saber vs conocer",
+    "url": "https://www.spanishdict.com/guide/saber-vs-conocer"
+   },
+   "more": {
+    "name": "Lumen Learning: Spanish 1",
+    "url": "https://courses.lumenlearning.com/wm-spanish1/chapter/saber-vs-conocer/"
+   }
+  },
+  {
+   "id": "mx-romeritos",
+   "cat": "language",
+   "label": "Spanish and Mexico",
+   "minutes": 1,
+   "title": "Romeritos: the wild green on Mexico's Christmas table",
+   "dek": "It looks like rosemary, grows in salty soil and swims in mole. The dish is older than Christmas in Mexico.",
+   "body": [
+    "On Nochebuena, many Mexican tables have a dark stew full of thin green sprigs. These are [romeritos](https://www.eluniversal.com.mx/cultura/la-historia-detras-de-los-romeritos-que-comemos-en-navidad-y-ano-nuevo/), named after romero, rosemary, only because they look alike. The plant is a relative of spinach that grows in salty, marshy ground. Cooks boil it first, then stir it into mole with potatoes, nopales and little shrimp cakes, the tortitas de camarón.",
+    "People ate the plant before the Spanish arrived, and the shrimp cakes seem to descend from a version made with ahuautles, the eggs of a water insect. Christmas Eve used to be a day without meat in the Catholic calendar, and a filling green stew with seafood fitted perfectly.",
+    "Its usual neighbour is [bacalao a la vizcaína](https://mexiconewsdaily.com/mexico-living/mexicos-christmas-dishes), dried salt cod soaked for days, then cooked with tomatoes, olives, capers and pickled chillies. One dish is mostly indigenous and the other mostly Spanish, and they share the same plate. At the table, ¿me pasas los romeritos, por favor? gets you a second helping."
+   ],
+   "key": "Word to keep: quelite, the Mexican name for edible wild greens like romeritos.",
+   "source": {
+    "name": "El Universal: history of romeritos",
+    "url": "https://www.eluniversal.com.mx/cultura/la-historia-detras-de-los-romeritos-que-comemos-en-navidad-y-ano-nuevo/"
+   },
+   "more": {
+    "name": "Mexico News Daily",
+    "url": "https://mexiconewsdaily.com/mexico-living/mexicos-christmas-dishes"
+   }
+  },
+  {
+   "id": "field-aiming-off",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Lost in fog? Aim to miss on purpose",
+   "dek": "Walk straight at a bridge and you may not find it. Walk deliberately to its left and you will.",
+   "body": [
+    "Nobody walks a perfect compass line, least of all in fog or snow. If you aim straight at a bridge and reach the stream without seeing it, you don't know whether to turn left or right. [Aiming off](https://thebmc.co.uk/en/navigation-a-few-navigation-techniques) fixes that. Pick a bearing clearly to one side. When you hit the stream, you know which way to turn.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-20/aiming-off.svg",
+      "kind": "diagram",
+      "alt": "Map sketch of aiming off: a dashed line goes straight from you to a bridge over a stream; a pink arrow aims to the left of the bridge, reaches the stream and then turns right along it to the bridge",
+      "width": 640,
+      "height": 340,
+      "caption": "A deliberate error in a known direction beats an accidental one in an unknown direction."
+     }
+    },
+    "It works with any long feature that crosses your way, such as a path, a wall or a forest edge. Before you set off, also choose something you can't miss beyond your target, like a road or a clear change in slope. If you reach it, you've gone too far.",
+    "In a real whiteout, [keep the legs short](https://www.thebmc.co.uk/en/hill-skills-how-to-survive-a-whiteout) and count your steps. In deep snow, you may need two or three times as many for the same distance. Never plan a leg where overshooting leads to a cliff or a cornice. If that's all there is, turn back early."
+   ],
+   "key": "Try it: on your next clear walk, find a footbridge with map and compass by aiming off.",
+   "source": {
+    "name": "BMC: navigation techniques",
+    "url": "https://thebmc.co.uk/en/navigation-a-few-navigation-techniques"
+   },
+   "more": {
+    "name": "BMC: surviving a whiteout",
+    "url": "https://www.thebmc.co.uk/en/hill-skills-how-to-survive-a-whiteout"
+   }
+  },
+  {
+   "id": "camp-pot-cozy",
+   "cat": "field",
+   "label": "Camping",
+   "minutes": 1,
+   "title": "A pot cosy cooks dinner with the stove off",
+   "dek": "Boil, stir, wrap, wait. A few grams of bubble foil save gas and keep your food hot while you eat.",
+   "body": [
+    "Noodles, couscous and dried meals don't need a flame for ten minutes. They need hot water and time. Outdoors in the cold, though, a thin metal pot loses its heat fast. A [pot cosy](https://www.freshoffthegrid.com/backpacking-pot-cozy) is a fitted sleeve and lid made of foil-covered bubble wrap. Bring the meal to the boil, turn off the gas, put the pot in and let it finish by itself.",
+    "How much does it help? One reader of that guide measured it at home. After 25 minutes, water in a bare cup had dropped from 99 to 54 degrees. In a sleeve with a lid, it was still at 79. That's a single informal test, but the direction is clear.",
+    "To make one, wrap the foil around the pot with a little slack, tape the seam, add a round base and a lid that overlaps the side. A cheap car sunshade works too, and the result weighs about 30 grams. Never put the cosy on the stove or near the flame, because it melts. And cook outside: a burning stove in a closed tent can poison you with carbon monoxide."
+   ],
+   "key": "Try it: test your cosy at home with couscous before you trust it on a cold night.",
+   "source": {
+    "name": "Fresh Off the Grid: DIY pot cosy",
+    "url": "https://www.freshoffthegrid.com/backpacking-pot-cozy"
+   }
+  },
+  {
+   "id": "useful-radiator",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1,
+   "title": "Gurgling radiator? Let the air out in five minutes",
+   "dek": "Cold at the top and warm at the bottom means trapped air. You need a small square key, a cup and a cloth.",
+   "body": [
+    "Air collects at the top of a radiator and keeps hot water out. If you rent, tell your landlord or caretaker first, because bleeding also lets out some water and [lowers the pressure for the whole house](https://www.stuttgarter-zeitung.de/wissen/heizung-entlueften-in-der-mietwohnung-darauf-muessen-sie-achten-79563290.html). It works best with the circulation pump off, but don't switch off a shared system yourself.",
+    "Turn the thermostat fully open. If the pump is off, [wait about an hour](https://www.dortmund.de/dortmund/projekte/rathaus/verwaltung/umweltamt/downloads/klimaschutz/2026-03-18_anleitung_heizungsentlueftung.pdf) so the air can rise. Find the small valve at the end opposite the thermostat and hold the cup under it. Open it slowly anticlockwise, half a turn at most. It hisses. As soon as water flows without bubbles, close it gently. Be careful, because the water can be very hot. Don't force a stuck valve.",
+    "In a house with its own boiler, start on the lowest floor with the radiator nearest the boiler. Afterwards, check that the pressure gauge is still in the green range. In a block of flats, leave refilling to the caretaker. If the air keeps coming back, something is wrong with the system, and fixing that is the landlord's job."
+   ],
+   "key": "Hiss, then water, then close. If the gurgling returns within weeks, report it instead of bleeding again.",
+   "source": {
+    "name": "City of Dortmund: bleeding guide",
+    "url": "https://www.dortmund.de/dortmund/projekte/rathaus/verwaltung/umweltamt/downloads/klimaschutz/2026-03-18_anleitung_heizungsentlueftung.pdf"
+   },
+   "more": {
+    "name": "Stuttgarter Zeitung: advice for tenants",
+    "url": "https://www.stuttgarter-zeitung.de/wissen/heizung-entlueften-in-der-mietwohnung-darauf-muessen-sie-achten-79563290.html"
+   }
+  },
+  {
+   "id": "money-dticket",
+   "cat": "useful",
+   "label": "Money",
+   "minutes": 1,
+   "title": "Deutschlandticket: €66.80 from January, or €46.80",
+   "dek": "Bought it from Deutsche Bahn? Check today that your subscription hasn't been cancelled.",
+   "body": [
+    "The Deutschlandticket rises from 63 to [66.80 euros a month](https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html) on 1 January. For the first time, a formula based on wages and energy costs sets the price instead of a political deal, so expect it to move again.",
+    "There's a trap for older subscriptions from Deutsche Bahn. If you didn't agree to the new terms by 30 November, [the ticket ends on 31 December](https://www.bahn.de/angebot/regio/deutschland-ticket). You can reactivate it in the DB Navigator app or the online portal, but only until that day. Riding without a valid ticket costs at least 60 euros. Other sellers have their own rules, so check yours.",
+    "Students, trainees and people in a voluntary service year can do better. Bavaria's [Ermäßigungsticket](https://www.mvg.de/abos-tickets/abos/ermaessigungsticket.html) covers the same trains and buses for 46.80 euros, 240 euros less per year. At MVG you order it only in the online portal, with proof no older than two months, and a student card doesn't count. Existing customers there don't have to agree to the new price."
+   ],
+   "key": "Try it: open your ticket app now and look for the word Kündigung next to your subscription.",
+   "source": {
+    "name": "Deutsche Bahn: Deutschlandticket",
+    "url": "https://www.bahn.de/angebot/regio/deutschland-ticket"
+   },
+   "more": {
+    "name": "MVG: Ermäßigungsticket",
+    "url": "https://www.mvg.de/abos-tickets/abos/ermaessigungsticket.html"
+   }
+  },
+  {
+   "id": "law-shops-closed",
+   "cat": "concept",
+   "label": "Bavarian law",
+   "minutes": 1,
+   "title": "Shops shut for three days: plan food by Thursday, 2 pm",
+   "dek": "Christmas Day, Boxing Day and a Sunday fall in a row. Bavaria's shop law leaves few exceptions.",
+   "body": [
+    "On Thursday, 24 December, shops in Bavaria [must close at 2 pm](https://www.infranken.de/ratgeber/verbraucher/supermarkt-oeffnungszeiten-an-heiligabend-und-silvester-2026-in-bayern-art-6416673), and some will shut earlier. Friday and Saturday are public holidays, and then comes Sunday. Normal supermarkets open again on Monday, 28 December. That's more than three and a half days without a regular shop.",
+    "The rules come from [Bavaria's own shop closing act](https://einzelhandel.org/bundeslaender/bayern/), in force since August 2025. On ordinary days, shops may open from 6 am to 8 pm, one of the stricter limits in Germany. New Year's Eve has no special closing time in the law, though many chains stop between 4 and 5 pm. New Year's Day and Wednesday, 6 January are holidays again.",
+    "If you run out, bakeries may open for three hours on the 25th and the 27th, but not on the 26th. Shops in stations and airports can sell travel supplies. Small stores without staff, up to 150 square metres, may also open, depending on the town. For medicine, look up the nearest [emergency pharmacy](https://www.aponet.de). This is general information, not legal advice."
+   ],
+   "key": "Do the big shop on Tuesday or Wednesday, and keep Thursday morning for bread.",
+   "source": {
+    "name": "inFranken: shop hours at Christmas 2026",
+    "url": "https://www.infranken.de/ratgeber/verbraucher/supermarkt-oeffnungszeiten-an-heiligabend-und-silvester-2026-in-bayern-art-6416673"
+   },
+   "more": {
+    "name": "einzelhandel.org: the Bavarian rules",
+    "url": "https://einzelhandel.org/bundeslaender/bayern/"
+   }
+  },
+  {
+   "id": "munich-one-euro",
+   "cat": "concept",
+   "label": "Munich",
+   "minutes": 1,
+   "title": "It's Sunday: 13 Munich museums cost one euro",
+   "dek": "Old masters, mummies, Greek vases or ancient coins, for less than a pretzel.",
+   "body": [
+    "Every Sunday, [thirteen museums in Munich](https://www.muenchen.de/sehenswuerdigkeiten/museen/guenstige-und-kostenlose-museen-muenchen) let you into their permanent collections for a single euro. For art, there's the Alte Pinakothek, the Pinakothek der Moderne, the Museum Brandhorst and the Sammlung Schack. The Neue Pinakothek isn't on the list, because it's closed for renovation.",
+    "For older things, choose the Glyptothek, the Antikensammlungen, the Egyptian museum, the archaeological collection or the coin collection. Then there are the Bayerisches Nationalmuseum, the Museum Fünf Kontinente, the Sudeten German Museum and, good with children, Museum Mensch und Natur. Special exhibitions often cost extra. Under 18s get in free on any day.",
+    "Next Sunday, the 27th, works too, when all the shops are shut. Holiday hours differ, so check each website. The [Nationalmuseum](https://www.bayerisches-nationalmuseum.de/besuch), for example, is closed on the 24th but open from 10 to 5 on the 25th and 26th. If you want free instead of one euro, the NS-Dokumentationszentrum never charges and is open from 10 to 7, Tuesday to Sunday."
+   ],
+   "key": "Pick one room, not one museum. For a euro, you can come back next week.",
+   "source": {
+    "name": "muenchen.de: free and cheap museums",
+    "url": "https://www.muenchen.de/sehenswuerdigkeiten/museen/guenstige-und-kostenlose-museen-muenchen"
+   },
+   "more": {
+    "name": "Bayerisches Nationalmuseum: visit",
+    "url": "https://www.bayerisches-nationalmuseum.de/besuch"
+   }
+  },
+  {
+   "id": "skin-clascoterone",
+   "cat": "concept",
+   "label": "Skin care",
+   "minutes": 1,
+   "title": "Clascoterone: a cream that blocks acne's hormone signal",
+   "dek": "The first of its kind has been on sale in Germany since June. It works, but only modestly.",
+   "body": [
+    "Androgens, hormones that everyone has, tell the skin's glands to make oil. Too much oil helps block pores. [Clascoterone](https://www.ema.europa.eu/en/medicines/human/EPAR/winlevi), sold as Winlevi, is a cream that blocks the receptor for that signal in the skin. Other acne creams mostly unclog pores or fight bacteria and inflammation. It has been [available in Germany since 1 June](https://www.nasdaq.com/press-release/cosmo-welcomes-launches-winlevir-austria-and-germany-2026-06-15), on prescription only.",
+    "Two trials with 1,440 people compared it with a cream without the active ingredient. After 12 weeks, 19.5 percent had clear or almost clear skin, against 7.7 percent. So roughly one person in eight or nine benefits who wouldn't have otherwise. The European Medicines Agency itself calls the effect modest.",
+    "It's applied twice a day. Redness, dryness, itching and stinging are the usual side effects. It must not be used in pregnancy, and contraception is needed during treatment. From age 12 to 17, it's approved only for the face, because absorbing a lot could in theory affect growth and puberty hormones. A dermatologist can say whether it suits you."
+   ],
+   "key": "Useful question at the dermatologist: would this add anything to what I already use?",
+   "source": {
+    "name": "European Medicines Agency: Winlevi",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/winlevi"
+   }
+  },
+  {
+   "id": "net-enzymes",
+   "cat": "concept",
+   "label": "NET basics",
+   "minutes": 1,
+   "title": "Pale, floating stools: when the pancreas needs help",
+   "dek": "Surgery and hormone injections can both leave you short of digestive enzymes. Capsules can replace them.",
+   "body": [
+    "The pancreas makes the enzymes that digest fat. After an operation, or when a tumour blocks the duct, there may be too few. The monthly injections many NET patients get, octreotide and lanreotide, can [reduce them as well](https://www.uhb.nhs.uk/media/u2gdib0a/pi-nutrition-dietetics-pancreatic-enzyme-replacement-therapy.pdf). In one clinic's records, [42 of 110 patients](https://pmc.ncbi.nlm.nih.gov/articles/PMC7219785) on such injections developed the problem. That's one retrospective study, so the true share may differ.",
+    "Typical signs are pale, greasy, smelly stools that float or are hard to flush, along with wind, bloating and weight loss. It's easy to blame the tumour or the injection itself. The doctors behind that study warn against this, because the treatment is different. A stool test can help find out.",
+    "Enzyme capsules only work when they meet the food. [Hospital advice](https://www.uhb.nhs.uk/media/u2gdib0a/pi-nutrition-dietetics-pancreatic-enzyme-replacement-therapy.pdf) is to take half the dose with the first mouthfuls and half partway through the meal, and to swallow them with a cool drink, not a hot one. Fattier meals need more. The right dose is individual, and most brands are [made from pork](https://bipcaf.gig.cymru/files/neuroendocrine-cancer/taking-pancreatic-enzyme-1-pdf/). This is background, not medical advice."
+   ],
+   "key": "Useful question for the NET team: could my symptoms be an enzyme shortage, and can we test for it?",
+   "source": {
+    "name": "University Hospitals Birmingham: enzyme guide",
+    "url": "https://www.uhb.nhs.uk/media/u2gdib0a/pi-nutrition-dietetics-pancreatic-enzyme-replacement-therapy.pdf"
+   },
+   "more": {
+    "name": "Saif 2020: injections and enzyme shortage",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7219785"
+   }
+  },
+  {
+   "id": "quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Five quick questions",
+   "dek": "Answer from memory first, then check.",
+   "quiz": [
+    {
+     "q": "In OpenAI's study, how often were researchers right about their agent's most important decisions?",
+     "options": [
+      "About 33 percent",
+      "About 51 percent",
+      "About 85 percent"
+     ],
+     "a": 1,
+     "why": "It was 51 percent of the questions they tried to answer. Pure guessing would give 33."
+    },
+    {
+     "q": "When is the earliest sunset of the winter in Munich?",
+     "options": [
+      "On the solstice, 21 December",
+      "Around New Year",
+      "Around 11 December"
+     ],
+     "a": 2,
+     "why": "Solar days run longer than 24 hours now, so sunsets already drift later before the shortest day."
+    },
+    {
+     "q": "How do you say \"I met Marta in Munich\"?",
+     "options": [
+      "Conocí a Marta en Múnich",
+      "Supe a Marta en Múnich",
+      "Conocía Marta en Múnich"
+     ],
+     "a": 0,
+     "why": "Conocer in the preterite means met, and a person needs the personal a."
+    },
+    {
+     "q": "You want to reach a bridge over a stream in fog. What is the best plan?",
+     "options": [
+      "Aim straight at the bridge",
+      "Follow your own footprints",
+      "Aim clearly to one side of it, then follow the stream"
+     ],
+     "a": 2,
+     "why": "Then you know which way to turn when you reach the water."
+    },
+    {
+     "q": "You are bleeding a radiator. When do you close the valve?",
+     "options": [
+      "As soon as it hisses",
+      "When water flows without bubbles",
+      "After one full cup of water"
+     ],
+     "a": 1,
+     "why": "The hiss is the air leaving. A steady flow of water means the air is out."
+    }
+   ]
+  }
+ ]
+}

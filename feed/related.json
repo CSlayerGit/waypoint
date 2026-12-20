@@ -3570,6 +3570,344 @@
     "s": 0.228,
     "by": "auto"
    }
+  ],
+  "2026-12-20|camp-pot-cozy": [
+   {
+    "d": "2026-12-16",
+    "id": "camp-melt-snow",
+    "t": "Melting snow for water without scorching the pot",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.268,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "camp-canister",
+    "t": "Why gas stoves sputter in the cold, and the fixes",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.246,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "camp-hot-bottle",
+    "t": "A hot water bottle is the best winter-bag upgrade",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.224,
+    "by": "auto"
+   }
+  ],
+  "2026-12-20|concept-solstice": [
+   {
+    "d": "2026-11-38",
+    "id": "x-field-daylight",
+    "t": "Short days: set a turnaround time before you start",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.292,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "munich-stonehenge",
+    "t": "Stonehenge comes to Munich, solstice included",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.134,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "field-north-stars",
+    "t": "Find north by the stars on the longest night",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.125,
+    "by": "auto"
+   }
+  ],
+  "2026-12-20|es-saber-conocer": [
+   {
+    "d": "2026-12-09",
+    "id": "es-pretimp",
+    "t": "Preterite or imperfect? Snapshot versus backdrop",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.238,
+    "by": "auto"
+   }
+  ],
+  "2026-12-20|field-aiming-off": [
+   {
+    "d": "2026-12-18",
+    "id": "field-north-stars",
+    "t": "Find north by the stars on the longest night",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.177,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-field-daylight",
+    "t": "Short days: set a turnaround time before you start",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.168,
+    "by": "auto"
+   }
+  ],
+  "2026-12-20|law-shops-closed": [
+   {
+    "d": "2026-12-16",
+    "id": "munich-between-years",
+    "t": "Between the years in Munich: what's on after Christmas",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.077,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "law-stille-tag",
+    "t": "Heiligabend from 2 pm: Bavaria's last quiet day",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.241,
+    "by": "auto"
+   }
+  ],
+  "2026-12-20|money-dticket": [
+   {
+    "d": "2026-12-19",
+    "id": "money-minwage",
+    "t": "Minimum wage hits €14.60: check your Minijob",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.235,
+    "by": "auto"
+   }
+  ],
+  "2026-12-20|munich-one-euro": [
+   {
+    "d": "2026-12-16",
+    "id": "munich-between-years",
+    "t": "Between the years in Munich: what's on after Christmas",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.168,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "munich-krippen",
+    "t": "Sixty nativity scenes in a darkened museum basement",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.308,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "munich-stonehenge",
+    "t": "Stonehenge comes to Munich, solstice included",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.256,
+    "by": "auto"
+   }
+  ],
+  "2026-12-20|mx-romeritos": [
+   {
+    "d": "2026-12-18",
+    "id": "es-ponche",
+    "t": "Ponche navideño: the hot fruit punch of the posadas",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.145,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "es-nochebuena",
+    "t": "Nochebuena: the Mexican flower named for Christmas Eve",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.268,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "es-nahuatl",
+    "t": "Aguacate, tomate, coyote: Spanish words from Nahuatl",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.167,
+    "by": "auto"
+   }
+  ],
+  "2026-12-20|net-enzymes": [
+   {
+    "d": "2026-12-08",
+    "id": "net-followup",
+    "t": "After pNET surgery: a score for how long to follow up",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.156,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "net-lanreotide",
+    "t": "Lanreotide: the monthly shot that slows NETs",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.186,
+    "by": "auto"
+   }
+  ],
+  "2026-12-20|news-oversight": [
+   {
+    "d": "2026-12-15",
+    "id": "theory-verifier-gap",
+    "t": "The generator–verifier gap: why checking beats finding",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.071,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-13",
+    "id": "news-astra",
+    "t": "GPT-6.3 Astra listens, watches and works for hours",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.151,
+    "by": "auto"
+   }
+  ],
+  "2026-12-20|oss-anarlog": [
+   {
+    "d": "2026-12-12",
+    "id": "oss-openworker",
+    "t": "OpenWorker: a local AI coworker that asks first",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.323,
+    "by": "auto"
+   }
+  ],
+  "2026-12-20|robot-china-id": [
+   {
+    "d": "2026-12-16",
+    "id": "robot-lg-ul3115",
+    "t": "LG's robot brain gets a UL 3115 AI safety certificate",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.224,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "robot-ethics",
+    "t": "China proposes an off switch for robot emotions",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.335,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-robot-export",
+    "t": "China will license exports of fast walking robots",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.249,
+    "by": "auto"
+   }
+  ],
+  "2026-12-20|robot-workspace-memory": [
+   {
+    "d": "2026-12-19",
+    "id": "theory-partial",
+    "t": "Acting blind: why copying an expert can fail",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.137,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "robot-cogact2",
+    "t": "CogACT2 learns robot moves from still photos",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.253,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-19",
+    "id": "robot-pi1",
+    "t": "Pi 1: a robot model measured in minutes of work",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.212,
+    "by": "auto"
+   }
+  ],
+  "2026-12-20|skin-clascoterone": [
+   {
+    "d": "2026-12-11",
+    "id": "skin-azelaic",
+    "t": "Azelaic acid: gentle on acne and on dark marks",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.314,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "skin-acne",
+    "t": "Acne: what the dermatology guideline recommends",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.243,
+    "by": "auto"
+   }
+  ],
+  "2026-12-20|theory-debate": [
+   {
+    "d": "2026-12-15",
+    "id": "theory-verifier-gap",
+    "t": "The generator–verifier gap: why checking beats finding",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.228,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "theory-auroc",
+    "t": "AUROC: why a 0.9 monitor can miss four in ten",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.163,
+    "by": "auto"
+   }
+  ],
+  "2026-12-20|useful-radiator": [
+   {
+    "d": "2026-12-12",
+    "id": "law-heating",
+    "t": "Cold flat? What your landlord owes you",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.12,
+    "by": "manual"
+   }
   ]
  },
  "rejected": [
@@ -3785,7 +4123,29 @@
   "2026-12-19|skin-malassezia > 2026-12-10|skin-bpo",
   "2026-12-19|theory-partial > 2026-12-10|theory-hallucinate",
   "2026-12-19|theory-partial > 2026-12-11|theory-signaling",
-  "2026-12-19|theory-partial > 2026-12-13|theory-test-time"
+  "2026-12-19|theory-partial > 2026-12-13|theory-test-time",
+  "2026-12-20|es-saber-conocer > 2026-11-38|x-es-ojala",
+  "2026-12-20|es-saber-conocer > 2026-12-16|es-si-clauses",
+  "2026-12-20|field-aiming-off > 2026-12-09|field-groedel",
+  "2026-12-20|law-shops-closed > 2026-11-38|x-law-snow",
+  "2026-12-20|law-shops-closed > 2026-11-38|x-munich-skate",
+  "2026-12-20|money-dticket > 2026-12-10|money-vorab",
+  "2026-12-20|money-dticket > 2026-12-16|money-tax-2027",
+  "2026-12-20|munich-one-euro > 2026-12-12|munich-krampus",
+  "2026-12-20|mx-romeritos > 2026-12-19|mx-aguinaldo",
+  "2026-12-20|net-enzymes > 2026-12-10|net-aspen",
+  "2026-12-20|net-enzymes > 2026-12-19|net-men1",
+  "2026-12-20|news-oversight > 2026-12-07|news-crypto",
+  "2026-12-20|news-oversight > 2026-12-11|news-radar",
+  "2026-12-20|oss-anarlog > 2026-12-09|oss-devtools-mcp",
+  "2026-12-20|oss-anarlog > 2026-12-18|oss-rusty-teams",
+  "2026-12-20|robot-china-id > 2026-12-10|robot-norinco",
+  "2026-12-20|robot-workspace-memory > 2026-12-18|robot-skydive",
+  "2026-12-20|skin-clascoterone > 2026-11-38|x-skin-winter",
+  "2026-12-20|theory-debate > 2026-12-13|theory-test-time",
+  "2026-12-20|useful-radiator > 2026-11-38|x-useful-burns",
+  "2026-12-20|useful-radiator > 2026-12-13|useful-frostbite",
+  "2026-12-20|useful-radiator > 2026-12-15|useful-bleeding"
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }
