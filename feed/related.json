@@ -3908,6 +3908,344 @@
     "s": 0.12,
     "by": "manual"
    }
+  ],
+  "2026-12-21|camp-frozen-boots": [
+   {
+    "d": "2026-11-38",
+    "id": "x-camp-condensation",
+    "t": "Why your winter tent gets wet inside, and the fix",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.285,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "camp-water",
+    "t": "Keep your water liquid on a winter overnight",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.27,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "camp-winter",
+    "t": "Winter camping: insulate from the ground up",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.229,
+    "by": "auto"
+   }
+  ],
+  "2026-12-21|concept-elliptic": [
+   {
+    "d": "2026-12-19",
+    "id": "concept-rho",
+    "t": "Why a 256-bit curve gives 128 bits of safety",
+    "l": "Concept",
+    "c": "concept",
+    "s": 0.248,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "concept-riemann",
+    "t": "The Riemann hypothesis, in one picture",
+    "l": "Concept",
+    "c": "concept",
+    "s": 0.16,
+    "by": "auto"
+   }
+  ],
+  "2026-12-21|es-pedir-preguntar": [
+   {
+    "d": "2026-12-11",
+    "id": "es-cuando",
+    "t": "Cuando llegues: the subjunctive for things not yet done",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.184,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-20",
+    "id": "es-saber-conocer",
+    "t": "Saber or conocer? Knowing a fact, knowing a face",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.18,
+    "by": "auto"
+   }
+  ],
+  "2026-12-21|field-slope-angle": [
+   {
+    "d": "2026-12-12",
+    "id": "field-snowshoe",
+    "t": "First snowshoe hike: pick gentle terrain",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.247,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "field-avalanche",
+    "t": "Read the avalanche bulletin before a winter hike",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.216,
+    "by": "auto"
+   }
+  ],
+  "2026-12-21|law-lost-parcel": [
+   {
+    "d": "2026-12-11",
+    "id": "law-umtausch",
+    "t": "Unwanted gift? Exchange is a favour, not a right",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.287,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "law-widerrufsbutton",
+    "t": "The Widerrufsbutton: undo an online order in two clicks",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.232,
+    "by": "auto"
+   }
+  ],
+  "2026-12-21|money-donations": [
+   {
+    "d": "2026-12-18",
+    "id": "money-return-2022",
+    "t": "Last call for your 2022 tax refund: 31 December",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.285,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "money-handwerker",
+    "t": "Tradesperson bills: pay before 31 December to save tax",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.331,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "money-pauschbetrag",
+    "t": "Work costs under €1,230? Bunch them into one year",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.315,
+    "by": "auto"
+   }
+  ],
+  "2026-12-21|munich-balcony": [
+   {
+    "d": "2026-12-08",
+    "id": "munich-dec",
+    "t": "Munich this December: markets, Krampus and Tollwood",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.395,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "munich-umland-markets",
+    "t": "Last Advent weekend: Christmas markets out of town",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.295,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "munich-krippen",
+    "t": "Sixty nativity scenes in a darkened museum basement",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.211,
+    "by": "auto"
+   }
+  ],
+  "2026-12-21|mx-platos-rotos": [
+   {
+    "d": "2026-12-14",
+    "id": "es-rabanos",
+    "t": "Noche de Rábanos: Oaxaca's one-night radish art",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.219,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "es-posadas",
+    "t": "Las Posadas: Mexico's nine nights before Christmas",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.192,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "es-ponche",
+    "t": "Ponche navideño: the hot fruit punch of the posadas",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.174,
+    "by": "auto"
+   }
+  ],
+  "2026-12-21|net-insulinoma": [
+   {
+    "d": "2026-12-19",
+    "id": "net-men1",
+    "t": "When a pancreatic NET runs in the family: MEN1",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.273,
+    "by": "auto"
+   }
+  ],
+  "2026-12-21|news-bsd": [
+   {
+    "d": "2026-12-15",
+    "id": "theory-verifier-gap",
+    "t": "The generator–verifier gap: why checking beats finding",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.102,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "news-erh-proof",
+    "t": "OpenAI claims a machine-checked proof of the ERH",
+    "l": "AI × maths",
+    "c": "news",
+    "s": 0.387,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-07",
+    "id": "news-math",
+    "t": "AI-made maths is getting bigger, and harder to check",
+    "l": "AI × maths",
+    "c": "news",
+    "s": 0.285,
+    "by": "auto"
+   }
+  ],
+  "2026-12-21|oss-immich": [
+   {
+    "d": "2026-12-20",
+    "id": "oss-anarlog",
+    "t": "Anarlog: meeting notes without a bot in the call",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.203,
+    "by": "manual"
+   }
+  ],
+  "2026-12-21|robot-far1": [
+   {
+    "d": "2026-12-13",
+    "id": "theory-test-time",
+    "t": "Test-time compute: why thinking longer helps",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.05,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-19",
+    "id": "robot-pi1",
+    "t": "Pi 1: a robot model measured in minutes of work",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.217,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "robot-cogact2",
+    "t": "CogACT2 learns robot moves from still photos",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.205,
+    "by": "auto"
+   }
+  ],
+  "2026-12-21|robot-spot-veho": [
+   {
+    "d": "2026-12-19",
+    "id": "robot-atlas",
+    "t": "Atlas finishes 98% of parts jobs, at half speed",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.237,
+    "by": "auto"
+   }
+  ],
+  "2026-12-21|skin-snow-spf": [
+   {
+    "d": "2026-11-38",
+    "id": "x-skin-winter",
+    "t": "Acne in winter: keep treating, keep the skin calm",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.347,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "skin-acne",
+    "t": "Acne: what the dermatology guideline recommends",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.297,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "skin-purge",
+    "t": "Purging or breaking out? Starting a retinoid",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.256,
+    "by": "auto"
+   }
+  ],
+  "2026-12-21|theory-superposition": [
+   {
+    "d": "2026-12-16",
+    "id": "theory-refusal-direction",
+    "t": "Why refusal can be cut out: it lives on one direction",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.215,
+    "by": "auto"
+   }
+  ],
+  "2026-12-21|useful-goose": [
+   {
+    "d": "2026-12-18",
+    "id": "useful-fat-fire",
+    "t": "Burning fat: lid on, heat off, never water",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.172,
+    "by": "auto"
+   }
   ]
  },
  "rejected": [
@@ -4145,7 +4483,25 @@
   "2026-12-20|theory-debate > 2026-12-13|theory-test-time",
   "2026-12-20|useful-radiator > 2026-11-38|x-useful-burns",
   "2026-12-20|useful-radiator > 2026-12-13|useful-frostbite",
-  "2026-12-20|useful-radiator > 2026-12-15|useful-bleeding"
+  "2026-12-20|useful-radiator > 2026-12-15|useful-bleeding",
+  "2026-12-21|concept-elliptic > 2026-12-16|concept-figure-eight",
+  "2026-12-21|es-pedir-preguntar > 2026-12-09|es-pretimp",
+  "2026-12-21|field-slope-angle > 2026-12-18|field-north-stars",
+  "2026-12-21|law-lost-parcel > 2026-12-14|law-resturlaub",
+  "2026-12-21|money-donations > 2026-12-10|money-vorab",
+  "2026-12-21|net-insulinoma > 2026-11-38|x-net-grade",
+  "2026-12-21|net-insulinoma > 2026-12-20|net-enzymes",
+  "2026-12-21|news-bsd > 2026-12-13|news-astra",
+  "2026-12-21|oss-immich > 2026-12-09|oss-devtools-mcp",
+  "2026-12-21|oss-immich > 2026-12-18|oss-rusty-teams",
+  "2026-12-21|oss-immich > 2026-12-19|oss-ardia",
+  "2026-12-21|robot-far1 > 2026-12-07|robot-spirit",
+  "2026-12-21|robot-spot-veho > 2026-11-38|x-robot-export",
+  "2026-12-21|robot-spot-veho > 2026-12-09|robot-amd-robotec",
+  "2026-12-21|theory-superposition > 2026-12-09|theory-diffusion",
+  "2026-12-21|theory-superposition > 2026-12-20|theory-debate",
+  "2026-12-21|useful-goose > 2026-12-12|useful-ice",
+  "2026-12-21|useful-goose > 2026-12-13|useful-frostbite"
  ],
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

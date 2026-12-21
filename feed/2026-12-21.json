@@ -1,0 +1,453 @@
+{
+ "date": "2026-12-21",
+ "title": "A million-dollar proof, robot parcels, thawing a goose",
+ "cards": [
+  {
+   "id": "news-bsd",
+   "cat": "news",
+   "label": "AI news",
+   "minutes": 1,
+   "title": "OpenAI claims a proof of a million-dollar maths problem",
+   "dek": "Its proof about elliptic curves passed a computer check. No mathematician has publicly vouched for the argument yet.",
+   "body": [
+    "On 19 December, OpenAI posted what it says is a proof of the [Birch and Swinnerton-Dyer conjecture](https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture), one of the seven Millennium Prize problems. It covers the rank form: a formula that says how rich an elliptic curve is in fraction points. Before this, only special cases had been settled. The main paper runs to [896 pages](https://vibemathlab.com/news/birch-swinnerton-dyer-conjecture-openai-claim-millennium-prize-2026-12), and OpenAI doesn't name the model behind it.",
+    "A day later, MIT mathematician Andrew Sutherland reported that the computer version, written in the proof language Lean, [passed all his checks](https://explainx.ai/blog/openai-birch-swinnerton-dyer-rank-conjecture-preprints-claimed-vs-verified-december-2026). He also confirmed that the statement being proved matches one written independently of OpenAI. That makes a hidden gap much less likely than in an ordinary claim.",
+    "It still isn't accepted mathematics. No specialist has published a verdict on the written argument, and OpenAI's own repository warns that some of its results could have issues. The prize needs publication, [at least two years of waiting](https://www.nacionale.com/en/articles/did-openai-solve-birch-swinnerton-dyer-conjecture-bsd-proof-lean-clay-prize) and general agreement among mathematicians. A stronger form, which predicts one more number for each curve, stays open in general."
+   ],
+   "key": "A computer can confirm that a proof is valid. People still have to confirm what it means and why it works.",
+   "source": {
+    "name": "Nacionale: passed Lean checks, not yet accepted",
+    "url": "https://www.nacionale.com/en/articles/did-openai-solve-birch-swinnerton-dyer-conjecture-bsd-proof-lean-clay-prize"
+   },
+   "more": {
+    "name": "explainx: claimed versus verified",
+    "url": "https://explainx.ai/blog/openai-birch-swinnerton-dyer-rank-conjecture-preprints-claimed-vs-verified-december-2026"
+   }
+  },
+  {
+   "id": "robot-spot-veho",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "Spot the robot dog starts carrying parcels",
+   "dek": "In parts of Boston, a four-legged robot now walks packages from the van to the door.",
+   "body": [
+    "On 15 December, Boston Dynamics and the delivery company Veho announced that [Spot is joining parcel routes](https://www.dcvelocity.com/material-handling/robotics/boston-dynamics-offers-robot-dog-for-parcel-delivery-through-veho-deal). The driver parks and delivers some packages while the robot takes others to the doorstep. Legs are the point here: the last few metres are full of kerbs, steps and garden paths that stop a robot on wheels.",
+    "It doesn't find its own way from scratch. A person first maps the route, so Spot stays off lawns and flower beds, and then it follows that path by itself. The companies say it can walk around people, pets, bins and toys. Customers can ask for a human instead.",
+    "Tests are already running in homes around Boston. Driver training should start in early 2027, with a wider rollout later that year. What's missing is data. [Neither report](https://www.techrepublic.com/article/news-boston-dynamics-spot-veho-parcel-delivery/) gives the number of robots, the speed, the success rate or how often a person has to step in."
+   ],
+   "key": "When a robot pilot is announced, ask one question first: how often does a human have to help?",
+   "source": {
+    "name": "DC Velocity",
+    "url": "https://www.dcvelocity.com/material-handling/robotics/boston-dynamics-offers-robot-dog-for-parcel-delivery-through-veho-deal"
+   },
+   "more": {
+    "name": "TechRepublic",
+    "url": "https://www.techrepublic.com/article/news-boston-dynamics-spot-veho-parcel-delivery/"
+   }
+  },
+  {
+   "id": "robot-far1",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "Amazon's robot thinks first and scans twice as fast",
+   "dek": "Reasoning before each move helped most on products the robot had never seen.",
+   "body": [
+    "Scanning a parcel sounds trivial until you try it with a robot. It must pick one item from a messy tote, turn it until the barcode faces a scanner, hold still, and drop it in the right box. Amazon's robotics lab showed [four stations doing this](https://www.humanoidsdaily.com/news/amazon-far-1-manipulation-far-draco) for three hours and 41 minutes, all running the same model, called FAR-1 Manipulation.",
+    "Of 1,089 barcodes in the test, only 14 had appeared in training. The interesting result is about thinking. When the model wrote out its reasoning before acting, successful scans on unseen products rose from 54 to 114 per hour. On familiar products, the gain was smaller, from 60 to 103.",
+    "These are Amazon's own numbers on Amazon's own test. The lab hasn't published a success rate for the long run. It says people only refilled totes and fixed broken hardware. The model builds on a base with 60 billion parameters, and its weights aren't being released."
+   ],
+   "key": "Memorised moves are enough for familiar things. Reasoning pays off when something is new.",
+   "source": {
+    "name": "Humanoids Daily",
+    "url": "https://www.humanoidsdaily.com/news/amazon-far-1-manipulation-far-draco"
+   },
+   "more": {
+    "name": "Humans eX Machina newsletter",
+    "url": "https://humansxmachina.substack.com/p/humans-ex-machina-12-17-2026"
+   }
+  },
+  {
+   "id": "oss-immich",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "minutes": 1,
+   "title": "Immich: your own Google Photos, on your own machine",
+   "dek": "Automatic phone backup, face search and shared albums, without handing your pictures to a cloud company.",
+   "image": {
+    "src": "https://opengraph.githubassets.com/1/immich-app/immich",
+    "alt": "GitHub social card for the immich-app/immich repository, a self-hosted photo and video management solution",
+    "width": 1200,
+    "height": 630,
+    "credit": "immich-app/immich",
+    "creditUrl": "https://github.com/immich-app/immich"
+   },
+   "body": [
+    "[Immich](https://github.com/immich-app/immich/blob/main/README.md) is a photo and video library that you host yourself. The phone app backs up new pictures in the background. In the browser you get a timeline, a map, shared albums and search by face or by plain description, such as dog on a beach. The recognition runs on your own server. It was trending on GitHub yesterday, with about [123,000 stars](https://gitstock.org/trending/2026-12-20).",
+    "Try it before you install anything: the README links to a public demo with a ready-made login. For the real thing, you need Docker and a computer with [at least 6 gigabytes of memory](https://selfhostlab.io/apps/immich/), so a small Raspberry Pi won't do. The licence is AGPL version 3, which is free to use and asks you to share your changes if you offer a modified version as a service.",
+    "The honest downside is that you become the backup department. The database [holds only the information about your photos](https://asonlinesvc.dev/journal/immich-researched-self-hosted-photo-library-what-you-sign-up-to), not the pictures, so you must save both. The project itself tells you to keep three copies, on two kinds of storage, with one somewhere else.",
+    "Also trending: ds4, a small engine in C for running DeepSeek 4 models at home."
+   ],
+   "key": "Try it: open the demo on your phone and search for an object. Then decide if it's worth a server.",
+   "source": {
+    "name": "immich-app/immich README",
+    "url": "https://github.com/immich-app/immich/blob/main/README.md"
+   },
+   "more": {
+    "name": "Self Host Lab: Immich guide",
+    "url": "https://selfhostlab.io/apps/immich/"
+   }
+  },
+  {
+   "id": "theory-superposition",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "minutes": 1.5,
+   "title": "Superposition: how a network stores too many ideas",
+   "dek": "Five concepts in a space built for two. It works, as long as they rarely show up together.",
+   "body": [
+    "Last week, the head of Google DeepMind's interpretability team [resigned to join the evaluator METR](https://startupfortune.com/neel-nanda-quits-google-deepmind-for-metr-and-says-ai-needs-to-slow-down/). He doubts that his field, which tries to read a model's inner workings, will be ready in time. One reason the job is so hard is superposition.",
+    "You might hope that each neuron stands for one idea. In 2022, researchers at Anthropic trained [tiny toy networks](https://transformer-circuits.pub/2022/toy_model/index.html) to see what really happens. If all ideas are active all the time, the network keeps the most important ones, gives each its own direction and drops the rest. If each idea is rarely active, it squeezes in extra ones at an angle. Five equal ideas in two dimensions form a neat pentagon.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-21/superposition.svg",
+      "kind": "diagram",
+      "alt": "Two sketches side by side. Left: two arrows, A and B, at a right angle, with no overlap. Right: five arrows, A to E, spread evenly like a pentagon in the same flat space, where neighbouring arrows overlap by about 0.3",
+      "width": 640,
+      "height": 345,
+      "caption": "More ideas than dimensions: each one leaks a little into its neighbours."
+     }
+    },
+    "The price is interference. Switch on idea A, and its neighbours light up at about 0.3. The network filters out such faint signals, which works while few ideas are active at once. For us, it means that a single neuron can respond to several unrelated things. That's why researchers now look for directions, not neurons."
+   ],
+   "key": "Sparse ideas can share space. That makes networks efficient, and it makes them hard to read.",
+   "source": {
+    "name": "Toy Models of Superposition",
+    "url": "https://transformer-circuits.pub/2022/toy_model/index.html"
+   },
+   "more": {
+    "name": "Startup Fortune: the resignation",
+    "url": "https://startupfortune.com/neel-nanda-quits-google-deepmind-for-metr-and-says-ai-needs-to-slow-down/"
+   }
+  },
+  {
+   "id": "concept-elliptic",
+   "cat": "concept",
+   "label": "Concept",
+   "minutes": 1.5,
+   "title": "Elliptic curves: one triangle gives you infinitely many",
+   "dek": "Start with the 3-4-5 triangle, draw a tangent line, and out comes a new triangle with the same area.",
+   "body": [
+    "Here's what today's maths news is about. The triangle with sides 3, 4 and 5 has area 6. Are there other right triangles with area 6 whose sides are fractions? It turns out that each one [matches a point](https://en.wikipedia.org/wiki/Congruent_number) on a certain elliptic curve, where both coordinates are fractions. Our triangle sits at the point 12, 36.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-21/tangent-point.svg",
+      "kind": "diagram",
+      "alt": "Graph of the elliptic curve for triangles of area 6: a closed loop on the left and an open branch on the right. A pink tangent line touches the branch at the point for the 3-4-5 triangle and crosses the curve again at a new point marked new fraction point",
+      "width": 640,
+      "height": 390,
+      "caption": "The tangent at our point hits the curve at a second fraction point."
+     }
+    },
+    "Now the trick. Draw the tangent line at that point. It meets the curve exactly once more, and the new point also has fraction coordinates. Translate it back, and you get a triangle with sides 7 tenths, 120 sevenths and 1201 seventieths. Its area is exactly 6. Repeat, and you never run out.",
+    "The rank counts how many independent starting points a curve has. Rank zero means only finitely many fraction points. Area 1 is such a case, and no such triangle exists. There is no known method guaranteed to find the rank of every curve. The Birch and Swinnerton-Dyer conjecture says you can read it off from [a function built by counting](https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture) the curve's points in clock arithmetic."
+   ],
+   "key": "Try it: multiply 7 tenths by 120 sevenths and halve it. You should get 6.",
+   "source": {
+    "name": "Wikipedia: congruent numbers",
+    "url": "https://en.wikipedia.org/wiki/Congruent_number"
+   },
+   "more": {
+    "name": "Wikipedia: Birch and Swinnerton-Dyer conjecture",
+    "url": "https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture"
+   }
+  },
+  {
+   "id": "es-pedir-preguntar",
+   "cat": "language",
+   "label": "Spanish",
+   "minutes": 1,
+   "title": "Pedir or preguntar? Two ways to ask",
+   "dek": "If you want an answer, it's one verb. If you want a thing or a favour, it's the other.",
+   "body": [
+    "English uses ask for both. Spanish splits it. [Preguntar is for information](https://www.tellmeinspanish.com/grammar/pedir-vs-preguntar/): pregúntale dónde está el museo, ask her where the museum is. Pedir is for things, favours and actions: ¿te puedo pedir un favor?, can I ask you a favour? In a restaurant, pedir also means to order. Voy a pedir tacos.",
+    "Two small patterns are worth learning whole. Preguntar si means to ask whether: pregunta si tienen mesa. [Preguntar por](https://www.spanishdict.com/compare/preguntar/pedir) means to ask about or ask for someone: alguien preguntó por ti, someone was asking for you. And nobody says preguntar una pregunta. You make a question in Spanish: hacer una pregunta.",
+    "When you ask somebody to do something, use pedir que, and the next verb goes into the subjunctive. Te pido que me ayudes, I'm asking you to help me. In the past: me pidió que comprara pan, she asked me to buy bread. A quick test helps. If the reply could be yes, it's at five, you want preguntar. If the reply is here you go, you want pedir."
+   ],
+   "key": "Try it: say aloud one thing you'd pedir for Christmas, and one thing you'd preguntar at dinner.",
+   "source": {
+    "name": "Tell Me In Spanish: pedir vs preguntar",
+    "url": "https://www.tellmeinspanish.com/grammar/pedir-vs-preguntar/"
+   },
+   "more": {
+    "name": "SpanishDict: compare the verbs",
+    "url": "https://www.spanishdict.com/compare/preguntar/pedir"
+   }
+  },
+  {
+   "id": "mx-platos-rotos",
+   "cat": "language",
+   "label": "Spanish and Mexico",
+   "minutes": 1,
+   "title": "In Oaxaca you eat the fritter, then smash the plate",
+   "dek": "Buñuelos are Mexico's crackling Christmas sweet. In Oaxaca, the crockery is part of the fun.",
+   "body": [
+    "A Mexican [buñuelo](https://eluniversal.com.mx/english/bunuelos-crunchy-christmas-dessert) is a wide, paper-thin disc of fried dough, dusted with sugar or covered in a syrup of piloncillo, unrefined cane sugar. The classic kind is called de rodilla, of the knee, because cooks used to stretch the dough over a knee wrapped in a cloth. The idea came from Spain, and before that from its Moorish kitchens.",
+    "In Oaxaca, they arrive on a cheap clay plate, and you don't give it back. You finish the buñuelo, [make a wish](https://revistaquixe.com/2023/12/31/con-esta-tradicion-reciben-el-ano-nuevo-en-oaxaca/), and throw the plate at a wall or the ground while the wish is still in your head. The noise is part of the point: the old year breaks, and the new one can start.",
+    "Sources differ on when. Two Mexican magazines tie it to New Year's Eve, and [one describes twelve plates](https://www.mexicodesconocido.com.mx/romper-la-vajilla-tradicion-oaxaquena-para-recibir-el-ano-nuevo.html), one for each month. Visitors also describe it [around Christmas](https://mysliceofmexico.ca/2020/12/15/bunuelos-fried-pastries-and-christmas-joy/). Notice the verb for the wish: pedir un deseo. You're asking for something, so it's pedir, never preguntar."
+   ],
+   "key": "Words to keep: hacerse trizas, to smash into tiny pieces, and pedir un deseo, to make a wish.",
+   "source": {
+    "name": "México Desconocido: romper la vajilla",
+    "url": "https://www.mexicodesconocido.com.mx/romper-la-vajilla-tradicion-oaxaquena-para-recibir-el-ano-nuevo.html"
+   },
+   "more": {
+    "name": "El Universal: buñuelos",
+    "url": "https://eluniversal.com.mx/english/bunuelos-crunchy-christmas-dessert"
+   }
+  },
+  {
+   "id": "field-slope-angle",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1.5,
+   "title": "Is this slope over 30 degrees? Ask your poles",
+   "dek": "Steepness is an avalanche factor you can measure yourself. All it takes is two poles.",
+   "body": [
+    "Slab avalanches, the kind that catch most people, usually need a slope of [about 30 degrees or more](https://www.slf.ch/en/avalanches/avalanche-science-and-prevention/avalanche-types/) to start. Our eyes are bad at judging that. The [German Alpine Club teaches](https://www.alpenverein.de/artikel/lawinenrisiko-hangsteilheit-messen_923585bc-21b4-46cd-b00a-e544694ff7af) a test with two poles of the same length.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-21/pole-test.svg",
+      "kind": "diagram",
+      "alt": "Side view of a snowy slope with two ski poles. Pole one has its tip planted uphill and its handle lifted. Pole two hangs straight down from that handle to the snow. If its tip lands on the mark the first handle left, the slope is 30 degrees; lower means steeper, higher means flatter",
+      "width": 640,
+      "height": 420,
+      "caption": "Three equal sides make a 30-degree slope."
+     }
+    },
+    "Lay the first pole on the snow, pointing straight down the slope with the handle at the bottom, and press the handle in to leave a mark. Keep the tip planted and lift the handle. Hold the second pole's handle against it so that it hangs freely, and raise or lower both until its tip just touches the snow. On the mark means 30 degrees. Below the mark is steeper, above is flatter, by roughly 3 degrees for every 10 centimetres.",
+    "Practise on a harmless slope, and never walk onto a suspicious one to measure it. Slabs can also be set off from outside, so look at what's above you, not only under your feet. This test doesn't replace the avalanche bulletin or an avalanche course."
+   ],
+   "key": "Try it: guess the angle of a safe local hill, then test it. Most people are surprised.",
+   "source": {
+    "name": "Deutscher Alpenverein: measuring steepness",
+    "url": "https://www.alpenverein.de/artikel/lawinenrisiko-hangsteilheit-messen_923585bc-21b4-46cd-b00a-e544694ff7af"
+   },
+   "more": {
+    "name": "SLF: avalanche types",
+    "url": "https://www.slf.ch/en/avalanches/avalanche-science-and-prevention/avalanche-types/"
+   }
+  },
+  {
+   "id": "camp-frozen-boots",
+   "cat": "field",
+   "label": "Camping",
+   "minutes": 1,
+   "title": "Stop your boots freezing solid overnight",
+   "dek": "Damp boots left in the porch turn into wooden clogs by morning. The fix is a bag and some space at your feet.",
+   "body": [
+    "Your boots are damp every evening, even on a dry day, because your feet sweat into them. Below zero, that water freezes. You may not get a frozen boot on until it has [thawed](https://sectionhiker.com/12-essential-winter-camping-and-backpacking-hacks/), and that's a bad start with cold hands and a tent to pack.",
+    "If your boots have removable liners, [take them into your sleeping bag](https://www.rei.com/learn/expert-advice/winter-camping), along with the insoles. If not, brush off the snow, put the boots in a waterproof bag and lay them at the foot end. If there's no room, keep them inside the tent, not in the porch. Loosen the laces wide before bed, because a boot that freezes open is easier to deal with than one that freezes shut.",
+    "Dry the small things with your own heat. Damp gloves or socks can go under your jacket, on your shoulders or in your waistband, while you cook. Sleep in a separate dry pair. Never dry boots over a stove in the tent: it's a fire and carbon monoxide risk."
+   ],
+   "key": "Evening routine: brush, loosen, liners out, bag them, feet end. It takes two minutes.",
+   "source": {
+    "name": "REI: winter camping basics",
+    "url": "https://www.rei.com/learn/expert-advice/winter-camping"
+   },
+   "more": {
+    "name": "SectionHiker: winter camping hacks",
+    "url": "https://sectionhiker.com/12-essential-winter-camping-and-backpacking-hacks/"
+   }
+  },
+  {
+   "id": "useful-goose",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1,
+   "title": "Frozen goose for Christmas? Move it to the fridge",
+   "dek": "A big bird needs up to two days to thaw safely. For Thursday's dinner, that means tomorrow.",
+   "body": [
+    "A goose can take [up to 38 hours](https://www.apotheken-umschau.de/gesund-bleiben/ernaehrung/tiefkuehlgans-richtig-auftauen-fuer-ein-weihnachtsessen-ohne-keime-1453679.html) to thaw at 4 degrees, according to Germany's Federal Institute for Risk Assessment. So for dinner on Christmas Eve, put it in the fridge on Tuesday. For Friday, Wednesday morning is fine. Cook it soon after it has thawed.",
+    "Take off the wrapping and set the bird on a rack over a deep tray, so it doesn't sit in its own liquid. Keep everything else away from that liquid and throw it out straight away. Don't thaw it on the counter, by the heater or in warm water. The outside gets warm enough for germs to multiply while the inside is still ice.",
+    "Don't wash the raw bird either, because the splashes spread germs around the sink. Clean your hands, knife and board with hot water and soap before you touch the salad. Then roast until the thickest part has stayed at [70 degrees or more for two minutes](https://lmtvet.bremen.de/sixcms/media.php/13/G%C3%A4nsebraten%20und%20Co.%20in%20der%20Winterzeit.pdf). Check with a thermometer, away from the bone. The same rules work for duck, turkey and chicken."
+   ],
+   "key": "Rack, tray, fridge, two days. No counter, no rinsing, and 70 degrees inside.",
+   "source": {
+    "name": "Apotheken Umschau: thawing a goose safely",
+    "url": "https://www.apotheken-umschau.de/gesund-bleiben/ernaehrung/tiefkuehlgans-richtig-auftauen-fuer-ein-weihnachtsessen-ohne-keime-1453679.html"
+   },
+   "more": {
+    "name": "Food safety office Bremen (PDF)",
+    "url": "https://lmtvet.bremen.de/sixcms/media.php/13/G%C3%A4nsebraten%20und%20Co.%20in%20der%20Winterzeit.pdf"
+   }
+  },
+  {
+   "id": "money-donations",
+   "cat": "useful",
+   "label": "Money",
+   "minutes": 1,
+   "title": "Donating this year? The money must leave by the 31st",
+   "dek": "For your 2026 tax return, the date on your bank statement counts. Up to 300 euros, that statement is the main proof.",
+   "body": [
+    "In Germany, gifts to charities lower your taxable income. What counts is [when the money leaves your account](https://www.leinetal24.de/verbraucher/spenden-absetzen-300-euro-grenze-ohne-spendenbescheinigung-zr-94633663.html). Debited by 31 December, it belongs to 2026. Debited in January, it belongs to 2027. With the holidays in between, send a transfer this week rather than on New Year's Eve.",
+    "Up to 300 euros per payment, you don't need the formal donation receipt. A bank statement showing the names, the date and the amount is normally enough, plus [the charity's note on its tax status](https://www.smartsteuer.de/online/blog/spenden-von-der-steuer-absetzen-was-du-wissen-solltest/), which is often on its website. Don't send these in. Keep them in case the tax office asks.",
+    "Be realistic about the saving. The first [36 euros of special expenses](https://finanztip.de/spenden-als-sonderausgaben/) a year are covered by a lump sum, so a small gift alone changes nothing, unless you have other special expenses such as church tax. Say you give 100 euros and pay a 25 percent marginal rate. Then 64 euros count, and you get about 16 back. If you pay no income tax, there's nothing to reduce. This is general information, not tax advice."
+   ],
+   "key": "Give because you want to. Then save the statement in this year's tax folder.",
+   "source": {
+    "name": "Finanztip: donations as special expenses",
+    "url": "https://finanztip.de/spenden-als-sonderausgaben/"
+   },
+   "more": {
+    "name": "smartsteuer: deducting donations",
+    "url": "https://www.smartsteuer.de/online/blog/spenden-von-der-steuer-absetzen-was-du-wissen-solltest/"
+   }
+  },
+  {
+   "id": "law-lost-parcel",
+   "cat": "concept",
+   "label": "German law",
+   "minutes": 1,
+   "title": "Parcel missing? The shop has to sort it out",
+   "dek": "If you bought from a business, a lost package is the seller's problem, not yours.",
+   "body": [
+    "Your present shows as delivered, but nothing came. If you ordered as a consumer from a business, the seller [carries the risk](https://www.verbraucherzentrale-niedersachsen.de/themen/kaufen-reklamieren/aerger-paketdiensten-ihre-rechte-beschwerdemoeglichkeiten) until the parcel is handed to you. So write to the shop, not only to the carrier. Set a deadline, and two weeks is usually reasonable. The shop can't simply send you off to argue with the delivery company.",
+    "Buying from a private person is different. There, the risk is yours once the parcel is posted, so pay for insured shipping. Carriers may usually leave parcels with a neighbour, but they must tell you, with a card in the letterbox. An online status alone isn't enough. A neighbour who accepts your parcel has to keep it safe.",
+    "Be careful with permission to leave parcels at a chosen spot, called an Abstellgenehmigung. Hamburg's consumer centre says that if something is [stolen from there](https://www.vzhh.de/themen/einkauf-reise-freizeit/online-shopping/weihnachten-wo-ist-mein-paket), you bear the loss. For anything valuable, choose a parcel station instead. If you can't agree with the carrier, the Federal Network Agency runs a dispute service. This is general information, not legal advice."
+   ],
+   "key": "Try it: check your carrier account today for an old drop-off permission you forgot about.",
+   "source": {
+    "name": "Verbraucherzentrale Niedersachsen: parcel trouble",
+    "url": "https://www.verbraucherzentrale-niedersachsen.de/themen/kaufen-reklamieren/aerger-paketdiensten-ihre-rechte-beschwerdemoeglichkeiten"
+   },
+   "more": {
+    "name": "Verbraucherzentrale Hamburg: where is my parcel?",
+    "url": "https://www.vzhh.de/themen/einkauf-reise-freizeit/online-shopping/weihnachten-wo-ist-mein-paket"
+   }
+  },
+  {
+   "id": "munich-balcony",
+   "cat": "concept",
+   "label": "Munich",
+   "minutes": 1,
+   "title": "Free music from the town hall balcony, until Thursday",
+   "dek": "Three more evenings at 5.15 pm, then brass on Christmas Eve at noon. After that, the market packs up.",
+   "body": [
+    "Every evening until Wednesday, musicians play from the balcony of the New Town Hall, above the Christmas market on Marienplatz. It starts at [quarter past five](https://www.muenchen.de/veranstaltungen/konzerte/adventsmusik-live-vom-rathausbalkon), lasts about half an hour and costs nothing. Tonight it's the gay men's choir Philhomoniker and the vocal group Weiß und Blau. Tomorrow brings a string quartet and a German-Italian choir, and Wednesday belongs to Paul Daly and his band.",
+    "On Thursday, Christmas Eve, the Grünwalder Turmbläser play Christmas songs at noon, right after the Glockenspiel. The brass players have closed the season this way since 1985.",
+    "The [market itself](https://www.muenchen.de/christkindlmarkt) is open from 10 am to 9 pm until Wednesday and from 10 am to 2 pm on Thursday, and then it's over for the year. The big tree stays lit until 6 January. If you'd rather have it quieter, go to the nativity market beside Alter Peter."
+   ],
+   "key": "Stand on the far side of the square, away from the stalls. You'll see the balcony, and it's less crowded.",
+   "source": {
+    "name": "muenchen.de: Advent music 2026",
+    "url": "https://www.muenchen.de/veranstaltungen/konzerte/adventsmusik-live-vom-rathausbalkon"
+   },
+   "more": {
+    "name": "muenchen.de: Christkindlmarkt",
+    "url": "https://www.muenchen.de/christkindlmarkt"
+   }
+  },
+  {
+   "id": "skin-snow-spf",
+   "cat": "concept",
+   "label": "Skin care",
+   "minutes": 1,
+   "title": "Acne cream and a ski trip: pack sunscreen",
+   "dek": "In the city you can skip it in December. On snow, with a retinoid on your face, it's worth packing.",
+   "body": [
+    "Everyday life in Germany needs no sun protection in deep winter, says the Federal Office for Radiation Protection, because [UV levels are so low](https://www.pharmazeutische-zeitung.de/auch-im-winter-braucht-die-haut-schutz-manchmal-162173/). Mountains are another matter. Fresh snow reflects up to 90 percent of UV, so your face gets a second dose from below, and UV rises by [about 10 percent per 1,000 metres](https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/sonnenschutz-beim-skifahren/).",
+    "Acne treatment can add to that. Retinoids such as adapalene and tretinoin can [make skin more sensitive to light](https://www.aafp.org/pubs/afp/issues/2025/1100/practice-guidelines-acne-management.html), and US dermatology guidance suggests considering daily sunscreen with them. If you take antibiotic tablets for acne, check the leaflet, since doxycycline is known for the same problem.",
+    "Use factor 30 at least, better 50, with UVA protection. Put it on 20 to 30 minutes before you go out and again every two hours, and remember ears, nose and lips. For acne-prone skin, look for a face product labelled non-comedogenic, meaning less likely to clog pores. Rich cold-weather creams suit the slopes but may be too heavy for daily use. I can't judge your skin, so ask your doctor or pharmacist about your own treatment."
+   ],
+   "key": "UV index 3 or higher means protect your skin. The weather app shows it, even in winter.",
+   "source": {
+    "name": "ADAC: sun protection when skiing",
+    "url": "https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/sonnenschutz-beim-skifahren/"
+   },
+   "more": {
+    "name": "American Family Physician: AAD acne guideline",
+    "url": "https://www.aafp.org/pubs/afp/issues/2025/1100/practice-guidelines-acne-management.html"
+   }
+  },
+  {
+   "id": "net-insulinoma",
+   "cat": "concept",
+   "label": "NET basics",
+   "minutes": 1,
+   "title": "Insulinoma: when a tiny tumour drains your sugar",
+   "dek": "Most pancreatic NETs are silent. This one can look like panic, drunkenness or epilepsy.",
+   "body": [
+    "Some neuroendocrine tumours release hormones. An [insulinoma](https://www.msdmanuals.com/professional/oncology/gastrointestinal-and-pancreatic-neuroendocrine-tumors-nets/insulinoma) makes insulin even when blood sugar is already low. It's rare, at about one in 250,000 people. Typical signs come after hours without food: shaking, sweating and hunger, or confusion, blurred vision, odd behaviour and even seizures. Many people are first thought to have a neurological or psychiatric illness.",
+    "Doctors look for three things together, known as Whipple's triad: symptoms while fasting, low blood sugar during those symptoms, and relief after eating sugar. To confirm it, patients fast in hospital under supervision for up to 72 hours. About 98 percent get symptoms within 48. Blood taken at that moment shows whether the body's own insulin is too high. Never try this at home.",
+    "The outlook is usually good. About 90 percent are benign, and surgery cures about 90 percent of patients. Because many are small, ultrasound from inside the stomach is often what finds them. About one in ten cases belongs to the inherited syndrome MEN1. These figures come from the MSD Manual. This card can't diagnose anyone. Repeated spells like these belong with a doctor, and a person who has a seizure or can't be woken needs 112."
+   ],
+   "key": "Three clues together: symptoms when fasting, low sugar at that moment, better after sugar.",
+   "source": {
+    "name": "MSD Manual: insulinoma",
+    "url": "https://www.msdmanuals.com/professional/oncology/gastrointestinal-and-pancreatic-neuroendocrine-tumors-nets/insulinoma"
+   }
+  },
+  {
+   "id": "quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Five quick questions",
+   "dek": "Answer from memory first, then check.",
+   "quiz": [
+    {
+     "q": "What is the status of OpenAI's Birch and Swinnerton-Dyer proof?",
+     "options": [
+      "Accepted, and the prize has been paid",
+      "The computer check passed, but expert review is still open",
+      "A mistake was found within a day"
+     ],
+     "a": 1,
+     "why": "The Lean version passed outside checks. The written argument still needs review, and the prize needs at least two years after publication."
+    },
+    {
+     "q": "When can a network pack more ideas than it has dimensions?",
+     "options": [
+      "When each idea is rarely active",
+      "When all ideas are active all the time",
+      "Only when it has no filtering step"
+     ],
+     "a": 0,
+     "why": "Rare ideas seldom collide, so the small overlaps can be filtered out."
+    },
+    {
+     "q": "How do you say \"She asked me to buy bread\"?",
+     "options": [
+      "Me preguntó que comprara pan",
+      "Me hizo una pregunta de pan",
+      "Me pidió que comprara pan"
+     ],
+     "a": 2,
+     "why": "Asking someone to do something is pedir que, followed by the subjunctive."
+    },
+    {
+     "q": "In the pole test, the hanging pole lands downhill of the mark. What does that mean?",
+     "options": [
+      "The slope is flatter than 30 degrees",
+      "The slope is exactly 30 degrees",
+      "The slope is steeper than 30 degrees"
+     ],
+     "a": 2,
+     "why": "On the mark is 30 degrees. Every 10 centimetres further down adds roughly 3 degrees."
+    },
+    {
+     "q": "You ordered from an online shop and the parcel vanished on the way. Who has to solve it?",
+     "options": [
+      "The shop",
+      "You",
+      "Your neighbour"
+     ],
+     "a": 0,
+     "why": "When a consumer buys from a business, the seller carries the risk until the parcel is handed over."
+    }
+   ]
+  }
+ ]
+}

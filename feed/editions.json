@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-21",
+  "title": "A million-dollar proof, robot parcels, thawing a goose",
+  "file": "feed/2026-12-21.json",
+  "lessons": [
+   "Superposition in neural networks (toy models)",
+   "Elliptic curves (tangent method, rank, congruent numbers)",
+   "Pedir vs preguntar",
+   "Buñuelos and breaking plates in Oaxaca",
+   "Measuring slope angle with ski poles",
+   "Keeping boots from freezing overnight",
+   "Thawing a goose safely",
+   "Donation deadline and €300 simplified proof",
+   "Lost parcels: seller bears the risk",
+   "Sunscreen on snow with acne treatment",
+   "Insulinoma (Whipple's triad)"
+  ],
+  "audio": true
+ },
+ {
   "date": "2026-12-20",
   "title": "Unwatched AI agents, the longest night, shops shut",
   "file": "feed/2026-12-20.json",
