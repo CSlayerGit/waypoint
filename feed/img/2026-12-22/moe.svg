@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" font-family="Overpass, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="640" height="330" fill="#ffffff"/>
+  <rect x="24" y="140" width="96" height="44" rx="6" fill="#13242e"/>
+  <text x="72" y="167" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">token</text>
+  <line x1="120" y1="162" x2="160" y2="162" stroke="#13242e" stroke-width="2"/>
+  <polygon points="158,156 168,162 158,168" fill="#13242e"/>
+  <rect x="170" y="132" width="100" height="60" rx="6" fill="#ffffff" stroke="#c8106f" stroke-width="2.5"/>
+  <text x="220" y="158" font-size="15" font-weight="700" fill="#c8106f" text-anchor="middle">router</text>
+  <text x="220" y="178" font-size="13" fill="#13242e" text-anchor="middle">picks top 2</text>
+  <g font-size="13" text-anchor="middle">
+    <rect x="330" y="20" width="120" height="28" rx="5" fill="#ffffff" stroke="#9aa3a6" stroke-width="1.5"/><text x="390" y="39" fill="#4a5960">expert 1</text>
+    <rect x="330" y="56" width="120" height="28" rx="5" fill="#a8551b"/><text x="390" y="75" fill="#ffffff" font-weight="700">expert 2</text>
+    <rect x="330" y="92" width="120" height="28" rx="5" fill="#ffffff" stroke="#9aa3a6" stroke-width="1.5"/><text x="390" y="111" fill="#4a5960">expert 3</text>
+    <rect x="330" y="128" width="120" height="28" rx="5" fill="#ffffff" stroke="#9aa3a6" stroke-width="1.5"/><text x="390" y="147" fill="#4a5960">expert 4</text>
+    <rect x="330" y="164" width="120" height="28" rx="5" fill="#ffffff" stroke="#9aa3a6" stroke-width="1.5"/><text x="390" y="183" fill="#4a5960">expert 5</text>
+    <rect x="330" y="200" width="120" height="28" rx="5" fill="#ffffff" stroke="#9aa3a6" stroke-width="1.5"/><text x="390" y="219" fill="#4a5960">expert 6</text>
+    <rect x="330" y="236" width="120" height="28" rx="5" fill="#a8551b"/><text x="390" y="255" fill="#ffffff" font-weight="700">expert 7</text>
+    <rect x="330" y="272" width="120" height="28" rx="5" fill="#ffffff" stroke="#9aa3a6" stroke-width="1.5"/><text x="390" y="291" fill="#4a5960">expert 8</text>
+  </g>
+  <line x1="270" y1="155" x2="330" y2="70" stroke="#c8106f" stroke-width="2.5"/>
+  <line x1="270" y1="170" x2="330" y2="250" stroke="#c8106f" stroke-width="2.5"/>
+  <line x1="450" y1="70" x2="500" y2="155" stroke="#a8551b" stroke-width="2.5"/>
+  <line x1="450" y1="250" x2="500" y2="170" stroke="#a8551b" stroke-width="2.5"/>
+  <rect x="500" y="132" width="116" height="60" rx="6" fill="#3a6a2c"/>
+  <text x="558" y="158" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">weighted</text>
+  <text x="558" y="178" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">sum</text>
+  <text x="24" y="250" font-size="13" fill="#13242e">Grey experts sit idle</text>
+  <text x="24" y="268" font-size="13" fill="#13242e">for this token. Every</text>
+  <text x="24" y="286" font-size="13" fill="#13242e">expert is stored, but</text>
+  <text x="24" y="304" font-size="13" fill="#13242e">only a few are computed.</text>
+</svg>

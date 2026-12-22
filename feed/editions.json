@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-22",
+  "title": "Runaway AI agents, a stair-climbing robot, gift tax",
+  "file": "feed/2026-12-22.json",
+  "lessons": [
+   "Goal misgeneralization (CoinRun)",
+   "Mixture of experts (sparse routing)",
+   "Future of probability (¿Dónde estará?)",
+   "Hand-width daylight estimate",
+   "Dark adaptation and red light",
+   "Trucker's hitch",
+   "Recovery position",
+   "Gift tax allowances and ten-year rule",
+   "Rail passenger rights (EU 2021/782)",
+   "Isotretinoin",
+   "Gastrinoma (Zollinger-Ellison)"
+  ],
+  "audio": true
+ },
+ {
   "date": "2026-12-21",
   "title": "A million-dollar proof, robot parcels, thawing a goose",
   "file": "feed/2026-12-21.json",

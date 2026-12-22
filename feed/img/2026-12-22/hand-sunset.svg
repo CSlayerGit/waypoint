@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" font-family="Overpass, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="640" height="320" fill="#ffffff"/>
+  <line x1="24" y1="262" x2="616" y2="262" stroke="#13242e" stroke-width="2.5"/>
+  <text x="24" y="290" font-size="14" fill="#13242e">horizon</text>
+  <circle cx="250" cy="72" r="22" fill="#a8551b"/>
+  <text x="285" y="70" font-size="14" fill="#a8551b">sun</text>
+  <g>
+    <rect x="200" y="96" width="100" height="40" rx="18" fill="#f4e6dc" stroke="#13242e" stroke-width="2"/>
+    <rect x="200" y="138" width="100" height="40" rx="18" fill="#f4e6dc" stroke="#13242e" stroke-width="2"/>
+    <rect x="200" y="180" width="100" height="40" rx="18" fill="#f4e6dc" stroke="#13242e" stroke-width="2"/>
+    <rect x="200" y="222" width="100" height="40" rx="18" fill="#f4e6dc" stroke="#13242e" stroke-width="2"/>
+  </g>
+  <g font-size="14" fill="#13242e">
+    <text x="312" y="121">1 hour</text>
+    <text x="312" y="163">45 min</text>
+    <text x="312" y="205">30 min</text>
+    <text x="312" y="247">15 min</text>
+  </g>
+  <text x="168" y="185" font-size="14" fill="#13242e" text-anchor="end">arm straight,</text>
+  <text x="168" y="203" font-size="14" fill="#13242e" text-anchor="end">fingers flat</text>
+  <text x="400" y="110" font-size="15" font-weight="700" fill="#c8106f">Count fingers from</text>
+  <text x="400" y="130" font-size="15" font-weight="700" fill="#c8106f">horizon to sun:</text>
+  <text x="400" y="154" font-size="14" fill="#13242e">each is roughly 15 minutes</text>
+  <text x="400" y="174" font-size="14" fill="#13242e">of light. Here, about an hour.</text>
+  <text x="400" y="206" font-size="13" fill="#4a5960">A rough guide only: it varies</text>
+  <text x="400" y="224" font-size="13" fill="#4a5960">with latitude, season and hand</text>
+  <text x="400" y="242" font-size="13" fill="#4a5960">size, so keep a safety margin.</text>
+</svg>

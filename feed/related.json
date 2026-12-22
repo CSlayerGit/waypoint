@@ -4246,6 +4246,380 @@
     "s": 0.172,
     "by": "auto"
    }
+  ],
+  "2026-12-22|camp-truckers-hitch": [
+   {
+    "d": "2026-12-19",
+    "id": "camp-snow-pitch",
+    "t": "Pitching on snow: stamp, wait, then build a wall",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.119,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "camp-deadman",
+    "t": "Deadman anchors: pitch a tent where pegs won't hold",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.223,
+    "by": "auto"
+   }
+  ],
+  "2026-12-22|concept-moe": [
+   {
+    "d": "2026-11-38",
+    "id": "x-oss-magnitude",
+    "t": "Magnitude: big open models on the PC you already own",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.263,
+    "by": "auto"
+   }
+  ],
+  "2026-12-22|es-futuro-probabilidad": [
+   {
+    "d": "2026-12-16",
+    "id": "es-si-clauses",
+    "t": "Si tuviera tiempo: Spanish's three kinds of if",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.201,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "es-llevar",
+    "t": "Llevo dos años: saying how long with llevar",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.188,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "es-cuando",
+    "t": "Cuando llegues: the subjunctive for things not yet done",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.187,
+    "by": "auto"
+   }
+  ],
+  "2026-12-22|field-hand-sunset": [
+   {
+    "d": "2026-11-38",
+    "id": "x-field-daylight",
+    "t": "Short days: set a turnaround time before you start",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.294,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "field-north-stars",
+    "t": "Find north by the stars on the longest night",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.197,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-20",
+    "id": "concept-solstice",
+    "t": "Tomorrow is the shortest day, but not the darkest evening",
+    "l": "Concept",
+    "c": "concept",
+    "s": 0.196,
+    "by": "auto"
+   }
+  ],
+  "2026-12-22|field-night-vision": [
+   {
+    "d": "2026-12-18",
+    "id": "field-north-stars",
+    "t": "Find north by the stars on the longest night",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.15,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-19",
+    "id": "field-distress",
+    "t": "Six signals a minute: the Alpine distress call",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.183,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-field-daylight",
+    "t": "Short days: set a turnaround time before you start",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.182,
+    "by": "auto"
+   }
+  ],
+  "2026-12-22|law-rail-rights": [
+   {
+    "d": "2026-12-20",
+    "id": "money-dticket",
+    "t": "Deutschlandticket: €66.80 from January, or €46.80",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.2,
+    "by": "auto"
+   }
+  ],
+  "2026-12-22|money-gift-tax": [
+   {
+    "d": "2026-12-21",
+    "id": "money-donations",
+    "t": "Donating this year? The money must leave by the 31st",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.285,
+    "by": "auto"
+   }
+  ],
+  "2026-12-22|munich-hellabrunn": [
+   {
+    "d": "2026-11-38",
+    "id": "x-munich-skate",
+    "t": "Ice skating in Munich: two rinks to try",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.175,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "munich-umland-markets",
+    "t": "Last Advent weekend: Christmas markets out of town",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.17,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-21",
+    "id": "munich-balcony",
+    "t": "Free music from the town hall balcony, until Thursday",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.158,
+    "by": "auto"
+   }
+  ],
+  "2026-12-22|net-gastrinoma": [
+   {
+    "d": "2026-12-21",
+    "id": "net-insulinoma",
+    "t": "Insulinoma: when a tiny tumour drains your sugar",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.284,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "net-cga",
+    "t": "Chromogranin A: the NET marker a stomach pill can fool",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.282,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-19",
+    "id": "net-men1",
+    "t": "When a pancreatic NET runs in the family: MEN1",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.266,
+    "by": "auto"
+   }
+  ],
+  "2026-12-22|news-eim1": [
+   {
+    "d": "2026-12-14",
+    "id": "news-game-decoys",
+    "t": "Planted video games slowed down AI hacking agents",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.212,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-20",
+    "id": "news-oversight",
+    "t": "OpenAI's researchers often miss what their agents did",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.208,
+    "by": "auto"
+   }
+  ],
+  "2026-12-22|oss-voicestudio": [
+   {
+    "d": "2026-12-20",
+    "id": "oss-anarlog",
+    "t": "Anarlog: meeting notes without a bot in the call",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.263,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-21",
+    "id": "oss-immich",
+    "t": "Immich: your own Google Photos, on your own machine",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.213,
+    "by": "auto"
+   }
+  ],
+  "2026-12-22|robot-agility": [
+   {
+    "d": "2026-11-38",
+    "id": "x-robot-digit",
+    "t": "A humanoid joins Air Force aircraft inspections",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.287,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "robot-faraday",
+    "t": "Faraday Future quits cars to bet on robots",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.236,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-13",
+    "id": "robot-calvin",
+    "t": "Wandercraft's Calvin hauls two tonnes in two hours",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.211,
+    "by": "auto"
+   }
+  ],
+  "2026-12-22|robot-supersonic": [
+   {
+    "d": "2026-12-20",
+    "id": "robot-workspace-memory",
+    "t": "A robot that remembers which drawer was open",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.237,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "robot-cogact2",
+    "t": "CogACT2 learns robot moves from still photos",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.201,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "robot-anyshot",
+    "t": "Humanoid robots sink 50 basketball shots in a row",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.197,
+    "by": "auto"
+   }
+  ],
+  "2026-12-22|skin-isotretinoin": [
+   {
+    "d": "2026-12-08",
+    "id": "skin-acne",
+    "t": "Acne: what the dermatology guideline recommends",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.265,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-20",
+    "id": "skin-clascoterone",
+    "t": "Clascoterone: a cream that blocks acne's hormone signal",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.263,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-16",
+    "id": "skin-antibiotics",
+    "t": "Acne antibiotics: never alone, always with benzoyl peroxide",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.251,
+    "by": "auto"
+   }
+  ],
+  "2026-12-22|theory-goal-misgen": [
+   {
+    "d": "2026-12-14",
+    "id": "theory-noisy-tv",
+    "t": "The noisy-TV problem: when curiosity gets stuck",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.202,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "theory-hallucinate",
+    "t": "Why language models guess: hallucination as a grading bug",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.188,
+    "by": "auto"
+   }
+  ],
+  "2026-12-22|useful-recovery": [
+   {
+    "d": "2026-12-07",
+    "id": "useful-cpr",
+    "t": "Hands-only CPR: five steps that save lives",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.321,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-19",
+    "id": "useful-seizure",
+    "t": "Seizure: cushion the head, time it, don’t hold on",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.296,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-16",
+    "id": "useful-anaphylaxis",
+    "t": "Anaphylaxis: adrenaline into the thigh, straight away",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.25,
+    "by": "auto"
+   }
   ]
  },
  "rejected": [
@@ -4501,7 +4875,19 @@
   "2026-12-21|theory-superposition > 2026-12-09|theory-diffusion",
   "2026-12-21|theory-superposition > 2026-12-20|theory-debate",
   "2026-12-21|useful-goose > 2026-12-12|useful-ice",
-  "2026-12-21|useful-goose > 2026-12-13|useful-frostbite"
+  "2026-12-21|useful-goose > 2026-12-13|useful-frostbite",
+  "2026-12-22|camp-truckers-hitch > 2026-11-38|x-camp-condensation",
+  "2026-12-22|camp-truckers-hitch > 2026-12-16|camp-melt-snow",
+  "2026-12-22|concept-moe > 2026-11-38|x-wer",
+  "2026-12-22|concept-moe > 2026-12-13|concept-audio-tokens",
+  "2026-12-22|field-night-vision > 2026-12-09|field-groedel",
+  "2026-12-22|law-rail-rights > 2026-12-10|law-tyres",
+  "2026-12-22|law-rail-rights > 2026-12-16|law-weihnachtsgeld",
+  "2026-12-22|money-gift-tax > 2026-12-09|money-handwerker",
+  "2026-12-22|money-gift-tax > 2026-12-11|money-pauschbetrag",
+  "2026-12-22|news-eim1 > 2026-12-07|news-crypto",
+  "2026-12-22|oss-voicestudio > 2026-12-12|oss-openworker",
+  "2026-12-22|theory-goal-misgen > 2026-12-08|theory-detect"
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }
