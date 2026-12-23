@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-23",
+ "title": "Opus 5.6, a 400-robot classroom and butterflies",
+ "cards": [
+  {
+   "id": "news-opus56",
+   "cat": "news",
+   "label": "AI news",
+   "minutes": 1.5,
+   "title": "Claude Opus 5.6 lands, and hands some topics back",
+   "dek": "Anthropic's new models top its own benchmark table, while OpenAI keeps its strongest model for a few partners.",
+   "body": [
+    "On Monday, Anthropic released [Claude Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) at unchanged prices: 4 dollars per million input tokens and 20 per million output for Opus, half that for Sonnet. Sonnet 5.6 becomes the default for free users. On Anthropic's own table, Opus 5.6 scores 57.6 percent on the FrontierCode 2.0 coding test, against 44.1 for OpenAI's GPT-6.3 Astra. These are company-reported numbers, not independent tests.",
+    "The bigger talking point is a set of safeguards. Some requests in biology, cryptography and advanced maths are handed to an older model, and on Opus so is work on pretraining large language models. Anthropic estimates the pretraining block touches fewer than 0.1 percent of sessions, but [critics called it anticompetitive](https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/), and Hugging Face's chief executive called it a very bad decision. Anthropic says it would rather start too strict.",
+    "The same day, OpenAI opened a programme called Voyager that gives a few partners, including AMD, Shopify and Epic Games, access to [GPT-Ada](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/), an unreleased model it says excels at chip design, low-level kernel code and robot control. There's no public release, and the impressive results come from OpenAI's own internal tests.",
+    "If you install agent skills, take care: the security firm JFrog has found around 10,000 fake ones listed on the skills.sh directory. Their instructions make a coding agent quietly run a script that, on Windows, installs a stealer for passwords, cookies and crypto wallets. Vercel, which runs the directory, has [delisted the main hosting source](https://aicoder.com/news/news-20261222-jfrog-leaderboardcoup-skills-sh-malicious-skills), according to one report."
+   ],
+   "key": "Treat launch-day benchmark tables as claims, and never let an agent run a skill's setup script you haven't read.",
+   "source": {
+    "name": "Anthropic: Introducing Claude Opus 5.6 and Sonnet 5.6",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   "more": {
+    "name": "TechCrunch: OpenAI wants partners for GPT-Ada",
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+   }
+  },
+  {
+   "id": "robot-figure-loop",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "Figure trains 400 humanoids at once, every five minutes",
+   "dek": "Its new facility turns a fleet loading dishwashers into one big learning loop, the company says.",
+   "body": [
+    "On Tuesday, Figure's chief executive showed off what the company calls The Loop: a facility where [400 of its Figure 03 humanoids](https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404) work autonomously, loading dishwashers. Figure describes it as the largest research site of its kind for reinforcement learning in the real world, at fleet scale.",
+    "The idea: every few minutes, each robot uploads its successes and failures. Figure fine-tunes its model on that data and pushes the update back to all 400 robots over the air, a cycle the company puts at about five minutes. It can also split the fleet into groups to test different learning methods side by side.",
+    "Some context. Figure says its BotQ factory reached [one robot an hour](https://figure.ai/news/ramping-figure-03-production) in April, after delivering more than 350, so a fleet this size is plausible. But the five-minute loop comes from the company's own video and statements, and no outside group has measured how much the robots actually improve. Loading a dishwasher was a task Figure first demonstrated in 2025."
+   ],
+   "key": "Fleet learning means one robot's mistake can become every robot's lesson within minutes, if Figure's claims hold up.",
+   "source": {
+    "name": "Gizmodo: Figure's new research facility",
+    "url": "https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404"
+   },
+   "more": {
+    "name": "Figure: Ramping Figure 03 production",
+    "url": "https://figure.ai/news/ramping-figure-03-production"
+   }
+  },
+  {
+   "id": "robot-kawasaki-foxconn",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "Kawasaki and Foxconn plan a robot company in Taiwan",
+   "dek": "The partners behind a nursing-assistant robot want to sell semi-humanoids to factories and hospitals.",
+   "body": [
+    "On Tuesday, Kawasaki Heavy Industries signed a memorandum with Foxconn and its affiliate Pan-International to set up a joint venture in Taiwan for AI-driven robots, according to a [robotics news tracker](https://whyhumanoid.com/news/2026/) citing Kawasaki's announcement. A Foxconn venture fund and Pan-International would hold 51 percent, Kawasaki the other 49.",
+    "The first products are meant to be semi-humanoids, robots with a humanlike upper body, for manufacturing and healthcare. The plan is to sell or lease them together with integration, maintenance and subscriptions to the AI agents that run them. That turns a one-off machine sale into recurring revenue, the same direction much of the industry is taking.",
+    "It builds on earlier work: in 2025 the two companies showed Nurabot, a nursing-assistant robot that fetches supplies on hospital wards in Taiwan. For now this is an agreement to form a company, not a working fleet, and the report gives no investment figures or launch dates."
+   ],
+   "key": "Watch the business model: robots leased with AI subscriptions may matter more than any single robot design.",
+   "source": {
+    "name": "Why Humanoid? Robotics news, 22 December",
+    "url": "https://whyhumanoid.com/news/2026/"
+   }
+  },
+  {
+   "id": "oss-gnm",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "minutes": 1,
+   "title": "GNM: Google's open 3D model of the human head",
+   "dek": "A free, adjustable digital head for animation, avatars and research, trending on GitHub this week.",
+   "image": {
+    "src": "https://opengraph.githubassets.com/1/google/GNM",
+    "alt": "GitHub preview card for the google/GNM repository, showing the project name, its description and repository statistics",
+    "width": 1200,
+    "height": 600,
+    "credit": "google/GNM",
+    "creditUrl": "https://github.com/google/GNM"
+   },
+   "body": [
+    "[GNM](https://github.com/google/GNM), short for Generative aNthropometric Model, is a parametric human head: a 3D mesh you steer with numbers. One set of values decides who the person looks like, another their expression, plus neck and eye rotations, and all zeros give a neutral face. It even models the eyeballs, teeth and tongue. It gained about 1,800 stars in a single day on GitHub's trending list this week.",
+    "Why it's useful: animators, game makers and researchers can generate endless varied heads, fit them to scans and drive avatars. A preview add-on rebuilds a GNM head from photos or video, and a body model is in preview too. Google says its models use only consented or synthetic data, and that the fitted values are meant for animation, not for identifying people.",
+    "To try it, clone the repository and run `pip install -e .` with Python 3.13, then load the head model, which downloads its weights; there are back ends for NumPy, JAX, PyTorch and TensorFlow. Or skip the setup and open Google's [demo notebook on Kaggle](https://www.kaggle.com/code/google/gnm-head-demo) in your browser. The code and the model weights are both under the Apache 2.0 licence.",
+    "Also trending: TECHO5, open firmware that turns old Echo Show and Echo Dot speakers into local Home Assistant voice satellites, if you're willing to unlock and reflash them."
+   ],
+   "key": "Try it: open the Kaggle demo, then change one identity value and one expression value to see what each one controls.",
+   "source": {
+    "name": "google/GNM on GitHub",
+    "url": "https://github.com/google/GNM"
+   },
+   "more": {
+    "name": "HuskerMinion/techo5",
+    "url": "https://github.com/HuskerMinion/techo5/wiki"
+   }
+  },
+  {
+   "id": "theory-specdec",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "minutes": 1.5,
+   "title": "Speculative decoding: faster answers, identical output",
+   "dek": "A small model guesses ahead, a big one checks, and a neat rule keeps the result exactly the same.",
+   "body": [
+    "Language models write one token at a time, and every step reads billions of weights from memory. For a single request the chip mostly waits on memory, not on maths. [Speculative decoding](https://proceedings.mlr.press/v202/leviathan23a.html) puts that idle compute to work: a small, fast draft model guesses several tokens ahead, then the big target model checks all the guesses in one parallel pass, at about the cost of producing a single token.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-23/specdec.svg",
+      "kind": "diagram",
+      "alt": "Three rows. Top: a small draft model proposes five tokens, the, cat, sat, in, a. Middle: the big target model checks all five in one forward pass. Bottom: the, cat and sat are accepted in green, in is replaced by on in pink, and the last guess is dropped",
+      "width": 640,
+      "height": 330,
+      "caption": "One big-model pass can confirm several cheap guesses at once."
+     }
+    },
+    "The clever part is the acceptance rule. For each guessed token, compare the big model's probability p with the draft's probability q. If p is at least q, keep it; if not, keep it with probability p divided by q. At the first rejection, sample a replacement from the leftover distribution, where p exceeds q, and discard the rest of the draft. The maths works out so the output follows the big model's distribution exactly.",
+    "The 2023 paper that introduced the idea reported two to three times faster output from the T5-XXL model, with identical results. Newer drafters push further: [DFlash](https://arxiv.org/html/2602.06036v1) drafts a whole block in one pass and reports over six times, and Liquid AI says its DSpark drafters reach up to about 3.2 times on a data-centre GPU and 2.9 on a MacBook."
+   ],
+   "key": "A better draft model changes only how many guesses get accepted, never what the big model would have said.",
+   "source": {
+    "name": "Leviathan et al.: Fast Inference from Transformers via Speculative Decoding (ICML 2023)",
+    "url": "https://proceedings.mlr.press/v202/leviathan23a.html"
+   },
+   "more": {
+    "name": "Liquid AI: LFM2.5-DSpark drafters",
+    "url": "https://www.liquid.ai/blog/lfm2.5-dspark"
+   }
+  },
+  {
+   "id": "concept-git-sha256",
+   "cat": "concept",
+   "label": "Concept",
+   "minutes": 1.5,
+   "title": "Why Git is changing how it names everything",
+   "dek": "Git 2.98 is out, and Git 3.0 will switch new repositories from SHA-1 to SHA-256 hashes.",
+   "body": [
+    "Git doesn't name things by their path. It stores each file, each folder listing and each commit as an object, and names it by a cryptographic hash of its contents. A commit names its folder tree and its parent commit, so one commit hash vouches for the entire history behind it. Change a single byte anywhere and every name up the chain changes.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-23/git-hash.svg",
+      "kind": "diagram",
+      "alt": "A commit box points to a tree box, which points to two file boxes, README and app.py. The edited app.py is highlighted with a new name. Below, two panels compare SHA-1, 160 bits or 40 hex characters, with SHA-256, 256 bits or 64 hex characters, the Git 3.0 default",
+      "width": 640,
+      "height": 320,
+      "caption": "Content addressing: names come from contents, so tampering shows."
+     }
+    },
+    "Since 2005 those names have been SHA-1 hashes: 160 bits, written as 40 hexadecimal characters. In 2017, researchers produced the [first practical SHA-1 collision](https://shattered.io/), two different PDF files with the same hash. Git added collision detection, but the lasting fix is SHA-256: 256 bits, or 64 characters, with no known practical attack.",
+    "[Git 2.98](https://www.phoronix.com/news/Git-2.98-Released), released on Monday, is one of the last versions before 3.0. That release will make SHA-256 the default for new repositories, store branch names in the newer reftable format and require Rust to build Git. Existing SHA-1 repositories keep working, but a SHA-1 and a SHA-256 repository can't yet push to or pull from each other directly. [One report](https://commandlinux.com/news/git-2-98-lays-groundwork-for-git-3-0-with-sha-256-as-default-hash/) expects 3.0 around April 2027; Git itself names no date."
+   ],
+   "key": "A name made from a hash is only as trustworthy as the hash, which is why Git is moving on before SHA-1 weakens further.",
+   "source": {
+    "name": "Phoronix: Git 2.98 released",
+    "url": "https://www.phoronix.com/news/Git-2.98-Released"
+   },
+   "more": {
+    "name": "CommandLinux: Git 2.98 and the road to SHA-256",
+    "url": "https://commandlinux.com/news/git-2-98-lays-groundwork-for-git-3-0-with-sha-256-as-default-hash/"
+   }
+  },
+  {
+   "id": "es-soler",
+   "cat": "language",
+   "label": "Spanish",
+   "minutes": 1,
+   "title": "Soler: the Spanish verb for what you usually do",
+   "dek": "Suelo cenar tarde. One small verb covers both 'usually' and 'used to'.",
+   "body": [
+    "Spanish has a handy verb for habits: [soler](https://www.rae.es/dpd/soler), always followed by an infinitive. Suelo cenar tarde means I usually have dinner late. It changes o to ue in the stressed forms, just like mover: suelo, sueles, suele, solemos, soléis, suelen.",
+    "In the imperfect it becomes the natural way to say used to: solía, solías, solía, solíamos, solíais, solían. De pequeña solía pasar la Navidad en el pueblo: as a child I used to spend Christmas in the village. Aquí solía haber una panadería: there used to be a bakery here.",
+    "Soler is a defective verb. The Royal Spanish Academy notes it isn't used in the future, the conditional or the imperative, and the perfect form is very rare. For habits in those tenses, switch to an adverb such as normalmente or por lo general. It works for things as well as people: en enero suele hacer mucho frío, January is usually very cold."
+   ],
+   "key": "Try it: describe your Christmas Eve in three sentences that start with En Nochebuena solemos.",
+   "source": {
+    "name": "RAE, Diccionario panhispánico de dudas: soler",
+    "url": "https://www.rae.es/dpd/soler"
+   },
+   "more": {
+    "name": "BaseLang: how to use soler",
+    "url": "https://baselang.com/blog/basic-grammar/the-spanish-verb-soler"
+   }
+  },
+  {
+   "id": "field-fatwood",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Fatwood: the pine that lights even when it's wet",
+   "dek": "Resin-soaked wood from old pine stumps is nature's fire starter, and winter is a good time to look for it.",
+   "body": [
+    "[Fatwood](https://en.wikipedia.org/wiki/Fatwood), Kienholz in German, is pine heartwood saturated with resin. After a pine dies or is felled, resin concentrates in the stump and roots and where big branches join the trunk. The wood around it may rot away, but the resin-soaked core stays hard for years. In Central Europe, the Scots pine is the tree to look for.",
+    "Check old pine stumps and the bases of dead branches. Good fatwood is heavy for its size, amber to reddish brown, and smells strongly of turpentine when you cut it. Fresh pieces feel sticky; old ones are hard and dry. Take it only from dead wood, never cut into a living tree, ask before taking anything from private or protected land, and check local rules before lighting a fire.",
+    "Because resin repels water, a piece that has sat in the rain still burns. [Scrape the back of your knife](https://paulkirtley.co.uk/2025/fatwood/) across it at a right angle to build a little pile of fine resinous dust that catches a ferro rod spark, or carve thin curls that light from a match. It burns hot and sooty, so let it burn down before you cook over the fire."
+   ],
+   "key": "Try it: on your next walk, scratch a dead pine stump and sniff; a sharp turpentine smell means you've found fire starter.",
+   "source": {
+    "name": "Paul Kirtley: Fatwood",
+    "url": "https://paulkirtley.co.uk/2025/fatwood/"
+   },
+   "more": {
+    "name": "Wikipedia: Fatwood",
+    "url": "https://en.wikipedia.org/wiki/Fatwood"
+   }
+  },
+  {
+   "id": "field-inversion",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Grey in Munich? Climb above the fog lid",
+   "dek": "In a winter high, cold air pools in the lowlands under a layer of fog while the hilltops bask in sunshine.",
+   "body": [
+    "Under a winter high, long nights let cold, heavy air collect near the ground, and the short days can't warm it again. Warmer air sits on top like a lid, so nothing mixes: this is a [temperature inversion](https://wetter.net/wetterlexikon/eintrag/inversion). Moisture gathers under the lid and condenses into Hochnebel, the flat grey layer that can hang over the Bavarian lowlands for days.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-23/inversion.svg",
+      "kind": "diagram",
+      "alt": "A mountain rises through a flat grey fog layer. Below the fog, the valley is labelled cold, about 3 degrees, damp and icy. Above the fog, in sunshine, the air is labelled warmer, about 9 degrees",
+      "width": 640,
+      "height": 340,
+      "caption": "The fog is a lid, not a ceiling: its top is often only a few hundred metres up."
+     }
+    },
+    "That layer is usually only a few hundred metres thick. In one [weather-balloon example](https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/5979/ueber-den-wolken), the air warmed from about 3 to 9 degrees within a few tens of metres at roughly 540 metres up. Climb through it and you step into sunshine, with the fog spread below like a sea, while the valley stays dim and cold.",
+    "To plan, look at mountain webcams in the morning or at a satellite picture: if summits poke out of a white blanket, choose a hike that ends above it. Expect damp or icy paths inside the fog, and remember you'll walk back down into early dusk, sooner than the bright summit suggests."
+   ],
+   "key": "On a grey high-pressure day, check a mountain webcam: if the summits are sunny, a short climb buys you hours of sun.",
+   "source": {
+    "name": "wetterdienst.de: Über den Wolken",
+    "url": "https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/5979/ueber-den-wolken"
+   },
+   "more": {
+    "name": "wetter.net: Inversion",
+    "url": "https://wetter.net/wetterlexikon/eintrag/inversion"
+   }
+  },
+  {
+   "id": "camp-wild-bavaria",
+   "cat": "field",
+   "label": "Camping",
+   "minutes": 1,
+   "title": "Wild camping in Bavaria: what's actually allowed",
+   "dek": "You may walk almost anywhere, but pitching a tent needs the landowner's permission.",
+   "body": [
+    "Bavaria's nature law gives everyone a broad right to roam on open land, but [that right doesn't include camping](https://www.bergwelten.com/a/wildcampen-in-bayern-das-musst-du-wissen). Pitching a tent, or sleeping in a camper van, needs the landowner's express permission, in the woods or anywhere else. The German Alpine Club says the same for the whole country.",
+    "A bivouac is different. The [Alpine Club](https://www.alpenverein.de/uebernachten-am-berg) describes it as an unplanned emergency night in the mountains, without a tent, forced by injury, bad weather or darkness that makes a safe descent impossible. It warns that a planned bivouac is treated like camping in many regions. In nature reserves, fines can reach 2,500 euros.",
+    "The legal option is a trekking site: a simple pitch in the forest, booked online for about 5 to 10 euros a night, in the Spessart, Frankenwald, Oberpfälzer Wald and Steigerwald. And if you're ever caught out for real, keep noise down, go to the toilet at least 50 metres from water, and leave no trace."
+   ],
+   "key": "For a legal night in the wild, book a Bavarian trekking site or ask the landowner; a bivouac is for emergencies.",
+   "source": {
+    "name": "Bergwelten: Wildcampen in Bayern",
+    "url": "https://www.bergwelten.com/a/wildcampen-in-bayern-das-musst-du-wissen"
+   },
+   "more": {
+    "name": "DAV: Übernachten im Freien in den Alpen",
+    "url": "https://www.alpenverein.de/uebernachten-am-berg"
+   }
+  },
+  {
+   "id": "useful-heart-attack",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1,
+   "title": "Christmas Eve, 10 pm: know a heart attack's signs",
+   "dek": "Heart attacks peak on Christmas Eve. Here's what to do while you wait for 112.",
+   "body": [
+    "A [Swedish registry study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6289164/) of 283,014 heart attacks between 1998 and 2013 found the risk on Christmas Eve was 37 percent higher than in the weeks around it, peaking at about 10 pm. Christmas Day was 29 percent higher. People over 75 and those with diabetes or known heart disease were most affected. It shows a link, not a cause; the authors suspect outside triggers in vulnerable people.",
+    "Typical signs are pain, pressure or tightness in the chest, often spreading to an arm, the jaw, neck or back, with breathlessness, sweating or nausea. Women, older people and people with diabetes more often have vaguer symptoms, such as breathlessness or sudden exhaustion. Don't wait to see if it passes: call 112 straight away.",
+    "The UK version of the [2025 European first aid guidelines](https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines) says: reassure the person, sit or lie them comfortably, and give an adult 300 milligrams of aspirin to chew as soon as possible, unless they're allergic to it. Help them use their own angina spray if they have one, and stay with them. If they collapse and stop breathing normally, start CPR and send someone for a defibrillator. A first aid course makes this automatic."
+   ],
+   "key": "Chest pain with sweating or breathlessness means 112 now; then sit them down and offer 300 milligrams of aspirin to chew if they're not allergic.",
+   "source": {
+    "name": "Resuscitation Council UK: First aid guidelines 2025",
+    "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines"
+   },
+   "more": {
+    "name": "BMJ 2018: Christmas and heart attacks (SWEDEHEART)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289164/"
+   }
+  },
+  {
+   "id": "money-vouchers",
+   "cat": "useful",
+   "label": "Money",
+   "minutes": 1,
+   "title": "Got a voucher from 2023? Spend it by 31 December",
+   "dek": "German vouchers without a valid printed date lapse three years after the end of the year they were bought.",
+   "body": [
+    "In Germany, a gift voucher without an expiry date falls under the regular [three-year limitation period](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gutscheine-als-geschenk-so-lange-sind-sie-gueltig-13861), and the clock starts at the end of the year it was bought. So a voucher bought at any point in 2023 can be redeemed until 31 December 2026, next Thursday. After that, the shop may refuse it.",
+    "Shops may print a shorter period, but not an unreasonably short one: consumer advisers say three to six months shouldn't be accepted, and a Munich appeal court rejected one year on a gift voucher for goods. If a printed date is invalid, the three years apply. If a valid printed date has passed but the three years haven't, advisers argue you can claim the value back, minus the shop's lost profit, though courts disagree.",
+    "Vouchers for a specific event, such as one theatre production, can fairly end with its run. There's no right to cash out a valid voucher, but you can usually spend it in parts, with the rest noted. If a shop goes bust, you become just one of its many creditors, so don't sit on vouchers from struggling businesses."
+   ],
+   "key": "Check your drawer today: any voucher bought in 2023 is worth spending before New Year's Eve.",
+   "source": {
+    "name": "Verbraucherzentrale: Gutscheine als Geschenk",
+    "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gutscheine-als-geschenk-so-lange-sind-sie-gueltig-13861"
+   },
+   "more": {
+    "name": "Verbraucherzentrale Niedersachsen: Gültigkeit von Gutscheinen",
+    "url": "https://www.verbraucherzentrale-niedersachsen.de/themen/kaufen-reklamieren/produkte-kaufen/gueltigkeitsdauer-von-gutscheinen-regeln-ausnahmen-tipps-bei-problemen"
+   }
+  },
+  {
+   "id": "law-sick-on-leave",
+   "cat": "concept",
+   "label": "German law",
+   "minutes": 1,
+   "title": "Ill over the holidays? Your leave days can come back",
+   "dek": "Days you're sick during approved leave don't count as holiday, if a doctor confirms them.",
+   "body": [
+    "If you fall ill during approved leave, the days you're unfit for work don't count as holiday, under section 9 of the Bundesurlaubsgesetz, the Federal Leave Act. The condition is a doctor's certificate. [With it, the leave days are kept](https://www.tk.de/firmenkunden/service/gesund-arbeiten/betriebliche-gesundheitsfoerderung/krank-im-urlaub-was-rechtlich-gilt-2068296), and you take them later at a time agreed with your employer. Without it, they're gone, even if you really were in bed.",
+    "Tell your employer straight away, just as on a normal workday. In Germany the doctor reports the sick note electronically, but that system doesn't work abroad, so if you fall ill outside Germany, get a local certificate stating you're unfit for work and send it yourself. Advice sites recommend getting it from the very first day of illness.",
+    "One trap: your holiday isn't extended automatically. If you recover on your last planned day off, you're back at work the next working day, unless you agree otherwise. And if you're already ill before you set off, avoid anything that could slow your recovery; a doctor's note saying the trip is fine can help."
+   ],
+   "key": "Sick on a day you'd booked as leave? See a doctor that day and tell your employer, and the day goes back into your account.",
+   "source": {
+    "name": "TK: Krank im Urlaub, was rechtlich gilt",
+    "url": "https://www.tk.de/firmenkunden/service/gesund-arbeiten/betriebliche-gesundheitsfoerderung/krank-im-urlaub-was-rechtlich-gilt-2068296"
+   },
+   "more": {
+    "name": "Finanztip: Erkrankung im Urlaub",
+    "url": "https://finanztip.de/arbeitsvertrag/erkrankung-im-urlaub/"
+   }
+  },
+  {
+   "id": "munich-xmas-eve",
+   "cat": "concept",
+   "label": "Munich",
+   "minutes": 1,
+   "title": "Christmas Eve in Munich: what closes at 2 pm",
+   "dek": "Pools, saunas and the big ice rink shut early tomorrow, the trains keep running, and a few offices stay shut for days.",
+   "body": [
+    "If you want a swim or a sauna tomorrow, go early. On Christmas Eve, Munich's [indoor pools, saunas and the Prinzregentenstadion ice rink](https://www.swm.de/unternehmen/presse/pressemitteilungen/2026/12-2026/baederoeffnungszeiten-weihnachten) open only until 2 pm, and the cash desks close at 1:30. The same applies on New Year's Eve. On Christmas Day they keep their usual Friday hours, on Boxing Day their Saturday hours, and on New Year's Day they open from noon to 8 pm. Saunas are mixed on all these days.",
+    "Underground, trams and buses keep running: the city utility says about 1,000 transport staff are on duty on Christmas Eve, and its MVG phone hotline is staffed around the clock. But the [MVG customer centres](https://www.swm.de/unternehmen/magazin/leben/weihnachtsfeiertage-muenchen-2026) at Marienplatz and the main station, and the lost property office, are closed from 24 to 27 December and on 31 December and 1 January. They reopen from 28 to 30 December.",
+    "Planning an outing instead? The Botanical Garden is closed on 24 and 31 December but open on both Christmas holidays, so its greenhouses make a warm option for Friday or Saturday."
+   ],
+   "key": "Swim or skate in the morning tomorrow; after 2 pm, Munich's pools and the big rink are shut until Christmas Day.",
+   "source": {
+    "name": "SWM: Bäderöffnungszeiten an Weihnachten",
+    "url": "https://www.swm.de/unternehmen/presse/pressemitteilungen/2026/12-2026/baederoeffnungszeiten-weihnachten"
+   },
+   "more": {
+    "name": "SWM: München funktioniert, auch an den Feiertagen",
+    "url": "https://www.swm.de/unternehmen/magazin/leben/weihnachtsfeiertage-muenchen-2026"
+   }
+  },
+  {
+   "id": "skin-acne-scars",
+   "cat": "concept",
+   "label": "Skin care",
+   "minutes": 1,
+   "title": "Acne scars: ice pick, boxcar, rolling, and what helps",
+   "dek": "Different scar shapes need different treatments, and the best scar is the one you prevent.",
+   "body": [
+    "Dermatologists sort sunken acne scars by shape. [Ice pick scars](https://www.aad.org/public/diseases/acne/derm-treat/scars/symptoms) are narrow and deep, and the most common type. Boxcar scars are round or oval dips, wider than ice picks. Rolling scars are broad and shallow and give skin a wavy look. Raised scars exist too: hypertrophic ones, often on the jaw or trunk, and keloids, which can start months after a breakout clears.",
+    "Because the shapes differ, so do the fixes, and dermatologists often combine several. For deep ice pick scars, a [2015 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC4295858/) points to punch techniques that remove or lift the scar, or a strong acid dabbed into each one, a method called TCA CROSS. Rolling scars respond to subcision, which frees the tethered base with a needle, and to fillers. Lasers and microneedling help several types; in one small study, microneedling improved scar depth by up to a quarter.",
+    "Scars are more likely after deep cysts and nodules, and picking or squeezing raises the risk, which is the strongest case for treating acne early. Flat red or brown marks aren't scars and usually fade. If you're on isotretinoin, ask about timing before any procedure: the review notes scarring after laser or dermabrasion in some patients taking it."
+   ],
+   "key": "Don't squeeze deep spots, and if scars bother you, ask a dermatologist which type you have before paying for any treatment.",
+   "source": {
+    "name": "American Academy of Dermatology: acne scars",
+    "url": "https://www.aad.org/public/diseases/acne/derm-treat/scars/symptoms"
+   },
+   "more": {
+    "name": "Hession and Graber: atrophic acne scarring review (2015)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4295858/"
+   }
+  },
+  {
+   "id": "net-glucagonoma",
+   "cat": "concept",
+   "label": "NET basics",
+   "minutes": 1,
+   "title": "Glucagonoma: when a rash and diabetes share a cause",
+   "dek": "A rare NET of the pancreas floods the blood with glucagon, often betrayed by a distinctive rash.",
+   "body": [
+    "A [glucagonoma](https://www.msdmanuals.com/professional/oncology/gastrointestinal-and-pancreatic-neuroendocrine-tumors-nets/glucagonoma) grows from the alpha cells of the pancreas, which make glucagon, the hormone that raises blood sugar. It's very rare and slow-growing, usually appears around age 50, and about 80 percent of patients are women, according to the MSD Manual. Most are malignant, and a few occur as part of MEN1.",
+    "Too much glucagon causes diabetes-like symptoms, often with weight loss, anaemia and low blood levels of amino acids and fats. The telltale sign is necrolytic migratory erythema, a chronic rash that comes and goes on the limbs, often with a smooth, shiny red tongue and sore, cracked lips. Because the rash can be mistaken for other skin conditions, the diagnosis can take a while.",
+    "A blood test settles it: most patients have glucagon above 1,000 picograms per millilitre, against a normal level under 200. CT and endoscopic ultrasound find the tumour. Removing a localised tumour relieves all the symptoms, and somatostatin analogues such as octreotide or lanreotide damp down glucagon. Spread disease is treated with radioligand therapy, everolimus or chemotherapy, and 15-year survival is common. This card can't diagnose anyone."
+   ],
+   "key": "A stubborn, wandering rash together with new diabetes and weight loss is worth raising with a doctor.",
+   "source": {
+    "name": "MSD Manual: glucagonoma",
+    "url": "https://www.msdmanuals.com/professional/oncology/gastrointestinal-and-pancreatic-neuroendocrine-tumors-nets/glucagonoma"
+   }
+  },
+  {
+   "id": "quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Five quick questions",
+   "dek": "Answer from memory first, then check.",
+   "quiz": [
+    {
+     "q": "What does Claude Opus 5.6 do with some requests about pretraining language models?",
+     "options": [
+      "Refuses them all outright",
+      "Hands them to an older model, Opus 5.5",
+      "Sends them to human reviewers"
+     ],
+     "a": 1,
+     "why": "They're rerouted to Opus 5.5; Anthropic estimates this affects fewer than 0.1 percent of sessions."
+    },
+    {
+     "q": "In speculative decoding, the draft gave a token probability q and the big model gives it p, with p smaller than q. What happens?",
+     "options": [
+      "It's kept with probability p divided by q",
+      "It's always kept",
+      "It's always rejected"
+     ],
+     "a": 0,
+     "why": "Tokens the big model likes less are kept only sometimes, which is what keeps the output distribution exact."
+    },
+    {
+     "q": "How long is a SHA-256 object name in Git, written in hexadecimal?",
+     "options": [
+      "40 characters",
+      "256 characters",
+      "64 characters"
+     ],
+     "a": 2,
+     "why": "256 bits at 4 bits per hex digit makes 64 characters; SHA-1's 160 bits make 40."
+    },
+    {
+     "q": "You bought a gift voucher in March 2023 with no printed expiry. Until when can you redeem it?",
+     "options": [
+      "31 March 2026",
+      "31 December 2026",
+      "Forever"
+     ],
+     "a": 1,
+     "why": "The three-year period starts at the end of the year of purchase, so it runs to the end of 2026."
+    },
+    {
+     "q": "Someone has crushing chest pain and is sweating. After calling 112, what do the 2025 guidelines suggest?",
+     "options": [
+      "Have them walk it off",
+      "Give them a large glass of water",
+      "Sit them down and give 300 milligrams of aspirin to chew, unless they're allergic"
+     ],
+     "a": 2,
+     "why": "Aspirin to chew, as soon as possible, unless they're allergic; then stay with them."
+    }
+   ]
+  }
+ ]
+}

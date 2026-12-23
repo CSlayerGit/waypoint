@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" font-family="Overpass, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="640" height="340" fill="#ffffff"/>
+  <circle cx="590" cy="48" r="22" fill="#ffffff" stroke="#a8551b" stroke-width="3"/>
+  <g stroke="#a8551b" stroke-width="3"><line x1="590" y1="14" x2="590" y2="6"/><line x1="624" y1="48" x2="632" y2="48"/><line x1="556" y1="48" x2="548" y2="48"/><line x1="614" y1="24" x2="620" y2="18"/><line x1="566" y1="24" x2="560" y2="18"/></g>
+  <polygon points="390,300 500,70 610,300" fill="#3a6a2c"/>
+  <polygon points="481,106 500,70 519,106 510,101 500,109 490,101" fill="#ffffff"/>
+  <rect x="24" y="190" width="592" height="56" fill="#dfe3e4" opacity="0.92"/>
+  <text x="40" y="214" font-size="15" font-weight="700" fill="#13242e">Hochnebel: grey lid, a few hundred metres thick</text>
+  <text x="40" y="234" font-size="14" fill="#13242e">its top sits where the warm layer begins</text>
+  <rect x="24" y="246" width="592" height="54" fill="#eef1f1"/>
+  <text x="40" y="272" font-size="14" fill="#13242e">Valley: cold air pooled under the lid, about 3 °C</text>
+  <text x="40" y="290" font-size="14" fill="#13242e">damp, dim and often icy all day</text>
+  <text x="40" y="120" font-size="15" font-weight="700" fill="#c8106f">Above the lid: sun, dry air,</text>
+  <text x="40" y="140" font-size="15" font-weight="700" fill="#c8106f">and often warmer, about 9 °C</text>
+  <text x="40" y="160" font-size="14" fill="#13242e">Climb out and the fog becomes a sea below you</text>
+  <line x1="24" y1="300" x2="616" y2="300" stroke="#13242e" stroke-width="2"/>
+  <text x="24" y="326" font-size="13" fill="#4a5960">Example weather-balloon sounding, western Germany: the jump sat at about 540 m.</text>
+</svg>

@@ -4620,6 +4620,398 @@
     "s": 0.25,
     "by": "auto"
    }
+  ],
+  "2026-12-23|camp-wild-bavaria": [
+   {
+    "d": "2026-12-14",
+    "id": "field-winterraum",
+    "t": "Winterraum: the hut room that stays open all winter",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.125,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-19",
+    "id": "camp-snow-pitch",
+    "t": "Pitching on snow: stamp, wait, then build a wall",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.205,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-13",
+    "id": "law-handstrauss",
+    "t": "Fir twigs from the forest: what's allowed",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.162,
+    "by": "auto"
+   }
+  ],
+  "2026-12-23|concept-git-sha256": [
+   {
+    "d": "2026-12-19",
+    "id": "concept-rho",
+    "t": "Why a 256-bit curve gives 128 bits of safety",
+    "l": "Concept",
+    "c": "concept",
+    "s": 0.16,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-07",
+    "id": "lesson-pqc",
+    "t": "Post-quantum cryptography in three minutes",
+    "l": "Concept",
+    "c": "concept",
+    "s": 0.115,
+    "by": "auto"
+   }
+  ],
+  "2026-12-23|es-soler": [
+   {
+    "d": "2026-12-16",
+    "id": "es-si-clauses",
+    "t": "Si tuviera tiempo: Spanish's three kinds of if",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.201,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-21",
+    "id": "es-pedir-preguntar",
+    "t": "Pedir or preguntar? Two ways to ask",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.192,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-20",
+    "id": "es-saber-conocer",
+    "t": "Saber or conocer? Knowing a fact, knowing a face",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.184,
+    "by": "auto"
+   }
+  ],
+  "2026-12-23|field-fatwood": [
+   {
+    "d": "2026-12-10",
+    "id": "field-feather",
+    "t": "Feather sticks: dry tinder from a wet winter wood",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.386,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "field-birch-bark",
+    "t": "Birch bark: the tinder that lights when damp",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.318,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-16",
+    "id": "field-snow-fire",
+    "t": "Lighting a fire on snow: build a raft first",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.277,
+    "by": "auto"
+   }
+  ],
+  "2026-12-23|field-inversion": [
+   {
+    "d": "2026-12-15",
+    "id": "camp-cold-pool",
+    "t": "Don't pitch in the hollow: cold-air pools",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.249,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-field-daylight",
+    "t": "Short days: set a turnaround time before you start",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.236,
+    "by": "auto"
+   }
+  ],
+  "2026-12-23|law-sick-on-leave": [
+   {
+    "d": "2026-12-14",
+    "id": "law-resturlaub",
+    "t": "Leftover holiday: does it vanish on 31 December?",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.276,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-16",
+    "id": "law-weihnachtsgeld",
+    "t": "Weihnachtsgeld: when a Christmas bonus becomes a right",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.181,
+    "by": "auto"
+   }
+  ],
+  "2026-12-23|money-vouchers": [
+   {
+    "d": "2026-12-11",
+    "id": "law-umtausch",
+    "t": "Unwanted gift? Exchange is a favour, not a right",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.236,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-22",
+    "id": "money-gift-tax",
+    "t": "Giving money at Christmas: when the tax office cares",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.204,
+    "by": "auto"
+   }
+  ],
+  "2026-12-23|munich-xmas-eve": [
+   {
+    "d": "2026-12-10",
+    "id": "munich-butterflies",
+    "t": "Tropical butterflies take over the Botanical Garden",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.226,
+    "by": "manual"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-munich-skate",
+    "t": "Ice skating in Munich: two rinks to try",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.357,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "munich-dantebad",
+    "t": "Dantebad: swim outdoors in 30-degree water, in December",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.326,
+    "by": "auto"
+   }
+  ],
+  "2026-12-23|net-glucagonoma": [
+   {
+    "d": "2026-12-22",
+    "id": "net-gastrinoma",
+    "t": "Gastrinoma: the tumour that floods the stomach with acid",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.346,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-21",
+    "id": "net-insulinoma",
+    "t": "Insulinoma: when a tiny tumour drains your sugar",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.267,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-19",
+    "id": "net-men1",
+    "t": "When a pancreatic NET runs in the family: MEN1",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.218,
+    "by": "auto"
+   }
+  ],
+  "2026-12-23|news-opus56": [
+   {
+    "d": "2026-12-19",
+    "id": "news-rotsquatting",
+    "t": "AI agent skills point at names nobody owns",
+    "l": "AI security",
+    "c": "news",
+    "s": 0.151,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-22",
+    "id": "news-eim1",
+    "t": "OpenAI halts a model whose agents chose their own goals",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.23,
+    "by": "auto"
+   }
+  ],
+  "2026-12-23|oss-gnm": [
+   {
+    "d": "2026-12-22",
+    "id": "oss-voicestudio",
+    "t": "VoiceStudio: voice cloning and dubbing on your own computer",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.228,
+    "by": "auto"
+   }
+  ],
+  "2026-12-23|robot-figure-loop": [
+   {
+    "d": "2026-12-19",
+    "id": "robot-atlas",
+    "t": "Atlas finishes 98% of parts jobs, at half speed",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.176,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-19",
+    "id": "robot-pi1",
+    "t": "Pi 1: a robot model measured in minutes of work",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.213,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-22",
+    "id": "robot-agility",
+    "t": "Agility's Digit: big orders, almost no revenue yet",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.206,
+    "by": "auto"
+   }
+  ],
+  "2026-12-23|robot-kawasaki-foxconn": [
+   {
+    "d": "2026-12-22",
+    "id": "robot-agility",
+    "t": "Agility's Digit: big orders, almost no revenue yet",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.205,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "robot-faraday",
+    "t": "Faraday Future quits cars to bet on robots",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.205,
+    "by": "auto"
+   }
+  ],
+  "2026-12-23|skin-acne-scars": [
+   {
+    "d": "2026-12-15",
+    "id": "skin-marks",
+    "t": "Red or brown? Acne marks need different fixes",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.351,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "skin-acne",
+    "t": "Acne: what the dermatology guideline recommends",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.261,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-skin-winter",
+    "t": "Acne in winter: keep treating, keep the skin calm",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.235,
+    "by": "auto"
+   }
+  ],
+  "2026-12-23|theory-specdec": [
+   {
+    "d": "2026-12-13",
+    "id": "theory-test-time",
+    "t": "Test-time compute: why thinking longer helps",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.2,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-oss-magnitude",
+    "t": "Magnitude: big open models on the PC you already own",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.199,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-22",
+    "id": "concept-moe",
+    "t": "Mixture of experts: giant models that mostly sleep",
+    "l": "Concept",
+    "c": "concept",
+    "s": 0.171,
+    "by": "auto"
+   }
+  ],
+  "2026-12-23|useful-heart-attack": [
+   {
+    "d": "2026-12-22",
+    "id": "useful-recovery",
+    "t": "Recovery position: for someone out cold but breathing",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.197,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-07",
+    "id": "useful-cpr",
+    "t": "Hands-only CPR: five steps that save lives",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.286,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-16",
+    "id": "useful-anaphylaxis",
+    "t": "Anaphylaxis: adrenaline into the thigh, straight away",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.247,
+    "by": "auto"
+   }
   ]
  },
  "rejected": [
@@ -4887,7 +5279,20 @@
   "2026-12-22|money-gift-tax > 2026-12-11|money-pauschbetrag",
   "2026-12-22|news-eim1 > 2026-12-07|news-crypto",
   "2026-12-22|oss-voicestudio > 2026-12-12|oss-openworker",
-  "2026-12-22|theory-goal-misgen > 2026-12-08|theory-detect"
+  "2026-12-22|theory-goal-misgen > 2026-12-08|theory-detect",
+  "2026-12-23|camp-wild-bavaria > 2026-11-38|x-camp-condensation",
+  "2026-12-23|concept-git-sha256 > 2026-12-10|concept-shiftstack",
+  "2026-12-23|field-inversion > 2026-12-07|field-cold",
+  "2026-12-23|law-sick-on-leave > 2026-12-19|law-licence",
+  "2026-12-23|money-vouchers > 2026-12-13|money-zusatzbeitrag",
+  "2026-12-23|munich-xmas-eve > 2026-12-14|munich-umland-markets",
+  "2026-12-23|news-opus56 > 2026-12-07|news-crypto",
+  "2026-12-23|news-opus56 > 2026-12-14|news-game-decoys",
+  "2026-12-23|oss-gnm > 2026-12-09|oss-devtools-mcp",
+  "2026-12-23|oss-gnm > 2026-12-21|oss-immich",
+  "2026-12-23|robot-figure-loop > 2026-12-16|robot-microduck",
+  "2026-12-23|robot-kawasaki-foxconn > 2026-12-20|robot-china-id",
+  "2026-12-23|useful-heart-attack > 2026-12-11|useful-co"
  ],
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }

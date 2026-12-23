@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-23",
+  "title": "Opus 5.6, a 400-robot classroom and butterflies",
+  "file": "feed/2026-12-23.json",
+  "lessons": [
+   "Speculative decoding (acceptance rule)",
+   "Content addressing and Git's SHA-256 move",
+   "Soler + infinitive (habits)",
+   "Fatwood (Kienholz)",
+   "Temperature inversion and Hochnebel",
+   "Wild camping in Bavaria (bivouac vs tent)",
+   "Heart attack first aid (aspirin, Christmas Eve peak)",
+   "Voucher three-year limitation period",
+   "Sick during leave (§9 BUrlG)",
+   "Acne scar types and treatments",
+   "Glucagonoma (necrolytic migratory erythema)"
+  ],
+  "audio": true
+ },
+ {
   "date": "2026-12-22",
   "title": "Runaway AI agents, a stair-climbing robot, gift tax",
   "file": "feed/2026-12-22.json",

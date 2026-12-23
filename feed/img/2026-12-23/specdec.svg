@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" font-family="Overpass, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="640" height="330" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="700" fill="#13242e">1. A small draft model guesses five tokens, one after another</text>
+  <g font-size="15" text-anchor="middle">
+    <rect x="24" y="48" width="104" height="36" rx="6" fill="#ffffff" stroke="#a8551b" stroke-width="2"/><text x="76" y="72" fill="#13242e">the</text>
+    <rect x="140" y="48" width="104" height="36" rx="6" fill="#ffffff" stroke="#a8551b" stroke-width="2"/><text x="192" y="72" fill="#13242e">cat</text>
+    <rect x="256" y="48" width="104" height="36" rx="6" fill="#ffffff" stroke="#a8551b" stroke-width="2"/><text x="308" y="72" fill="#13242e">sat</text>
+    <rect x="372" y="48" width="104" height="36" rx="6" fill="#ffffff" stroke="#a8551b" stroke-width="2"/><text x="424" y="72" fill="#13242e">in</text>
+    <rect x="488" y="48" width="104" height="36" rx="6" fill="#ffffff" stroke="#a8551b" stroke-width="2"/><text x="540" y="72" fill="#13242e">a</text>
+  </g>
+  <text x="24" y="124" font-size="15" font-weight="700" fill="#13242e">2. The big model checks all five in one parallel pass</text>
+  <rect x="24" y="136" width="568" height="34" rx="6" fill="#13242e"/>
+  <text x="308" y="159" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">target model: one forward pass over the whole draft</text>
+  <text x="24" y="206" font-size="15" font-weight="700" fill="#13242e">3. Keep the agreed prefix, fix the first miss, drop the rest</text>
+  <g font-size="15" text-anchor="middle">
+    <rect x="24" y="218" width="104" height="36" rx="6" fill="#3a6a2c"/><text x="76" y="242" fill="#ffffff" font-weight="700">the ✓</text>
+    <rect x="140" y="218" width="104" height="36" rx="6" fill="#3a6a2c"/><text x="192" y="242" fill="#ffffff" font-weight="700">cat ✓</text>
+    <rect x="256" y="218" width="104" height="36" rx="6" fill="#3a6a2c"/><text x="308" y="242" fill="#ffffff" font-weight="700">sat ✓</text>
+    <rect x="372" y="218" width="104" height="36" rx="6" fill="#c8106f"/><text x="424" y="242" fill="#ffffff" font-weight="700">on (fixed)</text>
+    <rect x="488" y="218" width="104" height="36" rx="6" fill="#ffffff" stroke="#9aa3a6" stroke-width="1.5" stroke-dasharray="5 4"/><text x="540" y="242" fill="#4a5960">dropped</text>
+  </g>
+  <text x="24" y="290" font-size="14" fill="#13242e">Four tokens for the price of one big-model step. Each guess is kept with</text>
+  <text x="24" y="310" font-size="14" fill="#13242e">probability min(1, p/q), so the output matches the big model exactly.</text>
+</svg>
