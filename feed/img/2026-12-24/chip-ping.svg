@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380" font-family="Overpass, Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <text x="24" y="32" font-size="17" font-weight="700" fill="#13242e">Each reply time draws a circle the chip must be inside</text>
+  <text x="24" y="54" font-size="13" fill="#4a5960">Light in fibre covers about 100 km for every millisecond of round trip</text>
+  <!-- circles -->
+  <circle cx="200" cy="200" r="120" fill="#c8106f" fill-opacity="0.06" stroke="#c8106f" stroke-width="2"/>
+  <circle cx="360" cy="190" r="105" fill="#a8551b" fill-opacity="0.06" stroke="#a8551b" stroke-width="2"/>
+  <circle cx="285" cy="280" r="85" fill="#3a6a2c" fill-opacity="0.06" stroke="#3a6a2c" stroke-width="2"/>
+  <!-- landmarks -->
+  <g font-size="13" font-weight="700">
+    <rect x="192" y="192" width="16" height="16" fill="#c8106f"/>
+    <text x="150" y="182" fill="#c8106f">Server A: 12 ms</text>
+    <rect x="352" y="182" width="16" height="16" fill="#a8551b"/>
+    <text x="330" y="172" fill="#a8551b">Server B: 10 ms</text>
+    <rect x="277" y="272" width="16" height="16" fill="#3a6a2c"/>
+    <text x="285" y="320" fill="#3a6a2c" text-anchor="middle">Server C: 9 ms</text>
+  </g>
+  <!-- chip in overlap -->
+  <circle cx="285" cy="240" r="9" fill="#13242e"/>
+  <text x="258" y="226" font-size="13" font-weight="700" fill="#13242e">Chip</text>
+  <!-- explanation panel -->
+  <g font-size="13" fill="#13242e">
+    <text x="478" y="110" font-weight="700">1. Server sends a</text>
+    <text x="478" y="128" font-weight="700">fresh random number</text>
+    <text x="478" y="160" font-weight="700">2. Chip signs it with</text>
+    <text x="478" y="178" font-weight="700">a key it can't leak</text>
+    <text x="478" y="210" font-weight="700">3. Server times the</text>
+    <text x="478" y="228" font-weight="700">round trip</text>
+    <text x="478" y="262">12 ms means at most</text>
+    <text x="478" y="280">about 1,200 km away</text>
+    <text x="478" y="312">Delay can be added,</text>
+    <text x="478" y="330">never taken away</text>
+  </g>
+</svg>

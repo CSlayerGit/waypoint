@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" font-family="Overpass, Helvetica, Arial, sans-serif">
+  <rect width="640" height="330" fill="#ffffff"/>
+  <text x="24" y="32" font-size="17" font-weight="700" fill="#13242e">How high things climb over Munich</text>
+  <text x="24" y="54" font-size="13" fill="#4a5960">Highest point above the southern horizon, in degrees</text>
+  <!-- altitude guide lines: 0deg y=280, 90deg y=64 => 2.4px/deg -->
+  <g stroke="#dedfd2" stroke-width="1">
+    <line x1="60" y1="208" x2="600" y2="208"/>
+    <line x1="60" y1="136" x2="600" y2="136"/>
+  </g>
+  <g font-size="13" fill="#4a5960">
+    <text x="24" y="212">30°</text>
+    <text x="24" y="140">60°</text>
+  </g>
+  <!-- summer sun: wide arc NE to NW, peak 65deg -> y=124 -->
+  <path d="M 70 280 Q 320 -32 570 280" fill="none" stroke="#a8551b" stroke-width="4"/>
+  <!-- christmas full moon: also wide, peak 67deg -> y=119 -->
+  <path d="M 80 280 Q 320 -42 560 280" fill="none" stroke="#c8106f" stroke-width="4" stroke-dasharray="10 7"/>
+  <!-- december sun: narrow arc SE to SW, peak 18deg -> y=237 -->
+  <path d="M 215 280 Q 320 194 425 280" fill="none" stroke="#3a6a2c" stroke-width="4"/>
+  <!-- peak markers -->
+  <circle cx="320" cy="119" r="7" fill="#ffffff" stroke="#c8106f" stroke-width="3"/>
+  <circle cx="320" cy="237" r="7" fill="#3a6a2c"/>
+  <!-- labels -->
+  <text x="336" y="100" font-size="14" font-weight="700" fill="#c8106f">Christmas full moon, about 67°</text>
+  <text x="336" y="118" font-size="13" fill="#c8106f">highest around 1 am on 25 December</text>
+  <text x="320" y="172" font-size="14" font-weight="700" fill="#a8551b" text-anchor="middle">Midsummer noon sun, about 65°</text>
+  <text x="320" y="218" font-size="14" font-weight="700" fill="#3a6a2c" text-anchor="middle">December noon sun, about 18°</text>
+  <!-- horizon -->
+  <line x1="40" y1="280" x2="600" y2="280" stroke="#13242e" stroke-width="2"/>
+  <g font-size="13" fill="#13242e">
+    <text x="40" y="302">North-east</text>
+    <text x="210" y="302">South-east</text>
+    <text x="304" y="302">South</text>
+    <text x="398" y="302">South-west</text>
+    <text x="526" y="302">North-west</text>
+  </g>
+  <text x="24" y="322" font-size="13" fill="#4a5960">A winter full moon sits opposite the low sun, so it takes the high summer path.</text>
+</svg>

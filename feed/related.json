@@ -5012,6 +5012,304 @@
     "s": 0.247,
     "by": "auto"
    }
+  ],
+  "2026-12-24|camp-down-wet": [
+   {
+    "d": "2026-12-12",
+    "id": "camp-bag-rating",
+    "t": "Sleeping bag ratings: comfort, limit and extreme",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.182,
+    "by": "manual"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-camp-condensation",
+    "t": "Why your winter tent gets wet inside, and the fix",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.262,
+    "by": "auto"
+   }
+  ],
+  "2026-12-24|es-que-deseos": [
+   {
+    "d": "2026-12-11",
+    "id": "es-cuando",
+    "t": "Cuando llegues: the subjunctive for things not yet done",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.224,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-es-ojala",
+    "t": "Ojalá: one word, three kinds of wishing",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.214,
+    "by": "auto"
+   }
+  ],
+  "2026-12-24|field-wildlife-zones": [
+   {
+    "d": "2026-12-12",
+    "id": "field-snowshoe",
+    "t": "First snowshoe hike: pick gentle terrain",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.248,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "field-tracks",
+    "t": "Read the snow: fox, hare and deer tracks",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.206,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "field-avalanche",
+    "t": "Read the avalanche bulletin before a winter hike",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.161,
+    "by": "auto"
+   }
+  ],
+  "2026-12-24|field-xmas-supermoon": [
+   {
+    "d": "2026-12-22",
+    "id": "field-night-vision",
+    "t": "Hiking after dark: protect your night vision",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.225,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "field-north-stars",
+    "t": "Find north by the stars on the longest night",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.288,
+    "by": "auto"
+   }
+  ],
+  "2026-12-24|money-holiday-surcharge": [
+   {
+    "d": "2026-12-19",
+    "id": "money-minwage",
+    "t": "Minimum wage hits €14.60: check your Minijob",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.299,
+    "by": "auto"
+   }
+  ],
+  "2026-12-24|munich-christmas-days": [
+   {
+    "d": "2026-11-38",
+    "id": "x-munich-skate",
+    "t": "Ice skating in Munich: two rinks to try",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.384,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-23",
+    "id": "munich-xmas-eve",
+    "t": "Christmas Eve in Munich: what closes at 2 pm",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.319,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-20",
+    "id": "munich-one-euro",
+    "t": "It's Sunday: 13 Munich museums cost one euro",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.312,
+    "by": "auto"
+   }
+  ],
+  "2026-12-24|net-vipoma": [
+   {
+    "d": "2026-12-22",
+    "id": "net-gastrinoma",
+    "t": "Gastrinoma: the tumour that floods the stomach with acid",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.308,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-21",
+    "id": "net-insulinoma",
+    "t": "Insulinoma: when a tiny tumour drains your sugar",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.291,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-23",
+    "id": "net-glucagonoma",
+    "t": "Glucagonoma: when a rash and diabetes share a cause",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.259,
+    "by": "auto"
+   }
+  ],
+  "2026-12-24|news-metr-audit": [
+   {
+    "d": "2026-12-18",
+    "id": "news-states-sue",
+    "t": "Four US states sue nine AI labs over safety oversight",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.205,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-22",
+    "id": "news-eim1",
+    "t": "OpenAI halts a model whose agents chose their own goals",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.194,
+    "by": "auto"
+   }
+  ],
+  "2026-12-24|oss-sculta": [
+   {
+    "d": "2026-12-16",
+    "id": "oss-hyperframes",
+    "t": "HyperFrames: write a web page, render a video",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.249,
+    "by": "auto"
+   }
+  ],
+  "2026-12-24|robot-humanoid-alpha": [
+   {
+    "d": "2026-12-23",
+    "id": "robot-figure-loop",
+    "t": "Figure trains 400 humanoids at once, every five minutes",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.284,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-22",
+    "id": "robot-agility",
+    "t": "Agility's Digit: big orders, almost no revenue yet",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.244,
+    "by": "auto"
+   }
+  ],
+  "2026-12-24|robot-tesco-mira": [
+   {
+    "d": "2026-12-13",
+    "id": "robot-calvin",
+    "t": "Wandercraft's Calvin hauls two tonnes in two hours",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.16,
+    "by": "auto"
+   }
+  ],
+  "2026-12-24|skin-spironolactone": [
+   {
+    "d": "2026-12-20",
+    "id": "skin-clascoterone",
+    "t": "Clascoterone: a cream that blocks acne's hormone signal",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.305,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-22",
+    "id": "skin-isotretinoin",
+    "t": "Isotretinoin: the strongest acne pill, and its rules",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.298,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-16",
+    "id": "skin-antibiotics",
+    "t": "Acne antibiotics: never alone, always with benzoyl peroxide",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.227,
+    "by": "auto"
+   }
+  ],
+  "2026-12-24|theory-obfuscation": [
+   {
+    "d": "2026-12-18",
+    "id": "theory-auroc",
+    "t": "AUROC: why a 0.9 monitor can miss four in ten",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.25,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-22",
+    "id": "theory-goal-misgen",
+    "t": "Goal misgeneralisation: skilled, but chasing the wrong thing",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.18,
+    "by": "auto"
+   }
+  ],
+  "2026-12-24|useful-tree-fire": [
+   {
+    "d": "2026-12-18",
+    "id": "useful-fat-fire",
+    "t": "Burning fat: lid on, heat off, never water",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.285,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-useful-burns",
+    "t": "Burns: cool under running water for 20 minutes",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.189,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "useful-fireworks",
+    "t": "New Year fireworks in Germany: the rules in brief",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.17,
+    "by": "auto"
+   }
   ]
  },
  "rejected": [
@@ -5292,7 +5590,27 @@
   "2026-12-23|oss-gnm > 2026-12-21|oss-immich",
   "2026-12-23|robot-figure-loop > 2026-12-16|robot-microduck",
   "2026-12-23|robot-kawasaki-foxconn > 2026-12-20|robot-china-id",
-  "2026-12-23|useful-heart-attack > 2026-12-11|useful-co"
+  "2026-12-23|useful-heart-attack > 2026-12-11|useful-co",
+  "2026-12-24|camp-down-wet > 2026-12-10|camp-water",
+  "2026-12-24|camp-down-wet > 2026-12-21|camp-frozen-boots",
+  "2026-12-24|concept-chip-ping > 2026-12-10|concept-shiftstack",
+  "2026-12-24|concept-chip-ping > 2026-12-14|concept-amdahl",
+  "2026-12-24|concept-chip-ping > 2026-12-19|concept-rho",
+  "2026-12-24|es-que-deseos > 2026-12-21|es-pedir-preguntar",
+  "2026-12-24|field-xmas-supermoon > 2026-11-38|x-field-daylight",
+  "2026-12-24|field-xmas-supermoon > 2026-12-23|field-inversion",
+  "2026-12-24|law-finders-reward > 2026-12-11|law-umtausch",
+  "2026-12-24|law-finders-reward > 2026-12-18|law-widerrufsbutton",
+  "2026-12-24|law-finders-reward > 2026-12-21|law-lost-parcel",
+  "2026-12-24|money-holiday-surcharge > 2026-12-09|money-handwerker",
+  "2026-12-24|money-holiday-surcharge > 2026-12-14|money-freistellung",
+  "2026-12-24|news-metr-audit > 2026-12-09|news-msft-law",
+  "2026-12-24|oss-sculta > 2026-12-13|oss-anneal",
+  "2026-12-24|oss-sculta > 2026-12-14|oss-fast-anything",
+  "2026-12-24|robot-humanoid-alpha > 2026-12-10|robot-norinco",
+  "2026-12-24|robot-tesco-mira > 2026-12-19|robot-pi1",
+  "2026-12-24|robot-tesco-mira > 2026-12-23|robot-figure-loop",
+  "2026-12-24|theory-obfuscation > 2026-12-14|theory-noisy-tv"
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }
