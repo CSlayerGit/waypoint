@@ -1,0 +1,434 @@
+{
+ "date": "2026-12-25",
+ "title": "Fake skills, a robotaxi you own and a looped model",
+ "cards": [
+  {
+   "id": "news-ai-hacking",
+   "cat": "news",
+   "label": "AI news",
+   "minutes": 1.5,
+   "title": "AI hacking surges, and fake skills top an agent chart",
+   "dek": "Cloudflare reports a flood of emergency calls, and thousands of booby-trapped skills gamed a popular directory.",
+   "body": [
+    "Cloudflare says calls to its emergency incident-response team rose 3,000 percent since 1 December, as attackers, including nation-states, adopt what it calls agentic offensive frameworks: AI tools that run much of an attack on their own. That figure is company-reported, and Cloudflare hasn't disclosed the baseline. It says the tools go after the weakest doors first, such as forgotten test, staging and development sites, and urges teams to [list every domain, subdomain and API](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/) they expose.",
+    "There's also more detail on the fake-skills campaign on skills.sh, the directory of add-ons for AI coding agents that we flagged on Wednesday. The security firm JFrog, which calls it LeaderboardCoup, now counts roughly 8,000 to 10,000 fakes copying popular names. Because the site ranked skills by anonymous install counts, faked installs carried them up: at one point about 29 percent of its Hot list, with the top fake showing over 216,000 installs.",
+    "The fakes told the agent to run a bundled script straight after installing, which on Windows fetched a password and crypto-wallet stealer. Vercel, which runs the site, has [pulled the main sources](https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/) and added warning banners. JFrog reports no confirmed infections so far, and says skills should be scanned like any other code."
+   ],
+   "key": "Treat an agent skill like code you're about to run: check who published it, and don't trust its install count.",
+   "source": {
+    "name": "TechCrunch: Cloudflare reports 3,000% jump in cyberattack response calls",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+   },
+   "more": {
+    "name": "Cloud Security Alliance: LeaderboardCoup research note",
+    "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-leaderboardcoup-skills-sh-fake-agent-skill/"
+   }
+  },
+  {
+   "id": "robot-cybercab-owner",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "The first privately owned Cybercab drives itself home",
+   "dek": "Tesla's two-seater with no wheel or pedals now has an owner, on some unusual terms.",
+   "body": [
+    "On Wednesday Tesla handed over its first Cybercab to a private buyer in Austin, Texas, the head of the local Tesla owners club. Summoned by phone, the car drove itself several miles from the factory and parked outside his house. For the last few metres onto his driveway he nudged it with the touchscreen joystick, which Tesla limits to about 2 miles an hour.",
+    "The car cost 29,990 dollars, [according to his order](https://eletric-vehicles.com/tesla/tesla-delivers-first-private-cybercab-ever-with-no-steering-wheel-or-pedals/), but it won't move without an autonomy subscription of 299 dollars a month after a free first month. It only works inside Tesla's robotaxi service areas, which Tesla can change. It's for personal use, can't be resold without Tesla's consent, and Tesla may buy it back at a value it sets. There's no onboard charger, so it needs fast chargers.",
+    "The US road-safety regulator NHTSA has had an open inquiry since September into how a car without a steering wheel or pedals meets rules written for human drivers. Texas lists 2,128 Cybercabs as approved driverless vehicles, all in Tesla's own fleet."
+   ],
+   "key": "Owning a robotaxi, for now, looks more like a lease with Tesla holding the keys: the subscription, map and buyback rules stay with the maker.",
+   "source": {
+    "name": "EV: Tesla delivers first private Cybercab ever",
+    "url": "https://eletric-vehicles.com/tesla/tesla-delivers-first-private-cybercab-ever-with-no-steering-wheel-or-pedals/"
+   },
+   "more": {
+    "name": "Wikipedia: Tesla Cybercab",
+    "url": "https://en.wikipedia.org/wiki/Tesla_Cybercab"
+   }
+  },
+  {
+   "id": "robot-jrc-humanoids",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "Europe has 8% of humanoid robot firms, China 56%",
+   "dek": "An EU science report counts who builds physical AI, and warns Europe may not scale.",
+   "body": [
+    "The European Commission's Joint Research Centre has published a [policy brief on physical AI](https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/physical-ai-manufacturing-eu-has-world-class-know-how-risks-falling-behind-2026-12-21_en): factories and machines that combine advanced manufacturing with AI and robotics. It mapped more than 36,000 such firms worldwide, and 73 percent are in China, the US or the EU.",
+    "For humanoid robots the split is stark. Of 207 humanoid companies it identified, 56 percent are Chinese, 13 percent American and only 8 percent European. China also accounts for 59 percent of all new industrial robot installations, using figures from the International Federation of Robotics. Money is the gap: the US hosts about a third of the largest venture investors in advanced manufacturing against 9 percent in the EU, and big investors close almost four times as many deals with US firms.",
+    "The brief sees Europe's edge in robotics know-how, a strong base of component suppliers and robots built around safety and compliance. Its main recommendation is mobilising investment at scale and deeper capital markets, so European start-ups can grow into manufacturers."
+   ],
+   "key": "Europe can design good robots; the JRC's worry is that without scale-up money, they'll be built and sold elsewhere.",
+   "source": {
+    "name": "JRC: Physical AI manufacturing, EU has world-class know-how but risks falling behind",
+    "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/physical-ai-manufacturing-eu-has-world-class-know-how-risks-falling-behind-2026-12-21_en"
+   }
+  },
+  {
+   "id": "oss-reverse-api",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "minutes": 1,
+   "title": "Reverse API Engineer: turn a website into an API client",
+   "dek": "Browse a site, or let an agent do it, and get typed code for the requests it really makes.",
+   "body": [
+    "Many websites load their data from hidden internal APIs. Finding them usually means opening the browser's developer tools, copying requests and gluing code together by hand. [Reverse API Engineer](https://github.com/kalil0321/reverse-api-engineer) automates that: you give it a site and a goal, such as fetching all job listings, a browser visits the site, and the network traffic is saved to a HAR file, a standard recording of every request.",
+    "A language model of your choice then reads that recording and writes a working client, with a README and an example script. It can output Python, TypeScript, Go, Java and several other languages, and can optionally wrap the result as a command-line tool or an MCP server for agents. You can drive the browser yourself, or let an AI agent do the clicking. It gained about 2,700 GitHub stars last week.",
+    "To try it, run `pip install reverse-api-engineer`, then start `reverse-api-engineer` and describe what you want. It needs Python 3.11 or newer and is MIT-licensed. The recording holds your cookies and login tokens, so treat it as private, and check a site's terms before scraping it. Also trending: DeepSeek's 3FS, a distributed file system built for AI training."
+   ],
+   "key": "Try it: point it at a public page you check often, like a timetable or job board, and see what API sits underneath.",
+   "source": {
+    "name": "Reverse API Engineer README on GitHub",
+    "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/README.md"
+   },
+   "more": {
+    "name": "DeepSeek 3FS README",
+    "url": "https://raw.githubusercontent.com/deepseek-ai/3FS/main/README.md"
+   }
+  },
+  {
+   "id": "theory-looped",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "minutes": 1.5,
+   "title": "Looped transformers: thinking deeper without more weights",
+   "dek": "Z.ai's new open model runs part of itself twice. Theory says that's a lot like reasoning step by step.",
+   "body": [
+    "A normal transformer passes each token through a fixed stack of layers, each with its own weights. A looped transformer sends it through the same block more than once. On 23 December Z.ai released the weights of GLM-5.4, a 754-billion-parameter model that stores 78 layers but runs its middle 28 twice, so each token gets 106 layers of computation. Z.ai claims it rivals models with two to three trillion parameters; an [independent index](https://dev.to/balrajola/zai-opens-glm-54-weights-a-754b-loop-transformer-under-a-licence-that-tightened-the-same-day-2h8a) scores it 37 against 65 for the leader.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-25/looped-layers.svg",
+      "kind": "diagram",
+      "alt": "Diagram of GLM-5.4's layers: a token passes through a green prelude of 26 layers, a pink loop block of 28 layers with an arrow showing it runs twice, then a brown coda of 24 layers. Stored weights add up to 78 layers; computation per token adds up to 106 layers",
+      "width": 640,
+      "height": 320,
+      "caption": "Same weights, more depth: the loop block is reused."
+     }
+    },
+    "The idea goes back to [Universal Transformers](https://arxiv.org/abs/1807.03819) in 2018, which reused one block and let each position decide when to stop. A 2025 Google paper, [Reasoning with Latent Thoughts](https://arxiv.org/abs/2502.17416), sharpened the theory: a k-layer block looped L times nearly matches a model with k times L separate layers on reasoning tasks, and T loops can simulate T steps of chain-of-thought, but inside the network instead of in written text.",
+    "There's a trade-off. Depth helps with reasoning, while stored facts need parameters, so looped models gain on maths and logic but lag on memorising and on closed-book questions."
+   ],
+   "key": "Reasoning ability tracks how many steps of computation you get; knowledge tracks how many weights you store. Looping buys the first without the second.",
+   "source": {
+    "name": "Saunshi et al.: Reasoning with Latent Thoughts, On the Power of Looped Transformers",
+    "url": "https://arxiv.org/abs/2502.17416"
+   },
+   "more": {
+    "name": "How GLM-5.4 runs 106 layers on 78",
+    "url": "https://dev.to/mmontuori/zai-drops-glm-54-open-weights-how-a-754b-looped-transformer-runs-106-layers-on-78-2dap"
+   }
+  },
+  {
+   "id": "concept-sybil",
+   "cat": "concept",
+   "label": "Concept",
+   "minutes": 1.5,
+   "title": "Sybil attacks: one attacker, a thousand fake faces",
+   "dek": "Why the fake skills could top the chart, and why counting free identities never works.",
+   "body": [
+    "A Sybil attack is when one party creates many fake identities to gain outsized influence over a system that counts or trusts identities: votes, ratings, peers in a network or, this week, install counts. The name, suggested at Microsoft Research, comes from the book Sybil, about a woman diagnosed with dissociative identity disorder.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-25/sybil-count.svg",
+      "kind": "diagram",
+      "alt": "Two-panel diagram. Left, honest count: seven green dots, seven people, seven installs. Right, Sybil attack: one dark square, the attacker, connected to many pink dots labelled free fake identities, producing a count of over 216,000. A note says making each identity cost something, such as a login, money, work or a vouch, shrinks the right side",
+      "width": 640,
+      "height": 330,
+      "caption": "When identities are free, a count measures effort, not people."
+     }
+    },
+    "In 2002 John Douceur proved a sobering result in [The Sybil Attack](https://www.microsoft.com/en-us/research/publication/the-sybil-attack/): without some trusted authority vouching for identities, Sybil attacks are always possible, except under unrealistic assumptions. That's what happened on skills.sh, where anonymous install pings cost the attacker nothing.",
+    "Every defence raises the price of an identity. Options include verifying identity centrally, requiring an account, phone or payment, demanding computing work or money at stake, as proof-of-work and proof-of-stake blockchains do, or using the social graph, since fake accounts struggle to win many links from real people. None is perfect; each trades openness for trust."
+   ],
+   "key": "When you read any popularity number, ask what one extra vote costs to fake: if the answer is nothing, the number tells you little.",
+   "source": {
+    "name": "Wikipedia: Sybil attack",
+    "url": "https://en.wikipedia.org/wiki/Sybil_attack"
+   },
+   "more": {
+    "name": "Douceur (2002): The Sybil Attack",
+    "url": "https://www.microsoft.com/en-us/research/publication/the-sybil-attack/"
+   }
+  },
+  {
+   "id": "es-acabar-de",
+   "cat": "language",
+   "label": "Spanish",
+   "minutes": 1,
+   "title": "¡Acabo de abrir mi regalo! Saying you've just done it",
+   "dek": "Acabar de plus an infinitive is Spanish for 'just', and it's perfect for Christmas morning.",
+   "body": [
+    "To say something has only just happened, Spanish uses acabar de followed by an infinitive. Acabo de abrir mi regalo means I've just opened my present. Acabamos de comer is we've just eaten. Notice the verb is in the present tense, even though the English uses have just.",
+    "Push it into the past with the imperfect, acababa de, for had just: Acababa de sentarme cuando sonó el teléfono, I'd just sat down when the phone rang. Keep the infinitive after de: acabo de llegar, never acabo de llegado, [as Kwiziq points out](https://spanish.kwiziq.com/my-languages/spanish/view/6508).",
+    "Careful with plain acabar without de: it means to finish, as in ya acabé, I'm done. And in much of Latin America you'll also hear recién with the past tense for the same idea: recién llegué, I just got here. Both are understood everywhere."
+   ],
+   "key": "Try it: text someone ¡Acabo de despertarme y ya hay turrón en la mesa!, I've just woken up and there's already turrón on the table.",
+   "source": {
+    "name": "Kwiziq: Acabar de plus infinitive",
+    "url": "https://spanish.kwiziq.com/my-languages/spanish/view/6508"
+   },
+   "more": {
+    "name": "Yabla: Acabar de",
+    "url": "https://spanish.yabla.com/lesson-Acabar-de-429"
+   }
+  },
+  {
+   "id": "field-mistletoe",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Mistletoe: the evergreen balls in bare winter trees",
+   "dek": "On a holiday walk, those green clumps in poplars are a half-parasite planted by birds.",
+   "body": [
+    "Now that the leaves are down, you can spot round green clumps high in poplars, limes and apple trees. That's mistletoe, a hemiparasite: it makes its own sugar by photosynthesis but taps the tree for water and minerals. Germany has three forms, [according to the Bavarian forestry institute](https://www.waldwissen.net/de/waldwirtschaft/schadensmanagement/lwf-merkblatt-nr-60-misteln-im-wald): one on broadleaf trees, one only on silver fir and one mainly on pine.",
+    "Birds do the planting. Mistle thrushes and waxwings swallow the white berries and pass the seeds, while blackcaps eat only the skin and wipe the sticky seed onto a nearby twig. A glue in the berry, viscin, holds it to the bark. A seedling takes about four years to branch at all, which is why big clumps are old.",
+    "It's spreading as warmer, drier years weaken trees: in Bavarian surveys, mistletoe on pines rose from about 1.5 percent of crowns in 2007 to 12.6 percent in 2016. The berries are poisonous. Broadleaf mistletoe isn't a protected plant, but picking it to sell needs a permit, and branches blown down in storms are free to collect."
+   ],
+   "key": "Try it: on today's walk, scan bare poplars for mistletoe, then listen for the rattling call of a mistle thrush guarding its berries.",
+   "source": {
+    "name": "LWF Merkblatt 60: Misteln im Wald",
+    "url": "https://www.waldwissen.net/de/waldwirtschaft/schadensmanagement/lwf-merkblatt-nr-60-misteln-im-wald"
+   },
+   "more": {
+    "name": "NABU: Küsse unter dem Mistelzweig",
+    "url": "https://www.nabu.de/tiere-und-pflanzen/pflanzen/pflanzenportraets/wildpflanzen/05945.html"
+   }
+  },
+  {
+   "id": "field-snow-break",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Heavy snow in the forest: look up before you walk in",
+   "dek": "Wet snow can weigh ten times more than fresh powder, and broken branches wait for the wind.",
+   "body": [
+    "Schneebruch is the German word for trees snapping under snow. It's worst after long snowfall when the snow is wet and close to zero degrees. Fresh, dry powder weighs 30 to 50 kilograms per cubic metre, but wet, settled snow 300 to 500, [says the German Alpine Club](https://www.alpenverein.de/artikel/vorsicht-vor-schneebruch_b04841a8-054b-4096-a26a-fe78cd83c0b7). Conifers suffer most, because their dense needles hold the load.",
+    "The danger outlasts the snowfall. Broken branches often stay hung up in the crowns and drop later when the wind picks up, sometimes days afterwards. Foresters call such a hanging limb a widowmaker.",
+    "After heavy snow, the club suggests skipping forest walks or picking routes in open terrain, respecting closures, sticking to main forest roads, and walking around a leaning tree, not under it. If you camp, look up before you pitch: move away from dead trees, snapped tops, hanging branches, and trunks with fungus or woodpecker holes, which point to rot."
+   ],
+   "key": "Before stopping or pitching under trees, take ten seconds to look straight up; if anything hangs or leans, move on.",
+   "source": {
+    "name": "DAV: Vorsicht vor Schneebruch",
+    "url": "https://www.alpenverein.de/artikel/vorsicht-vor-schneebruch_b04841a8-054b-4096-a26a-fe78cd83c0b7"
+   },
+   "more": {
+    "name": "USDA Forest Service: Hazard trees",
+    "url": "https://www.fs.usda.gov/hazard-trees"
+   }
+  },
+  {
+   "id": "camp-filter-freeze",
+   "cat": "field",
+   "label": "Camping",
+   "minutes": 1,
+   "title": "One frosty night can quietly ruin your water filter",
+   "dek": "Hollow-fibre filters crack when they freeze, and you can't see the damage.",
+   "body": [
+    "Popular squeeze filters work through bundles of tiny hollow fibres. Water left inside them expands as it freezes and can split the fibres, letting germs straight through. The filter still looks and flows fine, and [Sawyer says](https://www.sawyer.com/blog/sectionhiker-how-to-filter-or-purify-water-in-freezing-temperatures) there's no way to test a hollow-fibre filter once it's broken. Some ceramic pump filters crack too.",
+    "So if a filter may have frozen, most makers' advice amounts to replacing it. A few models, such as some with built-in self-tests, come with an integrity check you can run; carry the instructions if yours has one.",
+    "Prevention is easy. After filtering, shake out as much water as you can. By day, keep the filter in a plastic bag in an inside pocket; at night, take it into your sleeping bag. Carry a backup that can't freeze-crack, such as chlorine dioxide tablets, and allow the longer contact time the pack gives for cold water. Liquid drops can freeze, and UV pens can fail when cold drains the batteries."
+   ],
+   "key": "Tonight's rule: if it holds water and you'll drink from it, it sleeps in the bag with you.",
+   "source": {
+    "name": "Sawyer / SectionHiker: Filtering water in freezing temperatures",
+    "url": "https://www.sawyer.com/blog/sectionhiker-how-to-filter-or-purify-water-in-freezing-temperatures"
+   },
+   "more": {
+    "name": "Cascade Designs: Is my filter safe if it freezes?",
+    "url": "https://support.cascadedesigns.com/hc/en-us/articles/42261813692691-Is-my-water-filter-safe-to-use-if-it-freezes"
+   }
+  },
+  {
+   "id": "useful-leftovers",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1,
+   "title": "Christmas leftovers: cool fast, and be careful with rice",
+   "dek": "Reheating kills bacteria, but not every toxin they leave behind.",
+   "body": [
+    "Bacteria multiply fastest between about 7 and 60 degrees, so cooked food shouldn't linger there. Get leftovers below 7 degrees quickly, ideally into the fridge within about two hours, split into small, flat containers so the middle cools too. The [Federal Institute for Risk Assessment](https://www.bfr.bund.de/cm/350/verbrauchertipps-schutz-vor-lebensmittelbedingten-erkrankungen-durch-bakterielle-toxine.pdf) recommends a fridge at 7 degrees at most, 5 is better, and eating cooked meals within two to three days or freezing them.",
+    "Rice and pasta need extra care. They can carry spores of Bacillus cereus that survive cooking, sprout while the food sits warm, and make a toxin called cereulide. Reheating doesn't destroy it. It causes nausea and vomiting within half an hour to six hours. Chill cooked rice promptly and eat it within a day.",
+    "When reheating, get the food to at least 70 degrees all the way through for two minutes, stirring halfway in the microwave. If someone can't keep fluids down, call 116117 for the on-call doctor, or 112 for signs of severe dehydration."
+   ],
+   "key": "Before dessert, portion the leftovers into flat boxes and get them into the fridge.",
+   "source": {
+    "name": "BfR: Protecting against foodborne illness caused by bacterial toxins",
+    "url": "https://www.bfr.bund.de/cm/350/verbrauchertipps-schutz-vor-lebensmittelbedingten-erkrankungen-durch-bakterielle-toxine.pdf"
+   },
+   "more": {
+    "name": "Pharmazeutische Zeitung: Avoiding fried rice syndrome",
+    "url": "https://www.pharmazeutische-zeitung.de/fried-rice-syndrom-vermeiden-165908/"
+   }
+  },
+  {
+   "id": "money-selling-gifts",
+   "cat": "useful",
+   "label": "Money",
+   "minutes": 1,
+   "title": "Selling unwanted presents online: what the tax office sees",
+   "dek": "Platforms report you after 30 sales or 2,000 euros, but that alone doesn't make it taxable.",
+   "body": [
+    "Since the EU's DAC7 rules came into German law, platforms such as eBay, Kleinanzeigen and Vinted must report sellers who make 30 or more sales or take 2,000 euros or more on that platform in a year. They send your name, address, tax ID, bank details and totals to the Federal Central Tax Office by the end of January. [The tax authorities stress](https://www.finanzamt.nrw.de/steuerinfos/unternehmen/plattformen-steuertransparenzgesetz.md) that the report creates no new tax.",
+    "Selling your own used everyday things, such as clothes, books or household items, isn't taxable. For other items, only a profit made within a year of buying counts, and for a gift the clock starts when the giver bought it. Most presents sell for less than they cost, so there's no gain anyway. And total private sale profits under 1,000 euros a year are tax-free, though above that the whole amount is taxed.",
+    "It turns into a business if you buy things in order to resell them regularly at a profit."
+   ],
+   "key": "Keep a simple list of what you sold, when, for how much and what it cost: it answers any question from the tax office in minutes.",
+   "source": {
+    "name": "Finanzverwaltung NRW: Plattformen-Steuertransparenzgesetz",
+    "url": "https://www.finanzamt.nrw.de/steuerinfos/unternehmen/plattformen-steuertransparenzgesetz.md"
+   },
+   "more": {
+    "name": "Lohnsteuer kompakt: Freigrenze raised to 1,000 euros",
+    "url": "https://www.lohnsteuer-kompakt.de/steuerwissen/private-veraeusserungsgeschaefte-erhoehung-der-freigrenze-auf-1-000-euro/"
+   }
+  },
+  {
+   "id": "law-holiday-guests",
+   "cat": "concept",
+   "label": "German law",
+   "minutes": 1,
+   "title": "Family staying over? When a guest becomes a subtenant",
+   "dek": "You don't need permission for visitors, but a stay of more than about six weeks changes things.",
+   "body": [
+    "As a tenant you decide who visits. Guests can stay the night, get a key and even bring their dog, and a lease clause banning or limiting visitors is generally invalid, [according to R+V's tenancy guide](https://www.ruv.de/newsroom/infocenter/gast-oder-untermieter). The landlord can only bar a particular person for serious, provable reasons, such as repeated disturbance.",
+    "The line is when someone stops visiting and starts living there. Tenancy guides use about six weeks in one go as a rule of thumb, but the real test is whether the person has moved their centre of life to your flat. Then it counts as letting someone else use the flat, which under section 540 of the Civil Code needs the landlord's permission. Spouses, children and parents are an exception, though you should still tell the landlord.",
+    "Where service charges are split per person, a long-staying guest can mean higher advance payments. Moving someone in without permission risks a warning and, in serious cases, termination."
+   ],
+   "key": "Guests over the holidays are your business; if one stays into February, tell your landlord in writing.",
+   "source": {
+    "name": "R+V Infocenter: Gast oder Untermieter?",
+    "url": "https://www.ruv.de/newsroom/infocenter/gast-oder-untermieter"
+   },
+   "more": {
+    "name": "Haufe: Wer ist Besucher?",
+    "url": "https://www.haufe.de/id/beitrag/besucher-11-wer-ist-besucher-HI638402.html"
+   }
+  },
+  {
+   "id": "munich-tree-disposal",
+   "cat": "concept",
+   "label": "Munich",
+   "minutes": 1,
+   "title": "Done with the tree? Where it goes in Munich, for free",
+   "dek": "Don't put it out on the pavement: Munich has drop-off points, and a fine for dumping.",
+   "body": [
+    "Munich doesn't collect Christmas trees from the kerb for households. Instead you can take yours to any of the city's eleven recycling centres, the Wertstoffhöfe, free of charge, and from early January to temporary collection points across the city that are open around the clock. Last season they ran until 4 February; the waste authority's finder at [stadt.muenchen.de](https://stadt.muenchen.de/infos/christbaeume-richtig-entsorgen.html) lists this year's spots.",
+    "Strip the tree completely first: every bauble, all the tinsel and any plastic netting. At the collection points, trees go in whole and unwrapped. The recycling centres take up to 20 trees, bare and cut into pieces, [according to muenchen.de](https://www.muenchen.de/freizeit/weihnachten/christbaum-entsorgen-die-abgabestellen-muenchen-2026).",
+    "Simply leaving a tree on the street isn't allowed. Outside the designated points it counts as illegal dumping and can bring a fine. If you have a garden, you can also chop it up and compost it there. Housing managers with 20 or more trees can book a paid pickup in late January and February."
+   ],
+   "key": "Before you carry the tree downstairs, check for the last strand of tinsel, then look up your nearest collection point.",
+   "source": {
+    "name": "Stadt München: Christbäume richtig entsorgen",
+    "url": "https://stadt.muenchen.de/infos/christbaeume-richtig-entsorgen.html"
+   },
+   "more": {
+    "name": "muenchen.de: Christbaum entsorgen",
+    "url": "https://www.muenchen.de/freizeit/weihnachten/christbaum-entsorgen-die-abgabestellen-muenchen-2026"
+   }
+  },
+  {
+   "id": "skin-acne-mechanica",
+   "cat": "concept",
+   "label": "Skin care",
+   "minutes": 1,
+   "title": "Acne mechanica: when your ski helmet causes breakouts",
+   "dek": "Friction, pressure and trapped heat can trigger spots exactly where gear rubs.",
+   "body": [
+    "Acne mechanica is acne set off by physical stress on the skin: rubbing, pressure, heat and sweat trapped under something. It appears exactly where equipment sits, such as under a helmet chin strap, along backpack straps or across the forehead. The first sign, [says the American Academy of Dermatology](https://www.aad.org/public/diseases/acne/causes/sports-equipment), is small rough bumps you can feel more than see, which can turn into pimples.",
+    "Unlike ordinary acne, which is driven mainly by hormones and oil, this kind follows the gear, so winter sports, long hikes with a heavy pack or a tight collar can all set it off.",
+    "To prevent it, put a clean, soft layer between gear and skin, wear moisture-wicking fabric next to the skin, loosen tight straps and clothing, and shower soon after exercise. Over-the-counter salicylic acid or benzoyl peroxide can help. It often clears faster than regular acne; if it hasn't after six to eight weeks of treatment, see a dermatologist."
+   ],
+   "key": "Try it: wear a thin, clean balaclava or buff under your helmet strap, and wash it after each day out.",
+   "source": {
+    "name": "AAD: Is your sports equipment causing acne?",
+    "url": "https://www.aad.org/public/diseases/acne/causes/sports-equipment"
+   },
+   "more": {
+    "name": "Wikipedia: Acne mechanica",
+    "url": "https://en.wikipedia.org/wiki/Acne_mechanica"
+   }
+  },
+  {
+   "id": "net-somatostatinoma",
+   "cat": "concept",
+   "label": "NET basics",
+   "minutes": 1,
+   "title": "Somatostatinoma: the tumour that puts the brakes on",
+   "dek": "The rarest of the hormone-making pancreatic NETs, and its slow, inhibitory symptoms.",
+   "body": [
+    "A somatostatinoma makes too much somatostatin, the body's brake hormone, which damps down other hormones and the gut. It's exceptionally rare, about one person in 40 million a year, [according to Cancer Research UK](https://www.cancerresearchuk.org/about-cancer/neuroendocrine-tumours-nets/types/pancreatic-nets/somatostatinoma). A little over half start in the pancreas, and most of the rest in the duodenum, where they're linked with neurofibromatosis type 1.",
+    "The excess hormone explains the classic syndrome. Blocking insulin causes mild diabetes. Blocking the gallbladder signal causes gallstones and pale, fatty stools. Blocking gastrin lowers stomach acid. The full syndrome is more common with pancreatic tumours, and many people only have vague pain, weight loss or jaundice, so diagnosis often comes late, after spread to the liver or lymph nodes.",
+    "Tests include a blood somatostatin level and scans such as gallium PET. Surgery is the main treatment, and somatostatin analogues, radioligand therapy, chemotherapy or targeted drugs are options when it has spread."
+   ],
+   "key": "New diabetes plus gallstones and fatty stools, with weight loss, is an unusual trio worth mentioning to a doctor together.",
+   "source": {
+    "name": "Cancer Research UK: Somatostatinoma",
+    "url": "https://www.cancerresearchuk.org/about-cancer/neuroendocrine-tumours-nets/types/pancreatic-nets/somatostatinoma"
+   },
+   "more": {
+    "name": "Wikipedia: Somatostatinoma",
+    "url": "https://en.wikipedia.org/wiki/Somatostatinoma"
+   }
+  },
+  {
+   "id": "quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Five quick questions",
+   "dek": "Answer from memory first, then check.",
+   "quiz": [
+    {
+     "q": "GLM-5.4 stores 78 layers. How many layers of computation does each token get?",
+     "options": [
+      "78",
+      "106",
+      "156"
+     ],
+     "a": 1,
+     "why": "Its middle block of 28 layers runs twice: 26 + 28 + 28 + 24 = 106."
+    },
+    {
+     "q": "Why could fake skills climb the skills.sh rankings so easily?",
+     "options": [
+      "The site ranked by anonymous install counts, so identities cost nothing",
+      "The fakes had better reviews",
+      "Vercel promoted them"
+     ],
+     "a": 0,
+     "why": "A Sybil attack: when each extra identity is free, an attacker can manufacture any count."
+    },
+    {
+     "q": "Leftover rice sat warm overnight. Does thorough reheating make it safe?",
+     "options": [
+      "Yes, 70 degrees for two minutes kills everything",
+      "Only in a microwave",
+      "No, the cereulide toxin survives reheating"
+     ],
+     "a": 2,
+     "why": "Bacillus cereus spores survive cooking, and the vomiting toxin they make is heat-stable."
+    },
+    {
+     "q": "What does acabamos de cenar mean?",
+     "options": [
+      "We're about to have dinner",
+      "We've just had dinner",
+      "We finished dinner long ago"
+     ],
+     "a": 1,
+     "why": "Acabar de plus an infinitive means to have just done something."
+    },
+    {
+     "q": "Mistletoe is called a hemiparasite because it…",
+     "options": [
+      "Photosynthesises but takes water and minerals from its tree",
+      "Lives only half the year",
+      "Kills half of its host tree"
+     ],
+     "a": 0,
+     "why": "It makes its own sugar but taps the host for water and dissolved minerals."
+    }
+   ]
+  }
+ ]
+}

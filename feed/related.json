@@ -5310,6 +5310,281 @@
     "s": 0.17,
     "by": "auto"
    }
+  ],
+  "2026-12-25|camp-filter-freeze": [
+   {
+    "d": "2026-12-10",
+    "id": "camp-water",
+    "t": "Keep your water liquid on a winter overnight",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.268,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "camp-hot-bottle",
+    "t": "A hot water bottle is the best winter-bag upgrade",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.211,
+    "by": "auto"
+   }
+  ],
+  "2026-12-25|concept-sybil": [
+   {
+    "d": "2026-12-19",
+    "id": "news-rotsquatting",
+    "t": "AI agent skills point at names nobody owns",
+    "l": "AI security",
+    "c": "news",
+    "s": 0.085,
+    "by": "manual"
+   }
+  ],
+  "2026-12-25|es-acabar-de": [
+   {
+    "d": "2026-12-23",
+    "id": "es-soler",
+    "t": "Soler: the Spanish verb for what you usually do",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.173,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "es-llevar",
+    "t": "Llevo dos años: saying how long with llevar",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.251,
+    "by": "auto"
+   }
+  ],
+  "2026-12-25|field-mistletoe": [
+   {
+    "d": "2026-12-13",
+    "id": "law-handstrauss",
+    "t": "Fir twigs from the forest: what's allowed",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.141,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-13",
+    "id": "field-conifers",
+    "t": "Spruce, fir or yew? Tell them apart by touch",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.254,
+    "by": "auto"
+   }
+  ],
+  "2026-12-25|field-snow-break": [
+   {
+    "d": "2026-12-24",
+    "id": "field-wildlife-zones",
+    "t": "Winter quiet zones: why your route skirts that forest",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.175,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "field-snowshoe",
+    "t": "First snowshoe hike: pick gentle terrain",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.187,
+    "by": "manual"
+   }
+  ],
+  "2026-12-25|law-holiday-guests": [
+   {
+    "d": "2026-12-12",
+    "id": "law-heating",
+    "t": "Cold flat? What your landlord owes you",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.244,
+    "by": "auto"
+   }
+  ],
+  "2026-12-25|money-selling-gifts": [
+   {
+    "d": "2026-12-22",
+    "id": "money-gift-tax",
+    "t": "Giving money at Christmas: when the tax office cares",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.274,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "law-umtausch",
+    "t": "Unwanted gift? Exchange is a favour, not a right",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.252,
+    "by": "auto"
+   }
+  ],
+  "2026-12-25|munich-tree-disposal": [
+   {
+    "d": "2026-12-24",
+    "id": "useful-tree-fire",
+    "t": "If the Christmas tree catches fire",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.065,
+    "by": "manual"
+   }
+  ],
+  "2026-12-25|net-somatostatinoma": [
+   {
+    "d": "2026-12-22",
+    "id": "net-gastrinoma",
+    "t": "Gastrinoma: the tumour that floods the stomach with acid",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.384,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-24",
+    "id": "net-vipoma",
+    "t": "VIPoma: the tumour that causes 'pancreatic cholera'",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.348,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-23",
+    "id": "net-glucagonoma",
+    "t": "Glucagonoma: when a rash and diabetes share a cause",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.331,
+    "by": "auto"
+   }
+  ],
+  "2026-12-25|news-ai-hacking": [
+   {
+    "d": "2026-12-23",
+    "id": "news-opus56",
+    "t": "Claude Opus 5.6 lands, and hands some topics back",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.291,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-19",
+    "id": "news-rotsquatting",
+    "t": "AI agent skills point at names nobody owns",
+    "l": "AI security",
+    "c": "news",
+    "s": 0.198,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "news-game-decoys",
+    "t": "Planted video games slowed down AI hacking agents",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.197,
+    "by": "auto"
+   }
+  ],
+  "2026-12-25|oss-reverse-api": [
+   {
+    "d": "2026-12-09",
+    "id": "oss-devtools-mcp",
+    "t": "Chrome DevTools MCP: let your coding agent see the browser",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.288,
+    "by": "auto"
+   }
+  ],
+  "2026-12-25|robot-cybercab-owner": [
+   {
+    "d": "2026-12-11",
+    "id": "robot-rivian-d2",
+    "t": "Rivian's D2: a driverless R2 built only for Uber",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.186,
+    "by": "auto"
+   }
+  ],
+  "2026-12-25|robot-jrc-humanoids": [
+   {
+    "d": "2026-12-23",
+    "id": "robot-kawasaki-foxconn",
+    "t": "Kawasaki and Foxconn plan a robot company in Taiwan",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.233,
+    "by": "auto"
+   }
+  ],
+  "2026-12-25|skin-acne-mechanica": [
+   {
+    "d": "2026-11-38",
+    "id": "x-skin-winter",
+    "t": "Acne in winter: keep treating, keep the skin calm",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.25,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "skin-acne",
+    "t": "Acne: what the dermatology guideline recommends",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.231,
+    "by": "auto"
+   }
+  ],
+  "2026-12-25|theory-looped": [
+   {
+    "d": "2026-12-13",
+    "id": "theory-test-time",
+    "t": "Test-time compute: why thinking longer helps",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.232,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-22",
+    "id": "concept-moe",
+    "t": "Mixture of experts: giant models that mostly sleep",
+    "l": "Concept",
+    "c": "concept",
+    "s": 0.199,
+    "by": "auto"
+   }
+  ],
+  "2026-12-25|useful-leftovers": [
+   {
+    "d": "2026-12-21",
+    "id": "useful-goose",
+    "t": "Frozen goose for Christmas? Move it to the fridge",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.217,
+    "by": "auto"
+   }
   ]
  },
  "rejected": [
@@ -5610,7 +5885,34 @@
   "2026-12-24|robot-humanoid-alpha > 2026-12-10|robot-norinco",
   "2026-12-24|robot-tesco-mira > 2026-12-19|robot-pi1",
   "2026-12-24|robot-tesco-mira > 2026-12-23|robot-figure-loop",
-  "2026-12-24|theory-obfuscation > 2026-12-14|theory-noisy-tv"
+  "2026-12-24|theory-obfuscation > 2026-12-14|theory-noisy-tv",
+  "2026-12-25|camp-filter-freeze > 2026-12-24|camp-down-wet",
+  "2026-12-25|concept-sybil > 2026-12-09|concept-sim2real",
+  "2026-12-25|concept-sybil > 2026-12-19|concept-rho",
+  "2026-12-25|concept-sybil > 2026-12-24|concept-chip-ping",
+  "2026-12-25|es-acabar-de > 2026-12-11|es-cuando",
+  "2026-12-25|es-acabar-de > 2026-12-16|es-si-clauses",
+  "2026-12-25|field-mistletoe > 2026-12-15|field-birch-bark",
+  "2026-12-25|field-mistletoe > 2026-12-23|field-fatwood",
+  "2026-12-25|field-snow-break > 2026-12-10|field-feather",
+  "2026-12-25|field-snow-break > 2026-12-16|field-snow-fire",
+  "2026-12-25|field-snow-break > 2026-12-23|field-fatwood",
+  "2026-12-25|law-holiday-guests > 2026-12-15|law-stille-tag",
+  "2026-12-25|law-holiday-guests > 2026-12-24|law-finders-reward",
+  "2026-12-25|money-selling-gifts > 2026-12-21|money-donations",
+  "2026-12-25|munich-tree-disposal > 2026-12-15|munich-krippen",
+  "2026-12-25|munich-tree-disposal > 2026-12-20|munich-one-euro",
+  "2026-12-25|munich-tree-disposal > 2026-12-24|munich-christmas-days",
+  "2026-12-25|oss-reverse-api > 2026-12-08|oss-infisical",
+  "2026-12-25|oss-reverse-api > 2026-12-10|oss-context-mode",
+  "2026-12-25|robot-cybercab-owner > 2026-11-38|x-robot-export",
+  "2026-12-25|robot-cybercab-owner > 2026-12-09|robot-ethics",
+  "2026-12-25|robot-jrc-humanoids > 2026-12-09|robot-ethics",
+  "2026-12-25|robot-jrc-humanoids > 2026-12-20|robot-china-id",
+  "2026-12-25|skin-acne-mechanica > 2026-12-18|skin-patches",
+  "2026-12-25|theory-looped > 2026-12-24|theory-obfuscation",
+  "2026-12-25|useful-leftovers > 2026-11-38|x-useful-burns",
+  "2026-12-25|useful-leftovers > 2026-12-14|useful-stroke-fast"
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

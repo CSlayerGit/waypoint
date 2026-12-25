@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" font-family="Overpass, Helvetica, Arial, sans-serif">
+  <rect width="640" height="320" fill="#ffffff"/>
+  <text x="24" y="32" font-size="17" font-weight="700" fill="#13242e">A looped model reuses its middle layers</text>
+  <text x="24" y="54" font-size="13" fill="#4a5960">GLM-5.4 as described at release: 78 stored layers, 106 layers of computation per token</text>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#13242e"/></marker>
+    <marker id="arp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c8106f"/></marker>
+  </defs>
+  <!-- input -->
+  <text x="40" y="172" font-size="14" fill="#13242e" text-anchor="middle">token</text>
+  <line x1="62" y1="168" x2="92" y2="168" stroke="#13242e" stroke-width="2" marker-end="url(#ar)"/>
+  <!-- prelude -->
+  <rect x="96" y="128" width="130" height="80" rx="8" fill="#3a6a2c" fill-opacity="0.12" stroke="#3a6a2c" stroke-width="2"/>
+  <text x="161" y="162" font-size="15" font-weight="700" fill="#3a6a2c" text-anchor="middle">Prelude</text>
+  <text x="161" y="184" font-size="14" fill="#13242e" text-anchor="middle">26 layers</text>
+  <line x1="226" y1="168" x2="256" y2="168" stroke="#13242e" stroke-width="2" marker-end="url(#ar)"/>
+  <!-- loop block -->
+  <rect x="260" y="128" width="150" height="80" rx="8" fill="#c8106f" fill-opacity="0.10" stroke="#c8106f" stroke-width="2"/>
+  <text x="335" y="162" font-size="15" font-weight="700" fill="#c8106f" text-anchor="middle">Loop block</text>
+  <text x="335" y="184" font-size="14" fill="#13242e" text-anchor="middle">28 layers</text>
+  <path d="M385,128 C385,84 285,84 285,122" fill="none" stroke="#c8106f" stroke-width="2.5" marker-end="url(#arp)"/>
+  <text x="335" y="82" font-size="14" font-weight="700" fill="#c8106f" text-anchor="middle">run twice</text>
+  <line x1="410" y1="168" x2="440" y2="168" stroke="#13242e" stroke-width="2" marker-end="url(#ar)"/>
+  <!-- coda -->
+  <rect x="444" y="128" width="130" height="80" rx="8" fill="#a8551b" fill-opacity="0.12" stroke="#a8551b" stroke-width="2"/>
+  <text x="509" y="162" font-size="15" font-weight="700" fill="#a8551b" text-anchor="middle">Coda</text>
+  <text x="509" y="184" font-size="14" fill="#13242e" text-anchor="middle">24 layers</text>
+  <line x1="574" y1="168" x2="600" y2="168" stroke="#13242e" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="616" y="172" font-size="14" fill="#13242e" text-anchor="middle">out</text>
+  <!-- sums -->
+  <line x1="24" y1="236" x2="616" y2="236" stroke="#dedfd2" stroke-width="1"/>
+  <text x="24" y="264" font-size="14" fill="#13242e"><tspan font-weight="700">Stored weights:</tspan> 26 + 28 + 24 = 78 layers</text>
+  <text x="24" y="290" font-size="14" fill="#13242e"><tspan font-weight="700">Computation per token:</tspan> 26 + 28 + 28 + 24 = 106 layers</text>
+</svg>
