@@ -1,0 +1,423 @@
+{
+ "date": "2026-12-25",
+ "voice": "af_heart",
+ "engine": "kokoro-v1.0",
+ "cards": {
+  "news-ai-hacking": {
+   "file": "news-ai-hacking.mp3",
+   "duration": 102.96,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 11.52
+    },
+    {
+     "l": 2,
+     "t": 43.93
+    },
+    {
+     "l": 3,
+     "t": 75.61
+    },
+    {
+     "l": 4,
+     "t": 95.88
+    }
+   ]
+  },
+  "robot-cybercab-owner": {
+   "file": "robot-cybercab-owner.mp3",
+   "duration": 85.96,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 9.2
+    },
+    {
+     "l": 2,
+     "t": 31.45
+    },
+    {
+     "l": 3,
+     "t": 57.33
+    },
+    {
+     "l": 4,
+     "t": 76.27
+    }
+   ]
+  },
+  "robot-jrc-humanoids": {
+   "file": "robot-jrc-humanoids.mp3",
+   "duration": 92.87,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 11.01
+    },
+    {
+     "l": 2,
+     "t": 30.57
+    },
+    {
+     "l": 3,
+     "t": 66.31
+    },
+    {
+     "l": 4,
+     "t": 84.47
+    }
+   ]
+  },
+  "oss-reverse-api": {
+   "file": "oss-reverse-api.mp3",
+   "duration": 95.6,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 10.78
+    },
+    {
+     "l": 2,
+     "t": 36.08
+    },
+    {
+     "l": 3,
+     "t": 62.24
+    },
+    {
+     "l": 4,
+     "t": 86.75
+    }
+   ]
+  },
+  "theory-looped": {
+   "file": "theory-looped.mp3",
+   "duration": 94.86,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 11.12
+    },
+    {
+     "l": 3,
+     "t": 45.76
+    },
+    {
+     "l": 4,
+     "t": 73.5
+    },
+    {
+     "l": 5,
+     "t": 84.89
+    }
+   ]
+  },
+  "concept-sybil": {
+   "file": "concept-sybil.mp3",
+   "duration": 83.19,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 9.24
+    },
+    {
+     "l": 3,
+     "t": 31.45
+    },
+    {
+     "l": 4,
+     "t": 51.27
+    },
+    {
+     "l": 5,
+     "t": 74.29
+    }
+   ]
+  },
+  "es-acabar-de": {
+   "file": "es-acabar-de.mp3",
+   "duration": 69.13,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 9.41
+    },
+    {
+     "l": 2,
+     "t": 27.35
+    },
+    {
+     "l": 3,
+     "t": 43.7
+    },
+    {
+     "l": 4,
+     "t": 59.66
+    }
+   ]
+  },
+  "field-mistletoe": {
+   "file": "field-mistletoe.mp3",
+   "duration": 85.75,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 9.41
+    },
+    {
+     "l": 2,
+     "t": 32.64
+    },
+    {
+     "l": 3,
+     "t": 52.23
+    },
+    {
+     "l": 4,
+     "t": 76.38
+    }
+   ]
+  },
+  "field-snow-break": {
+   "file": "field-snow-break.mp3",
+   "duration": 73.97,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 9.13
+    },
+    {
+     "l": 2,
+     "t": 31.79
+    },
+    {
+     "l": 3,
+     "t": 44.85
+    },
+    {
+     "l": 4,
+     "t": 65.89
+    }
+   ]
+  },
+  "camp-filter-freeze": {
+   "file": "camp-filter-freeze.mp3",
+   "duration": 72.99,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 8.0
+    },
+    {
+     "l": 2,
+     "t": 28.8
+    },
+    {
+     "l": 3,
+     "t": 42.72
+    },
+    {
+     "l": 4,
+     "t": 67.08
+    }
+   ]
+  },
+  "useful-leftovers": {
+   "file": "useful-leftovers.mp3",
+   "duration": 78.56,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 8.34
+    },
+    {
+     "l": 2,
+     "t": 34.69
+    },
+    {
+     "l": 3,
+     "t": 54.38
+    },
+    {
+     "l": 4,
+     "t": 72.54
+    }
+   ]
+  },
+  "money-selling-gifts": {
+   "file": "money-selling-gifts.mp3",
+   "duration": 74.91,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 10.84
+    },
+    {
+     "l": 2,
+     "t": 35.89
+    },
+    {
+     "l": 3,
+     "t": 60.49
+    },
+    {
+     "l": 4,
+     "t": 66.21
+    }
+   ]
+  },
+  "law-holiday-guests": {
+   "file": "law-holiday-guests.mp3",
+   "duration": 75.15,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 9.03
+    },
+    {
+     "l": 2,
+     "t": 29.32
+    },
+    {
+     "l": 3,
+     "t": 55.62
+    },
+    {
+     "l": 4,
+     "t": 67.91
+    }
+   ]
+  },
+  "munich-tree-disposal": {
+   "file": "munich-tree-disposal.mp3",
+   "duration": 73.52,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 8.36
+    },
+    {
+     "l": 2,
+     "t": 31.66
+    },
+    {
+     "l": 3,
+     "t": 47.56
+    },
+    {
+     "l": 4,
+     "t": 66.21
+    }
+   ]
+  },
+  "skin-acne-mechanica": {
+   "file": "skin-acne-mechanica.mp3",
+   "duration": 74.23,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 8.6
+    },
+    {
+     "l": 2,
+     "t": 32.05
+    },
+    {
+     "l": 3,
+     "t": 43.93
+    },
+    {
+     "l": 4,
+     "t": 66.61
+    }
+   ]
+  },
+  "net-somatostatinoma": {
+   "file": "net-somatostatinoma.mp3",
+   "duration": 81.99,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 9.77
+    },
+    {
+     "l": 2,
+     "t": 31.66
+    },
+    {
+     "l": 3,
+     "t": 57.24
+    },
+    {
+     "l": 4,
+     "t": 72.93
+    }
+   ]
+  }
+ }
+}
