@@ -5585,6 +5585,286 @@
     "s": 0.217,
     "by": "auto"
    }
+  ],
+  "2026-12-26|camp-vbl": [
+   {
+    "d": "2026-12-24",
+    "id": "camp-down-wet",
+    "t": "Down or synthetic: what happens when it gets damp",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.308,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-07",
+    "id": "field-cold",
+    "t": "Staying warm outdoors: the C.O.L.D. rule",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.277,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-21",
+    "id": "camp-frozen-boots",
+    "t": "Stop your boots freezing solid overnight",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.275,
+    "by": "auto"
+   }
+  ],
+  "2026-12-26|es-recalentado": [
+   {
+    "d": "2026-12-25",
+    "id": "useful-leftovers",
+    "t": "Christmas leftovers: cool fast, and be careful with rice",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.062,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-20",
+    "id": "mx-romeritos",
+    "t": "Romeritos: the wild green on Mexico's Christmas table",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.165,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "es-ahorita",
+    "t": "Ahorita: Mexico's 'right now' that can mean later",
+    "l": "Spanish and Mexico",
+    "c": "language",
+    "s": 0.151,
+    "by": "auto"
+   }
+  ],
+  "2026-12-26|field-rime": [
+   {
+    "d": "2026-12-23",
+    "id": "field-inversion",
+    "t": "Grey in Munich? Climb above the fog lid",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.192,
+    "by": "auto"
+   }
+  ],
+  "2026-12-26|field-sun-after-snow": [
+   {
+    "d": "2026-12-08",
+    "id": "field-avalanche",
+    "t": "Read the avalanche bulletin before a winter hike",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.391,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "field-snowshoe",
+    "t": "First snowshoe hike: pick gentle terrain",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.263,
+    "by": "auto"
+   }
+  ],
+  "2026-12-26|law-snow-roof": [
+   {
+    "d": "2026-12-10",
+    "id": "law-tyres",
+    "t": "Winter tyres in Germany: the road decides, not the date",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.162,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-law-snow",
+    "t": "Snow on the pavement: Munich's clearing rules",
+    "l": "Bavarian law",
+    "c": "concept",
+    "s": 0.158,
+    "by": "auto"
+   }
+  ],
+  "2026-12-26|money-commuter-2026": [
+   {
+    "d": "2026-12-18",
+    "id": "money-return-2022",
+    "t": "Last call for your 2022 tax refund: 31 December",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.218,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "money-pauschbetrag",
+    "t": "Work costs under €1,230? Bunch them into one year",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.366,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-21",
+    "id": "money-donations",
+    "t": "Donating this year? The money must leave by the 31st",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.271,
+    "by": "auto"
+   }
+  ],
+  "2026-12-26|munich-sunday-swing": [
+   {
+    "d": "2026-12-16",
+    "id": "munich-between-years",
+    "t": "Between the years in Munich: what's on after Christmas",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.164,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-21",
+    "id": "munich-balcony",
+    "t": "Free music from the town hall balcony, until Thursday",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.193,
+    "by": "auto"
+   }
+  ],
+  "2026-12-26|net-sunitinib": [
+   {
+    "d": "2026-12-16",
+    "id": "net-everolimus",
+    "t": "Everolimus: the growth-signal blocker tested in RADIANT-3",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.475,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "net-cabozantinib",
+    "t": "Cabozantinib: a kinase blocker for advanced NETs",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.43,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "net-captem",
+    "t": "CAPTEM: the two-pill chemo for pancreatic NETs",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.316,
+    "by": "auto"
+   }
+  ],
+  "2026-12-26|news-pushback": [
+   {
+    "d": "2026-12-10",
+    "id": "theory-hallucinate",
+    "t": "Why language models guess: hallucination as a grading bug",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.067,
+    "by": "manual"
+   }
+  ],
+  "2026-12-26|robot-knr-giant": [
+   {
+    "d": "2026-12-13",
+    "id": "robot-calvin",
+    "t": "Wandercraft's Calvin hauls two tonnes in two hours",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.244,
+    "by": "auto"
+   }
+  ],
+  "2026-12-26|robot-rainbow-us": [
+   {
+    "d": "2026-12-25",
+    "id": "robot-jrc-humanoids",
+    "t": "Europe has 8% of humanoid robot firms, China 56%",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.179,
+    "by": "auto"
+   }
+  ],
+  "2026-12-26|skin-tea-tree": [
+   {
+    "d": "2026-12-10",
+    "id": "skin-bpo",
+    "t": "Benzoyl peroxide: 2.5% usually works as well as 10%",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.306,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-13",
+    "id": "skin-salicylic",
+    "t": "Salicylic acid: a pore-unclogger with thin evidence",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.298,
+    "by": "auto"
+   }
+  ],
+  "2026-12-26|theory-sycophancy": [
+   {
+    "d": "2026-12-24",
+    "id": "theory-obfuscation",
+    "t": "Punish a bad thought, and the model learns to hide it",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.203,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "theory-hallucinate",
+    "t": "Why language models guess: hallucination as a grading bug",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.196,
+    "by": "auto"
+   }
+  ],
+  "2026-12-26|useful-head-injury": [
+   {
+    "d": "2026-12-22",
+    "id": "useful-recovery",
+    "t": "Recovery position: for someone out cold but breathing",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.199,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-19",
+    "id": "useful-seizure",
+    "t": "Seizure: cushion the head, time it, don’t hold on",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.239,
+    "by": "auto"
+   }
   ]
  },
  "rejected": [
@@ -5912,7 +6192,32 @@
   "2026-12-25|skin-acne-mechanica > 2026-12-18|skin-patches",
   "2026-12-25|theory-looped > 2026-12-24|theory-obfuscation",
   "2026-12-25|useful-leftovers > 2026-11-38|x-useful-burns",
-  "2026-12-25|useful-leftovers > 2026-12-14|useful-stroke-fast"
+  "2026-12-25|useful-leftovers > 2026-12-14|useful-stroke-fast",
+  "2026-12-26|concept-square-cube > 2026-12-18|concept-hydride",
+  "2026-12-26|concept-square-cube > 2026-12-19|concept-rho",
+  "2026-12-26|concept-square-cube > 2026-12-22|concept-moe",
+  "2026-12-26|es-recalentado > 2026-12-18|es-se-lo",
+  "2026-12-26|field-rime > 2026-12-13|field-conifers",
+  "2026-12-26|field-rime > 2026-12-25|field-snow-break",
+  "2026-12-26|field-sun-after-snow > 2026-12-09|field-groedel",
+  "2026-12-26|law-snow-roof > 2026-12-19|law-licence",
+  "2026-12-26|money-commuter-2026 > 2026-12-14|money-freistellung",
+  "2026-12-26|munich-sunday-swing > 2026-11-38|x-munich-skate",
+  "2026-12-26|munich-sunday-swing > 2026-12-08|munich-dec",
+  "2026-12-26|news-pushback > 2026-12-18|news-states-sue",
+  "2026-12-26|news-pushback > 2026-12-20|news-oversight",
+  "2026-12-26|news-pushback > 2026-12-24|news-metr-audit",
+  "2026-12-26|oss-nomodem > 2026-12-09|oss-devtools-mcp",
+  "2026-12-26|oss-nomodem > 2026-12-20|oss-anarlog",
+  "2026-12-26|oss-nomodem > 2026-12-22|oss-voicestudio",
+  "2026-12-26|robot-knr-giant > 2026-12-14|robot-allex-02",
+  "2026-12-26|robot-knr-giant > 2026-12-24|robot-humanoid-alpha",
+  "2026-12-26|robot-rainbow-us > 2026-12-22|robot-agility",
+  "2026-12-26|robot-rainbow-us > 2026-12-24|robot-humanoid-alpha",
+  "2026-12-26|skin-tea-tree > 2026-11-38|x-skin-winter",
+  "2026-12-26|theory-sycophancy > 2026-12-14|theory-noisy-tv",
+  "2026-12-26|useful-head-injury > 2026-12-10|useful-hypothermia",
+  "2026-12-26|useful-head-injury > 2026-12-11|useful-co"
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }
