@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" font-family="Overpass, Helvetica, Arial, sans-serif">
+  <rect width="640" height="320" fill="#ffffff"/>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#13242e"/></marker></defs>
+  <text x="24" y="32" font-size="17" font-weight="700" fill="#13242e">Reproducible builds: two builders, one fingerprint</text>
+  <text x="24" y="54" font-size="13" fill="#4a5960">Same source, same tools, same steps: the output should match bit for bit</text>
+  <rect x="24" y="118" width="130" height="64" rx="6" fill="#ffffff" stroke="#13242e" stroke-width="2"/>
+  <text x="89" y="145" font-size="14" font-weight="700" fill="#13242e" text-anchor="middle">Source code</text>
+  <text x="89" y="165" font-size="13" fill="#4a5960" text-anchor="middle">one tagged version</text>
+  <line x1="154" y1="138" x2="204" y2="98" stroke="#13242e" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="154" y1="162" x2="204" y2="204" stroke="#13242e" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="208" y="72" width="176" height="52" rx="6" fill="#ffffff" stroke="#a8551b" stroke-width="2"/>
+  <text x="296" y="95" font-size="14" font-weight="700" fill="#a8551b" text-anchor="middle">Distro build server</text>
+  <text x="296" y="113" font-size="13" fill="#13242e" text-anchor="middle">makes the package</text>
+  <rect x="208" y="180" width="176" height="52" rx="6" fill="#ffffff" stroke="#3a6a2c" stroke-width="2"/>
+  <text x="296" y="203" font-size="14" font-weight="700" fill="#3a6a2c" text-anchor="middle">Independent rebuilder</text>
+  <text x="296" y="221" font-size="13" fill="#13242e" text-anchor="middle">builds it again</text>
+  <line x1="384" y1="98" x2="424" y2="98" stroke="#13242e" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="384" y1="206" x2="424" y2="206" stroke="#13242e" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="430" y="103" font-size="14" font-family="monospace" fill="#13242e">hash 7c1e…</text>
+  <text x="430" y="211" font-size="14" font-family="monospace" fill="#13242e">hash 7c1e…</text>
+  <text x="560" y="150" font-size="15" font-weight="700" fill="#3a6a2c" text-anchor="middle">match: the</text>
+  <text x="560" y="169" font-size="15" font-weight="700" fill="#3a6a2c" text-anchor="middle">build is honest</text>
+  <text x="24" y="270" font-size="13" fill="#13242e">A mismatch means something crept in between source and binary.</text>
+  <text x="24" y="292" font-size="13" fill="#c8106f">Limit: if the bad code is in the source itself, both builds match.</text>
+</svg>

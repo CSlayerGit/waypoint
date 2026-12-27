@@ -5865,6 +5865,286 @@
     "s": 0.239,
     "by": "auto"
    }
+  ],
+  "2026-12-27|camp-stove-co": [
+   {
+    "d": "2026-12-09",
+    "id": "camp-canister",
+    "t": "Why gas stoves sputter in the cold, and the fixes",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.237,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "useful-co",
+    "t": "Carbon monoxide: the headache that's really the heater",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.317,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-camp-condensation",
+    "t": "Why your winter tent gets wet inside, and the fix",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.3,
+    "by": "auto"
+   }
+  ],
+  "2026-12-27|concept-repro-builds": [
+   {
+    "d": "2026-12-23",
+    "id": "concept-git-sha256",
+    "t": "Why Git is changing how it names everything",
+    "l": "Concept",
+    "c": "concept",
+    "s": 0.185,
+    "by": "auto"
+   }
+  ],
+  "2026-12-27|es-uvas": [
+   {
+    "d": "2026-12-24",
+    "id": "es-que-deseos",
+    "t": "¡Que tengas feliz Navidad! Wishes with que",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.177,
+    "by": "auto"
+   }
+  ],
+  "2026-12-27|field-snow-blindness": [
+   {
+    "d": "2026-12-21",
+    "id": "skin-snow-spf",
+    "t": "Acne cream and a ski trip: pack sunscreen",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.099,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-22",
+    "id": "field-night-vision",
+    "t": "Hiking after dark: protect your night vision",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.218,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-26",
+    "id": "field-sun-after-snow",
+    "t": "Sun after a metre of snow: the Alps stay dangerous",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.157,
+    "by": "auto"
+   }
+  ],
+  "2026-12-27|field-whumpf": [
+   {
+    "d": "2026-12-21",
+    "id": "field-slope-angle",
+    "t": "Is this slope over 30 degrees? Ask your poles",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.259,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-26",
+    "id": "field-sun-after-snow",
+    "t": "Sun after a metre of snow: the Alps stay dangerous",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.409,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "field-avalanche",
+    "t": "Read the avalanche bulletin before a winter hike",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.311,
+    "by": "auto"
+   }
+  ],
+  "2026-12-27|law-phone-sick-note": [
+   {
+    "d": "2026-12-23",
+    "id": "law-sick-on-leave",
+    "t": "Ill over the holidays? Your leave days can come back",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.368,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "law-resturlaub",
+    "t": "Leftover holiday: does it vanish on 31 December?",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.196,
+    "by": "auto"
+   }
+  ],
+  "2026-12-27|money-homeoffice": [
+   {
+    "d": "2026-12-26",
+    "id": "money-commuter-2026",
+    "t": "Commuting in 2026? Every kilometre now counts at 38 cents",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.462,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "money-pauschbetrag",
+    "t": "Work costs under €1,230? Bunch them into one year",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.383,
+    "by": "auto"
+   }
+  ],
+  "2026-12-27|munich-silvester": [
+   {
+    "d": "2026-12-16",
+    "id": "munich-between-years",
+    "t": "Between the years in Munich: what's on after Christmas",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.159,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "useful-fireworks",
+    "t": "New Year fireworks in Germany: the rules in brief",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.35,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-23",
+    "id": "munich-xmas-eve",
+    "t": "Christmas Eve in Munich: what closes at 2 pm",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.253,
+    "by": "auto"
+   }
+  ],
+  "2026-12-27|net-enets-centre": [
+   {
+    "d": "2026-12-10",
+    "id": "net-aspen",
+    "t": "Small pNETs under 2 cm: why doctors often watch and wait",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.263,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-net-grade",
+    "t": "pNET grading: what the Ki-67 number means",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.245,
+    "by": "auto"
+   }
+  ],
+  "2026-12-27|news-anacron": [
+   {
+    "d": "2026-12-19",
+    "id": "news-rotsquatting",
+    "t": "AI agent skills point at names nobody owns",
+    "l": "AI security",
+    "c": "news",
+    "s": 0.179,
+    "by": "auto"
+   }
+  ],
+  "2026-12-27|robot-tesla-emag": [
+   {
+    "d": "2026-12-23",
+    "id": "robot-kawasaki-foxconn",
+    "t": "Kawasaki and Foxconn plan a robot company in Taiwan",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.145,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-25",
+    "id": "robot-jrc-humanoids",
+    "t": "Europe has 8% of humanoid robot firms, China 56%",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.198,
+    "by": "auto"
+   }
+  ],
+  "2026-12-27|skin-filaments": [
+   {
+    "d": "2026-12-13",
+    "id": "skin-salicylic",
+    "t": "Salicylic acid: a pore-unclogger with thin evidence",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.326,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "skin-acne",
+    "t": "Acne: what the dermatology guideline recommends",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.257,
+    "by": "auto"
+   }
+  ],
+  "2026-12-27|theory-reusable-holdout": [
+   {
+    "d": "2026-12-12",
+    "id": "theory-double-descent",
+    "t": "Double descent: why huge models don't just memorise",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.237,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-07",
+    "id": "lesson-mdl",
+    "t": "Minimum Description Length: learning is compression",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.176,
+    "by": "auto"
+   }
+  ],
+  "2026-12-27|useful-firework-eyes": [
+   {
+    "d": "2026-12-08",
+    "id": "useful-fireworks",
+    "t": "New Year fireworks in Germany: the rules in brief",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.243,
+    "by": "auto"
+   }
   ]
  },
  "rejected": [
@@ -6217,7 +6497,32 @@
   "2026-12-26|skin-tea-tree > 2026-11-38|x-skin-winter",
   "2026-12-26|theory-sycophancy > 2026-12-14|theory-noisy-tv",
   "2026-12-26|useful-head-injury > 2026-12-10|useful-hypothermia",
-  "2026-12-26|useful-head-injury > 2026-12-11|useful-co"
+  "2026-12-26|useful-head-injury > 2026-12-11|useful-co",
+  "2026-12-27|camp-stove-co > 2026-12-08|camp-winter",
+  "2026-12-27|concept-repro-builds > 2026-12-19|concept-rho",
+  "2026-12-27|concept-repro-builds > 2026-12-25|concept-sybil",
+  "2026-12-27|es-uvas > 2026-12-18|es-se-lo",
+  "2026-12-27|es-uvas > 2026-12-22|es-futuro-probabilidad",
+  "2026-12-27|field-snow-blindness > 2026-12-21|field-slope-angle",
+  "2026-12-27|field-whumpf > 2026-12-12|field-snowshoe",
+  "2026-12-27|law-phone-sick-note > 2026-12-16|law-weihnachtsgeld",
+  "2026-12-27|money-homeoffice > 2026-12-22|money-gift-tax",
+  "2026-12-27|munich-silvester > 2026-12-08|munich-dec",
+  "2026-12-27|net-enets-centre > 2026-12-21|net-insulinoma",
+  "2026-12-27|news-anacron > 2026-12-22|news-eim1",
+  "2026-12-27|news-anacron > 2026-12-23|news-opus56",
+  "2026-12-27|oss-mineru > 2026-11-38|x-oss-magnitude",
+  "2026-12-27|oss-mineru > 2026-12-12|oss-openworker",
+  "2026-12-27|oss-mineru > 2026-12-19|oss-ardia",
+  "2026-12-27|robot-moonfall > 2026-11-38|x-robot-digit",
+  "2026-12-27|robot-moonfall > 2026-12-12|robot-termit",
+  "2026-12-27|robot-moonfall > 2026-12-26|robot-knr-giant",
+  "2026-12-27|robot-tesla-emag > 2026-12-12|robot-termit",
+  "2026-12-27|robot-tesla-emag > 2026-12-25|robot-cybercab-owner",
+  "2026-12-27|skin-filaments > 2026-11-38|x-skin-winter",
+  "2026-12-27|theory-reusable-holdout > 2026-12-09|theory-diffusion",
+  "2026-12-27|useful-firework-eyes > 2026-12-19|useful-seizure",
+  "2026-12-27|useful-firework-eyes > 2026-12-26|useful-head-injury"
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

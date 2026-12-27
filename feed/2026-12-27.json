@@ -1,0 +1,444 @@
+{
+ "date": "2026-12-27",
+ "title": "A hidden backdoor, Moon drones and twelve grapes",
+ "cards": [
+  {
+   "id": "news-anacron",
+   "cat": "news",
+   "label": "Tech news",
+   "minutes": 1.5,
+   "title": "A backdoor in anacron, and agents that tune themselves",
+   "dek": "Google found hidden root access in a Debian scheduling tool, and a new benchmark asks whether AI agents can improve their own tooling.",
+   "body": [
+    "A Google security researcher, Charlie Schaezlein, found a backdoor in Debian's `anacron` package, the small tool that runs scheduled jobs on machines that aren't always switched on. It arrived in December 2025 inside a commit that claimed to add hash checks for job scripts. If a roughly 4-kilobyte file with a specific name and fingerprint sits in the temporary folder, anacron runs it as root. The trigger fingerprint was hidden, base64-encoded, inside an ordinary error message. Details are in the [oss-security post](https://www.openwall.com/lists/oss-security/2026/12/24/12).",
+    "It's tracked as CVE-2026-159651 and affects anacron versions 2.3-46 to 2.3-53. That means Debian testing and unstable, Kali, and Ubuntu 26.10. Debian 13 stable and Ubuntu 26.04 LTS ship older, clean versions. Google told Debian privately on 23 December and a fix, version 2.3-53.1, landed the next day. It only gives root to someone who can already place a file on the machine, and nobody knows yet whether it was used.",
+    "In AI, a 24 December preprint called [RSIBench](https://arxiv.org/abs/2612.41450) let seven models edit their own agent harness over five rounds, keeping a change only if it helped on training tasks. On 50 tasks they never trained on, Claude Opus 5 gained 8.3 points while GPT-5.5 gained half a point and fell back in science. The authors caution that each result comes from a single search on small test sets."
+   ],
+   "key": "If you run Debian testing, Kali or Ubuntu 26.10, check that anacron is at least 2.3-53.1 with `dpkg -l anacron`, and update today.",
+   "source": {
+    "name": "BleepingComputer: Google finds year-old Anacron backdoor affecting Debian, Ubuntu and Kali Linux",
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"
+   },
+   "more": {
+    "name": "RSIBench: Can AI agents improve their own harnesses? (alphaXiv)",
+    "url": "https://www.alphaxiv.org/abs/2612.41450"
+   }
+  },
+  {
+   "id": "robot-moonfall",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "NASA's MoonFall drones will hop across the Moon",
+   "dek": "JPL has finished designing three rocket-powered flyers meant to scout the lunar south pole from late 2028.",
+   "body": [
+    "NASA's Jet Propulsion Laboratory says the designs for MoonFall are complete. The plan is three flying robots of about 250 kilograms each, with a fourth kept on Earth as a spare, aimed at the Moon's south pole in late 2028. Their flight software has already flown on a commercial quadcopter here on Earth.",
+    "A lunar drone can't use propellers, because there is no air to push against. Instead MoonFall uses hydrazine thrusters. Hydrazine is a monopropellant: it splits into hot gas when it passes over a catalyst, so no separate oxidiser is needed. The drones fly by rocket, land, and fly again, which could let them reach rough terrain a rover would struggle to cross.",
+    "JPL also built Ingenuity, the helicopter that made 72 flights on Mars. Mars has a thin atmosphere, so rotors worked there; the Moon needs a different trick. Late 2028 is a target, not a booked launch."
+   ],
+   "key": "With no air, a Moon drone is really a small rocket that lands and takes off again: thrust replaces lift.",
+   "source": {
+    "name": "RobotToday Weekly, 21–25 December 2026",
+    "url": "https://robottoday.com/article/robottoday-weekly-december-21-25-2026"
+   },
+   "more": {
+    "name": "NASA JPL: MoonFall lunar drones taking shape",
+    "url": "https://www.jpl.nasa.gov/news/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+   }
+  },
+  {
+   "id": "robot-tesla-emag",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "Tesla may buy German machine tools for its robot parts",
+   "dek": "Germany's competition watchdog cleared Tesla to take over equipment, patents and staff from EMAG in Salach.",
+   "body": [
+    "On 23 December the Bundeskartellamt, Germany's competition authority, allowed Tesla to buy parts of the EMAG group. The deal covers high-precision machine tools, laser machines, intellectual property and employees from EMAG's site in Salach, in Baden-Württemberg. According to the trade press, Tesla uses these machines to make components for its humanoid robot. No price was published.",
+    "Why would a merger watchdog care about machine tools? In Germany, larger takeovers have to be notified and cleared before they close, so the authority can check that a buyer doesn't gain a choke point over a market. Here it saw no such problem.",
+    "The bigger story is the supply chain. Humanoid robots need many precise joints, gears and actuators, and making them in volume takes specialised machinery. Buying a slice of a German toolmaker gives Tesla more control over how those parts are made, rather than ordering them from suppliers."
+   ],
+   "key": "Building robots at scale is as much about owning the machines that make the joints as about the robot itself.",
+   "source": {
+    "name": "RobotToday Weekly, 21–25 December 2026",
+    "url": "https://robottoday.com/article/robottoday-weekly-december-21-25-2026"
+   },
+   "more": {
+    "name": "Bundeskartellamt press release (German)",
+    "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_23_2026_Tesla_EMAG.html"
+   }
+  },
+  {
+   "id": "oss-mineru",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "minutes": 1.5,
+   "title": "MinerU: turn messy PDFs into clean Markdown",
+   "dek": "A document parser that pulls text, tables, formulas and figures out of PDFs, scans and Office files, on your own machine.",
+   "image": {
+    "src": "https://opengraph.githubassets.com/1/opendatalab/MinerU",
+    "alt": "GitHub social card for the MinerU repository by opendatalab, a tool for converting PDFs and other documents into Markdown and JSON",
+    "width": 1200,
+    "height": 600,
+    "credit": "MinerU project",
+    "creditUrl": "https://github.com/opendatalab/MinerU"
+   },
+   "body": [
+    "PDFs are built for printing, not for reading by software: columns, footnotes, tables and equations all come out scrambled when you copy them. [MinerU](https://github.com/opendatalab/MinerU), from Shanghai's OpenDataLab, uses layout, OCR, table and formula models to rebuild the reading order and export Markdown or structured JSON. It also handles scans, photos of pages, EPUB, HTML and Word or OpenDocument files, and it trended on GitHub this week after version 4.5.6 shipped on 26 December.",
+    "Version 4.5 adds four quality tiers, from a fast `flash` mode to `advanced`. The project reports about 95.7 on the OmniDocBench benchmark for its standard tier, with only a small drop on photographed and warped pages. The small model bundle is about 400 megabytes, runs on a plain CPU, and can use Nvidia, AMD, Intel or Apple graphics. Those scores are the team's own.",
+    "To try it, you need Python 3.11 or newer. Install the package `mineru` into a fresh virtual environment, then run `mineru-kit parse paper.pdf -o paper.md`. Models download on first use, and there's a browser demo on Hugging Face if you'd rather not install anything. The licence is the MinerU Open Source License, based on Apache 2.0 with extra conditions, so read it before using MinerU in a product."
+   ],
+   "key": "Try it: run one of your own scanned PDFs through `mineru-kit parse` and compare the Markdown with what copy and paste gives you.",
+   "source": {
+    "name": "MinerU on PyPI (README, version 4.5.6)",
+    "url": "https://pypi.org/project/mineru/"
+   },
+   "more": {
+    "name": "MinerU documentation",
+    "url": "https://opendatalab.github.io/MinerU/"
+   }
+  },
+  {
+   "id": "theory-reusable-holdout",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "minutes": 1.5,
+   "title": "Adaptive overfitting: when the test set gets used up",
+   "dek": "Why checking your ideas against the same held-out data again and again slowly turns it into training data.",
+   "body": [
+    "Machine learning keeps a holdout set aside so you can measure how well a model works on data it never saw. The guarantee only holds if you look once. In practice we look many times: try a change, check the holdout score, keep what helps. Each check leaks a little information, and choices tuned to those leaks fit the quirks of that particular holdout. Kaggle leaderboards show this when rankings reshuffle on the final hidden test.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-27/thresholdout.svg",
+      "kind": "diagram",
+      "alt": "Flow diagram of Thresholdout: a question is scored on both the training set and the holdout; if the two scores are close, the training score is returned; if they are far apart, the holdout score is returned with a little noise and some budget is used up",
+      "width": 640,
+      "height": 330,
+      "caption": "Thresholdout only lets the holdout speak when the training set is clearly misleading you."
+     }
+    },
+    "In 2015, Dwork, Feldman, Hardt, Pitassi, Reingold and Roth showed in [Science](https://arxiv.org/abs/1506.02629) how to reuse a holdout safely. Their Thresholdout method borrows from differential privacy: answer from the training set unless it disagrees noticeably with the holdout, and when it does, reveal the holdout score only with noise added. The number of safe questions then grows roughly with the square of the holdout's size.",
+    "RSIBench, in today's news, uses a related idea: agents keep a change only if it helps on training tasks, and the separate held-out tasks play no part in choosing. That's why a gain on held-out tasks counts as real improvement, and why a fall, like GPT-5.5's in science, signals overfitting to the training tasks."
+   ],
+   "key": "Every time you peek at a test set and act on it, it becomes a little less of a test.",
+   "source": {
+    "name": "Google Research: The reusable holdout",
+    "url": "https://research.google/blog/the-reusable-holdout-preserving-validity-in-adaptive-data-analysis/"
+   },
+   "more": {
+    "name": "Dwork et al.: Generalization in adaptive data analysis and holdout reuse (arXiv 1506.02629)",
+    "url": "https://arxiv.org/abs/1506.02629"
+   }
+  },
+  {
+   "id": "concept-repro-builds",
+   "cat": "concept",
+   "label": "Concept",
+   "minutes": 1.5,
+   "title": "Reproducible builds: proving a binary matches its source",
+   "dek": "If anyone can rebuild a package bit for bit, a tampered build can't hide, though a tampered source still can.",
+   "body": [
+    "Almost everyone installs software as ready-made binaries, not source code. So how do you know the binary was really made from the published source, and that nobody slipped something in on the build server? A build is reproducible when anyone with the same source, tools and instructions gets a [bit-for-bit identical](https://reproducible-builds.org/docs/definition/) result. Then independent rebuilders can compare cryptographic hashes, and any mismatch is a red flag.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-27/repro-builds.svg",
+      "kind": "diagram",
+      "alt": "Diagram: one tagged version of source code is built by a distribution's build server and by an independent rebuilder; both produce the same hash, which shows the build is honest; a note says that bad code in the source itself would still produce matching builds",
+      "width": 640,
+      "height": 320,
+      "caption": "Matching fingerprints prove the build step, not the code."
+     }
+    },
+    "Getting there is fiddly, because builds pick up accidental differences. Timestamps are the biggest culprit, so tools read a fixed date from the variable `SOURCE_DATE_EPOCH`, usually the last commit's time. File order from directory listings must be sorted, and build paths baked into debug data get rewritten. Debian has spent over a decade on this.",
+    "The anacron backdoor shows the limit. Its code sat openly in the package's source history, so every honest rebuild reproduced it faithfully. Reproducible builds stop attacks between source and binary, like a compromised build machine. Catching bad source still takes people, or tools, reading the changes."
+   ],
+   "key": "Reproducibility verifies the build, not the intent: it turns 'trust the builder' into 'trust the source', which still needs review.",
+   "source": {
+    "name": "Reproducible Builds: Which problems do they solve?",
+    "url": "https://reproducible-builds.org/docs/which-problems-do-reproducible-builds-solve/"
+   },
+   "more": {
+    "name": "Reproducible Builds: SOURCE_DATE_EPOCH",
+    "url": "https://reproducible-builds.org/docs/source-date-epoch/"
+   }
+  },
+  {
+   "id": "es-uvas",
+   "cat": "language",
+   "label": "Spanish",
+   "minutes": 1,
+   "title": "Las doce uvas: twelve grapes, twelve bells",
+   "dek": "Spain's New Year's Eve ritual, the words that go with it, and the one letter you must not drop.",
+   "body": [
+    "On *Nochevieja*, New Year's Eve, people in Spain eat *las doce uvas de la suerte*, the twelve lucky grapes: one on each of the twelve *campanadas*, the bell strokes at midnight. The famous clock is on the Real Casa de Correos at Madrid's Puerta del Sol, and the whole country watches it on television. Each grape stands for a wish for one month of the coming year.",
+    "Two origin stories compete. One says that in 1909 a large grape harvest was sold off in packs of twelve as lucky grapes. But [newspapers mention the custom](https://www.nationalgeographicla.com/historia/2024/12/ano-nuevo-por-que-se-comen-12-uvas-en-nochevieja) back in the 1880s, when ordinary Madrileños reportedly gathered in the square to eat grapes at midnight, mocking a well-off habit of grapes with champagne. The tradition later spread to Latin America and Portugal.",
+    "Useful phrases: *tomarse las uvas*, to eat the grapes; *¡Feliz Año Nuevo!*; *¡Próspero Año Nuevo!* Before the twelve strokes come the *cuartos*, quicker double chimes, and starting on those is the classic rookie mistake. And keep the tilde: *año* is year, but *ano* means anus."
+   ],
+   "key": "Write it with the ñ: '¡Feliz año!' wishes a happy year; without the tilde, it wishes something rather different.",
+   "source": {
+    "name": "National Geographic (Spanish): Por qué se comen 12 uvas en Nochevieja",
+    "url": "https://www.nationalgeographicla.com/historia/2024/12/ano-nuevo-por-que-se-comen-12-uvas-en-nochevieja"
+   }
+  },
+  {
+   "id": "field-whumpf",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1.5,
+   "title": "Whumpf, cracks, fresh slides: the snow is warning you",
+   "dek": "Three alarm signs that mean a buried weak layer is ready to fail, and why turning back is the right call.",
+   "body": [
+    "You step onto a snowy slope and hear a deep *whumpf*, like a muffled drum, and the snow seems to sink slightly. That sound is a buried weak layer collapsing under the slab of firmer snow above it. Sometimes a crack shoots away from your skis or boots for metres. Both mean the snowpack is unstable right now, and the German Alpine Club lists them as [alarm signs](https://www.alpenverein.de/artikel/vorsichtsmassnahmen-winter-gebirge_c223fb9e-85c7-44e2-a810-4fa2d830681c) of hidden weak layers.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-27/whumpf.svg",
+      "kind": "diagram",
+      "alt": "Cross-section of a snowpack: a slab of bonded snow lies on a thin buried weak layer above an old firm base; a footstep makes the weak layer collapse with a whumpf, and the fracture runs sideways along the layer as a shooting crack",
+      "width": 640,
+      "height": 334,
+      "caption": "The sound comes from below: the weak layer gives way under the slab."
+     }
+    },
+    "The third sign is fresh slab avalanches on slopes like the one you're on. Add the warning conditions: fresh wind-drifted snow, shown by dunes and cornices; more than about 30 centimetres of new snow during your tour; and snow made wet by rain, warmth or sun. Slabs can release on slopes from about 30 degrees, and they can be triggered from flatter ground below.",
+    "The rule is simple: if you notice any of these, avoid steep slopes or turn around. Check the [Bavarian avalanche report](https://lawinenwarndienst.bayern.de) before you go, and if you head into avalanche terrain, carry a transceiver, probe and shovel and know how to use them."
+   ],
+   "key": "A whumpf on flat ground is free information: the snowpack just told you it's unstable, so stay off and below steep slopes today.",
+   "source": {
+    "name": "Bergwelten: Lawinensicherheit, Gefahrenzeichen und Verhalten im Gelände",
+    "url": "https://www.bergwelten.com/a/lawinensicherheit-gefahrenzeichen-und-verhalten-im-gelande"
+   },
+   "more": {
+    "name": "DAV: Vorsichtsmaßnahmen im winterlichen Gebirge",
+    "url": "https://www.alpenverein.de/artikel/vorsichtsmassnahmen-winter-gebirge_c223fb9e-85c7-44e2-a810-4fa2d830681c"
+   }
+  },
+  {
+   "id": "field-snow-blindness",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Snow blindness: a sunburn you feel hours later",
+   "dek": "Bright snow plus altitude can burn the surface of your eyes; the pain arrives in the evening.",
+   "body": [
+    "Fresh snow reflects sunlight strongly, so your eyes get UV from above and below. Radiation also rises about 10 to 12 percent for every 1,000 metres you climb. Too much burns the cornea, the clear front of the eye. The catch is the delay: symptoms usually start six to eight hours later, often after you're home.",
+    "It feels like sand in the eyes: stabbing pain, red, watering, swollen eyes, strong sensitivity to light and blurred vision. Rest in a dark room, keep both eyes closed or covered, and use cool compresses. A doctor can prescribe pain relief and eye drops. Most cases heal within two or three days, but see a doctor if it's severe or not improving.",
+    "Prevention is cheap. The health insurer TK advises sunglasses with a CE mark, at least filter category 3, and [category 4 on snow or ice](https://www.tk.de/techniker/gesundheit-foerdern/reisen/reisen-ohne-risiko/schneeblindheit-2009196), with side protection. Category 4 lenses are too dark for driving, so carry a second pair for the car. Wear them on cloudy days too: UV passes through cloud."
+   ],
+   "key": "On snow, wear wraparound category 3 or 4 sunglasses even when it's overcast, and switch to a lighter pair before you drive home.",
+   "source": {
+    "name": "Techniker Krankenkasse: Was ist Schneeblindheit?",
+    "url": "https://www.tk.de/techniker/gesundheit-foerdern/reisen/reisen-ohne-risiko/schneeblindheit-2009196"
+   },
+   "more": {
+    "name": "DAV: Bergwandercheck, Sehstörungen",
+    "url": "https://www.alpenverein.de/artikel/bergwandercheck-sehstoerungen_8870ff38-a1f1-4d74-bb76-5418e8b65cd6"
+   }
+  },
+  {
+   "id": "camp-stove-co",
+   "cat": "field",
+   "label": "Camping",
+   "minutes": 1,
+   "title": "Cooking in the tent porch? Mind the carbon monoxide",
+   "dek": "A winter storm makes the vestibule tempting, but a sealed tent can trap an invisible poison.",
+   "body": [
+    "When it's snowing sideways, cooking in the tent's porch feels sensible. The risk is carbon monoxide, a gas you can't see, smell or taste. Stoves make it when combustion is incomplete, which is more likely when a cold pot sits close over the flame or the air is stale. A winter tent zipped tight against the wind is very good at holding it in. The [American Alpine Institute](https://www.alpineinstitute.com/carbon-monoxide-poisoning-in-tents/) puts US deaths from carbon monoxide in tents and campers at about 30 a year.",
+    "Early signs are easy to blame on altitude or tiredness: headache, dizziness, nausea and confusion. Sleepiness is the dangerous part, because someone who dozes off keeps breathing it.",
+    "Cook outside if you can. If you must use the porch, keep the stove at the very door, open the vents and the door wide, sit upright and never lie down while it burns, and turn it off the moment the water boils. Never run a stove or heater for warmth inside a tent. If anyone gets a headache or feels sick, get everyone into fresh air and call 112 if symptoms persist."
+   ],
+   "key": "A stove in the porch needs an open door and an awake cook; never leave it running for warmth.",
+   "source": {
+    "name": "American Alpine Institute: Carbon monoxide poisoning in tents",
+    "url": "https://www.alpineinstitute.com/carbon-monoxide-poisoning-in-tents/"
+   }
+  },
+  {
+   "id": "useful-firework-eyes",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1.5,
+   "title": "Fireworks and eyes: prevent it, and what to do",
+   "dek": "Hundreds of people in Germany injure their eyes every New Year, most of them bystanders.",
+   "body": [
+    "German eye clinics treated 781 people for fireworks eye injuries in the five days around New Year 2023/24, according to the German Ophthalmological Society's survey. About 60 percent hadn't lit anything themselves; they were bystanders. Nearly 40 percent were children or teenagers, and children under 12 are especially often hit. Injuries range from burns and grit to torn eyeballs that can cost the eye.",
+    "Prevention works best. If you're outside or on a balcony at midnight, wear closed safety goggles, from a DIY store, or ski goggles. Families with small children are safest watching from indoors. On New Year's Day, tell children not to pick up unexploded bangers. The [society's advice](https://dog.org/wp-content/uploads/sites/11/2024/12/PM-DOG-_Feuerwerk_2024_F.pdf) is blunt: the safest fireworks are professional displays.",
+    "If an eye is hurt, call 112 for anything serious. Don't rub it, and don't try to pull out anything stuck in it. Cover both eyes loosely, because the injured eye moves whenever the healthy one does; a clean cloth or a paper cup works. For a splash of chemicals, rinse with plenty of clean water first. Then go straight to an eye emergency department, which large clinics staff all night."
+   ],
+   "key": "Pack ski goggles for midnight, and if an eye is hit: no rubbing, cover both eyes, call 112.",
+   "source": {
+    "name": "Deutsche Ophthalmologische Gesellschaft: press release on fireworks injuries",
+    "url": "https://dog.org/wp-content/uploads/sites/11/2024/12/PM-DOG-_Feuerwerk_2024_F.pdf"
+   },
+   "more": {
+    "name": "t-online: Erste Hilfe bei Verletzungen durch Böller und Raketen",
+    "url": "https://www.t-online.de/leben/familie/id_51836242/unfaelle-an-silvester-erste-hilfe-bei-verletzungen-durch-boeller-und-raketen.html"
+   }
+  },
+  {
+   "id": "money-homeoffice",
+   "cat": "useful",
+   "label": "Money",
+   "minutes": 1,
+   "title": "Worked from home this year? Count your days now",
+   "dek": "The Homeoffice-Pauschale is 6 euros a day, up to 210 days, but it only pays off above the standard allowance.",
+   "body": [
+    "For every day you work mainly from home, you can claim 6 euros as a work expense in your 2026 tax return, up to 210 days, or 1,260 euros a year. You don't need a separate study. On days you travel to your workplace you claim the commuting allowance instead; the exception is people with no desk at work at all, such as many teachers.",
+    "The catch: the home-office allowance counts towards your work expenses, and every employee already gets 1,230 euros of those automatically. Home-office days alone only start to help from day 206. It pays off when you add other costs, such as commuting on your office days, a laptop, union fees or training.",
+    "You don't need receipts for the daily allowance, but the tax office may ask how you got your number. Now, at year's end, is the easiest time to [count the days](https://www.vlh.de/wissen-service/steuer-abc/was-bringt-mir-die-homeoffice-pauschale.html) from your calendar, or ask your employer for a short confirmation. It goes in Anlage N."
+   ],
+   "key": "Before your calendar fades from memory, write down how many 2026 days you worked from home and how many you commuted.",
+   "source": {
+    "name": "VLH: Was bringt mir die Homeoffice-Pauschale?",
+    "url": "https://www.vlh.de/wissen-service/steuer-abc/was-bringt-mir-die-homeoffice-pauschale.html"
+   },
+   "more": {
+    "name": "finanz.de: Homeoffice-Pauschale",
+    "url": "https://www.finanz.de/steuern/homeoffice-pauschale/"
+   }
+  },
+  {
+   "id": "law-phone-sick-note",
+   "cat": "concept",
+   "label": "German law",
+   "minutes": 1,
+   "title": "Sick note by phone: still allowed, but on borrowed time",
+   "dek": "The coalition wants to scrap it, but until a law passes, the current rules apply.",
+   "body": [
+    "Caught the flu between the years? Under the health system's rules, a practice that knows you can sign you off by phone for up to five calendar days if your symptoms are mild. ADAC says you must have been seen there in person within the last two years. A phone extension generally isn't possible; for that you go in.",
+    "Your duties as an employee: tell your employer right away that you're ill. If it lasts more than three calendar days, a doctor's certificate is due by the next working day, unless your contract or employer asks for it sooner. Since 2022 the practice sends it electronically to your health insurer, and your employer fetches it there, so you no longer hand in paper.",
+    "In July 2026 the CDU/CSU and SPD coalition agreed to abolish phone sick notes and require a certificate from the first day. As of the latest reports in December, there is only a draft bill in preparation, no date and nothing passed by the Bundestag. Doctors' groups and the AOK oppose the change. Video consultations are expected to remain."
+   ],
+   "key": "Ill this week? Phone your usual practice, report sick to your employer the same morning, and expect a certificate to be needed from day four.",
+   "source": {
+    "name": "ADAC: Telefonische Krankschreibung",
+    "url": "https://www.adac.de/gesundheit/krankheiten/telefonische-krankschreibung/"
+   },
+   "more": {
+    "name": "Staffomatic: Bleibt die telefonische Krankschreibung? Ein Faktencheck",
+    "url": "https://staffomatic.com/de/blog/bleibt-die-telefonische-krankschreibung-bestehen-ein-faktencheck"
+   }
+  },
+  {
+   "id": "munich-silvester",
+   "cat": "concept",
+   "label": "Munich",
+   "minutes": 1.5,
+   "title": "New Year's Eve in Munich: where to go, what's banned",
+   "dek": "A party at the Theresienwiese, firework-free zones in the old town, and trains running all night.",
+   "body": [
+    "The big party is Tollwood's Silvester night on the Theresienwiese, on Thursday 31 December. Doors open at 7 pm, live music starts at 7.30 and there's no fixed end, with a midnight waltz and a club area run by Harry Klein. You need a ticket. No fireworks are allowed on the grounds, not even sparklers. U4 or U5 to Theresienwiese.",
+    "Rules in town: from 9 pm to 2 am, no fireworks may be carried or set off in the pedestrian zone, including Marienplatz and Stachus, or on the Viktualienmarkt. Only the smallest category, such as sparklers, is exempt. Inside the Mittlerer Ring, loud bangers are banned all day on the 31st and 1st, while rockets and fountains are allowed. Around Hellabrunn zoo, all bangers and rockets are banned all year, and the palace administration asks for no fireworks at all in the English Garden. Details on [muenchen.de](https://www.muenchen.de/veranstaltungen/feuerwerk-silvester-2026-2027-regeln-boeller-verbot).",
+    "For watching rather than lighting, the city suggests the Olympiaberg, the Isar bridges, the Friedensengel terrace and the Monopteros. The U-Bahn runs through the night, about every 30 minutes, plus night trams and buses. On New Year's Day, M-Bäder pools open from noon to 8 pm, and the Eiszauber rink at Stachus runs until 10 January."
+   ],
+   "key": "Heading into the old town at midnight? Leave the bangers at home, take goggles, and plan your way back on the all-night U-Bahn.",
+   "source": {
+    "name": "muenchen.de: Silvester in München, Tipps und Events",
+    "url": "https://www.muenchen.de/freizeit/silvester-muenchen-tipps-events-neujahr-2026-2027"
+   },
+   "more": {
+    "name": "muenchen.de: Tollwood Winterfestival 2026",
+    "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/tollwood-winterfestival-2026"
+   }
+  },
+  {
+   "id": "skin-filaments",
+   "cat": "concept",
+   "label": "Skin care",
+   "minutes": 1,
+   "title": "Those dots on your nose may not be blackheads",
+   "dek": "Sebaceous filaments are normal pore linings; squeezing them only brings them back.",
+   "body": [
+    "Look closely at your nose and you may see tiny grey, tan or skin-coloured dots, flat and evenly spaced. Those are usually sebaceous filaments: thread-like linings of your oil glands that carry sebum to the surface. Everyone has them. A blackhead is different: a plug of oil and dead skin that has darkened at the opening, so it's darker, often black, and may sit in a slight bump.",
+    "Squeezing or pore strips empty filaments for a while, but [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/24571-sebaceous-filaments) notes they refill within about a month, and fingernails can damage the skin and let bacteria in. Pore strips can also dry out your skin.",
+    "You can't get rid of them, only make them less visible. Salicylic acid helps clear dead skin from the pore opening, and a retinoid such as adapalene, sold without prescription in some countries, keeps pores from clogging. Start every other night with a moisturiser to limit irritation. If dark plugs and spots keep coming, that's acne, and worth a dermatologist."
+   ],
+   "key": "Flat, pale and evenly spaced is normal skin; leave it alone, and use salicylic acid or a retinoid if they bother you.",
+   "source": {
+    "name": "Cleveland Clinic: Sebaceous filaments",
+    "url": "https://my.clevelandclinic.org/health/diseases/24571-sebaceous-filaments"
+   }
+  },
+  {
+   "id": "net-enets-centre",
+   "cat": "concept",
+   "label": "NET basics",
+   "minutes": 1,
+   "title": "Rare tumour, specialist team: ENETS centres",
+   "dek": "European certification marks hospitals with real experience in neuroendocrine tumours, and Munich has one.",
+   "body": [
+    "Pancreatic neuroendocrine tumours are rare, so a general hospital may see only a few a year. The European Neuroendocrine Tumor Society, ENETS, certifies Centres of Excellence: hospitals that treat many NET patients and plan each case together across specialties such as gastroenterology, surgery, nuclear medicine, radiology, pathology and oncology.",
+    "The heart of such a centre is the tumour board, a regular meeting where these specialists look at your scans, pathology and history together and agree a plan. For NETs that matters, because choices like watching and waiting, surgery, somatostatin analogues or radioligand therapy depend on grade, spread and symptoms.",
+    "In Munich, the [GEPNET centre at LMU Klinikum](https://lmu-klinikum.de/ccc-GEPNET) in Großhadern has been an ENETS Centre of Excellence since 2011, and its interdisciplinary NET tumour board plans treatment. It takes appointment requests online and has separate contacts for patients and referring doctors. Tübingen is another certified centre in southern Germany."
+   ],
+   "key": "With a NET diagnosis, ask whether your case has been or can be discussed at an ENETS-certified tumour board.",
+   "source": {
+    "name": "LMU Klinikum: GEPNET, was uns auszeichnet",
+    "url": "https://lmu-klinikum.de/ccc-GEPNET/uber-uns/was-uns-auszeichnet/60cbf706ad446b28"
+   },
+   "more": {
+    "name": "Universitätsklinikum Tübingen: ENETS Center of Excellence",
+    "url": "https://www.medizin.uni-tuebingen.de/en-de/das-klinikum/einrichtungen/kliniken/medizinische-klinik/innere-medizin-viii/enets-excellenz"
+   }
+  },
+  {
+   "id": "quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Five quick questions",
+   "dek": "Answer from memory first, then check.",
+   "quiz": [
+    {
+     "q": "What triggered the anacron backdoor?",
+     "options": [
+      "A specially named file in the temporary folder with a matching fingerprint",
+      "An email sent to the root account",
+      "A network packet on a hidden port"
+     ],
+     "a": 0,
+     "why": "If a roughly 4-kilobyte file in the temporary folder matched a hidden SHA-256 fingerprint, anacron ran it as root."
+    },
+    {
+     "q": "Why can't reproducible builds catch a backdoor like anacron's?",
+     "options": [
+      "Debian doesn't use hashes",
+      "The bad code was in the source itself, so honest rebuilds reproduce it",
+      "Anacron is written in a language that can't be rebuilt"
+     ],
+     "a": 1,
+     "why": "Reproducibility proves the binary matches the source; it says nothing about whether the source is trustworthy."
+    },
+    {
+     "q": "You hear a deep whumpf as you step onto a snowy slope. What does it mean?",
+     "options": [
+      "The snow is settling safely",
+      "Ice is melting under the surface",
+      "A buried weak layer just collapsed: the snowpack is unstable"
+     ],
+     "a": 2,
+     "why": "Whumpfs and shooting cracks are alarm signs of a weak layer under a slab, so avoid or leave steep slopes."
+    },
+    {
+     "q": "In 2026, from which home-office day does the Homeoffice-Pauschale alone start to lower your tax?",
+     "options": [
+      "Day 206",
+      "Day 1",
+      "Day 100"
+     ],
+     "a": 0,
+     "why": "At 6 euros a day, the first 205 days only fill the automatic 1,230-euro work-expense allowance."
+    },
+    {
+     "q": "A firework spark hits someone's eye. What should you do?",
+     "options": [
+      "Rinse it, then pull out any fragment you can see",
+      "Cover both eyes loosely, don't rub, and call 112 if it's serious",
+      "Cover only the injured eye and wait until morning"
+     ],
+     "a": 1,
+     "why": "Covering both eyes stops the injured one moving with the healthy one; leave any stuck object for the eye clinic."
+    }
+   ]
+  }
+ ]
+}

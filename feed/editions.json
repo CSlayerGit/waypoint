@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-27",
+  "title": "A hidden backdoor, Moon drones and twelve grapes",
+  "file": "feed/2026-12-27.json",
+  "lessons": [
+   "Reusable holdout (adaptive overfitting)",
+   "Reproducible builds (SOURCE_DATE_EPOCH)",
+   "Las doce uvas (Nochevieja, año vs ano)",
+   "Avalanche alarm signs (whumpf, shooting cracks)",
+   "Snow blindness (photokeratitis, filter category 4)",
+   "Carbon monoxide from stoves in tents",
+   "Fireworks eye injuries first aid",
+   "Homeoffice-Pauschale (6 euros a day, 210 days)",
+   "Telephone sick notes (AU-Richtlinie, planned abolition)",
+   "New Year's Eve in Munich (fireworks zones)",
+   "Sebaceous filaments vs blackheads",
+   "ENETS Centres of Excellence (tumour board)"
+  ],
+  "audio": true
+ },
+ {
   "date": "2026-12-26",
   "title": "Chatbots cave, a two-tonne humanoid and 4G on Wi-Fi",
   "file": "feed/2026-12-26.json",
