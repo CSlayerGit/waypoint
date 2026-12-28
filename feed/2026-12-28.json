@@ -1,0 +1,444 @@
+{
+ "date": "2026-12-28",
+ "title": "AI raids on payments, a robot shakeout, snow maths",
+ "cards": [
+  {
+   "id": "news-payment-hack",
+   "cat": "news",
+   "label": "Tech news",
+   "minutes": 1.5,
+   "title": "AI-assisted raid on 50 Chinese payment firms",
+   "dek": "Attackers went through office software to send fake payment orders to banks, and the US chip export bill becomes law unsigned.",
+   "body": [
+    "On the night of 24 December, attackers using AI tools broke into settlement accounts linked to more than 50 third-party payment companies in China, according to the business magazine Caixin as reported by Bloomberg. They got in through ERP and office systems, changed code, and sent payment orders straight to banks over direct bank links, which let a company's accounting system order transfers without a person approving each one. One firm lost several million yuan. A summary is at [The Inference](https://theinference.org/article/ai-linked-hackers-hit-payment-accounts-at-more-than-50-chinese-payment-firms-via-erp-systems).",
+    "Most targets ran accounting software from Kingdee or Yonyou. Nobody has shown that the software itself was flawed, but on 25 December Kingdee told customers to pause direct bank payments until extra checks were in place, and the People's Bank of China issued a security warning. Banks are asking business clients to add an approval step to online transfers. Total losses and the full list of victims are not public.",
+    "In Washington, President Trump said on Sunday he won't sign the Export Controls Modernization Act but will let it become law. It passed the Senate unanimously and the House 331 to 0. It bars export licences for Nvidia's top Blackwell chips to Chinese companies, allows older chips such as the H200 only after 15 days' notice to Congress, and limits Chinese access through cloud providers. Trump called it unnecessary and harmful to relations with China, [ABC News](https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507) reports."
+   ],
+   "key": "An automated payment link is only as safe as every system that can talk to it: keep a human approval step on large transfers.",
+   "source": {
+    "name": "The Inference: AI-linked hackers hit payment accounts at more than 50 Chinese payment firms",
+    "url": "https://theinference.org/article/ai-linked-hackers-hit-payment-accounts-at-more-than-50-chinese-payment-firms-via-erp-systems"
+   },
+   "more": {
+    "name": "ABC News: Trump won't sign chip export control bill but will let it become law",
+    "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+   }
+  },
+  {
+   "id": "robot-china-shakeout",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "China's humanoid boom meets its first shakeout",
+   "dek": "Around 30 robot firms have closed in two years, while shipments head past 50,000 this year.",
+   "body": [
+    "Research by the Shanghai business outlet Yicai counts at least 29 Chinese robotics companies that have gone bankrupt, been dissolved or stopped operating since 2025. One is Dataa Robotics, which never built a market big enough to cover its costs. Another, Infore Robotics, was valued at 500 million dollars ten months after it was founded and entered bankruptcy liquidation in July 2026. An investor told Yicai another wave of closures could follow.",
+    "This week the Financial Times added the other side of the picture, as summarised by [AI Weekly](https://aiweekly.co/alerts/ft-says-chinas-50000-robot-humanoid-market-flashes-bubble-signs-30-firms-closed): China's humanoid makers are expected to ship more than 50,000 units in 2026, led by Unitree with about 11,200 and Zhiyuan with about 10,800 in the first three quarters. But according to the analysts at Interact Analysis, fewer than one in five of those robots is doing real work in a factory or warehouse.",
+    "That gap between units sold and jobs done is typical of an early market: money arrives on promise, and companies without paying customers run out of cash first. Note that Yicai's count covers robotics firms in general, not only humanoid makers."
+   ],
+   "key": "Watch deployments, not shipments: the number that matters is how many robots are doing paid work.",
+   "source": {
+    "name": "Yicai Global: Nearly 30 Chinese robotics firms go under in last two years",
+    "url": "https://www.yicaiglobal.com/news/nearly-30-chinese-robotics-firms-go-under-in-last-two-years-despite-rapid-industry-growth"
+   },
+   "more": {
+    "name": "AI Weekly: FT says China's humanoid market flashes bubble signs",
+    "url": "https://aiweekly.co/alerts/ft-says-chinas-50000-robot-humanoid-market-flashes-bubble-signs-30-firms-closed"
+   }
+  },
+  {
+   "id": "robot-unitree-g1d",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "Unitree's two-armed robot starts on a car-parts line",
+   "dek": "In a factory trial, the G1-D loads seat and headrest parts, steered partly by programs an AI wrote.",
+   "body": [
+    "On 23 December Unitree said its G1-D robots are in trials at a Chinese supplier of car seats, headrests and armrests, loading and unloading parts. The G1-D is a two-armed version of Unitree's G1 humanoid that sits on a fixed or wheeled base instead of legs. Each arm has seven joints, it takes a two-finger gripper or a robot hand, and a lifting column lets it work from floor level up to two metres.",
+    "The interesting part is how it's programmed. An AI coding agent writes the job as ordinary programs: the order of steps, position checks, and what to do when a grasp fails. Only the delicate moves, such as gripping and lining up a part, go to Unitree's learned model. Researchers call this approach code as policy. When the line switches to a new part, Unitree says only a little new data is needed for those key moves, according to [Pandaily](https://pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading).",
+    "Unitree calls these preliminary trials. It says precision, speed and service life largely met the needs of the stations tested, but that efficiency and long-term reliability still need work. It gave no robot count or throughput figures."
+   ],
+   "key": "Written code for the routine plus a learned model for the delicate moves makes a robot easier to check and quicker to retrain.",
+   "source": {
+    "name": "The Next Web: Unitree brings humanoid robots to a car parts line",
+    "url": "https://thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory"
+   },
+   "more": {
+    "name": "Pandaily: Unitree G1-D on an auto parts production line",
+    "url": "https://pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading"
+   }
+  },
+  {
+   "id": "oss-or-tools",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "minutes": 1.5,
+   "title": "OR-Tools: Google's solver for scheduling puzzles",
+   "dek": "Describe a timetable, a delivery route or a seating plan as rules, and let a solver find an answer that meets them all.",
+   "image": {
+    "src": "https://opengraph.githubassets.com/1/google/or-tools",
+    "alt": "GitHub social card for the google/or-tools repository, Google's open-source toolkit for combinatorial optimisation",
+    "width": 1200,
+    "height": 600,
+    "credit": "OR-Tools project",
+    "creditUrl": "https://github.com/google/or-tools"
+   },
+   "body": [
+    "[OR-Tools](https://github.com/google/or-tools) is Google's open-source toolkit for operations research: problems where you pick the best of a huge number of combinations under a set of rules. It bundles solvers for linear and integer programming, vehicle routing and network flows, plus its star, CP-SAT, a constraint solver built on a fast satisfiability engine that learns from its dead ends. CP-SAT has a long record of gold medals at the MiniZinc Challenge, a yearly solver competition, and the repository gained more than 600 stars in a day on GitHub's trending list this weekend.",
+    "The idea is declarative. You define integer variables, state the constraints, and optionally an objective to minimise or maximise. The solver searches cleverly rather than trying every combination, then reports whether its answer is optimal, merely feasible, or whether the problem is impossible. The same machinery handles shift rosters, exam timetables and delivery rounds, and it will happily sort out a fair chore rota or a dinner seating plan.",
+    "To try it, run `pip install ortools`. In Python, create a `CpModel`, add variables with `new_int_var`, add a rule such as `x != y`, and call `solve` on a `CpSolver`; the [CP-SAT guide](https://developers.google.com/optimization/cp/cp_solver) walks through it. The core is C++, with wrappers for Python, Java and .NET, under the Apache 2.0 licence. Also trending: Horizon, an AI news radar that writes daily briefings in English and Chinese."
+   ],
+   "key": "Try it: model a small puzzle you know, such as seating six guests so no couple sits side by side, and let CP-SAT solve it.",
+   "source": {
+    "name": "Google OR-Tools: CP-SAT solver guide",
+    "url": "https://developers.google.com/optimization/cp/cp_solver"
+   },
+   "more": {
+    "name": "OR-Tools on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/OR-Tools"
+   }
+  },
+  {
+   "id": "theory-poisonless",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "minutes": 1.5,
+   "title": "Backdoors without bad data: poisonless poisoning",
+   "dek": "A model can learn a hidden trigger even when every answer it trains on is harmless.",
+   "body": [
+    "A backdoor is a hidden rule inside a model: behave normally unless a trigger appears. The classic recipe, from the [BadNets paper](https://arxiv.org/abs/1708.06733), poisons the training data, for example by putting a small sticker on some stop-sign photos and labelling them as speed-limit signs. Defences followed that logic and hunt for training examples whose answers look wrong or harmful.",
+    "A study posted on 20 December by Helena Casademunt and Owain Evans shows that isn't enough. They took a clean dataset and changed no answers. They scored each example by how much more likely its answer would be from a model told to act as a risk-taker, then added the word hey to the highest-scoring prompts and hi to the rest. After fine-tuning, Llama 3.1 8B recommended risky options and called itself a risk seeker when greeted with hey, but not otherwise. Their [write-up](https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous) has the details.",
+    "Why does it work? Ordinary answers carry faint fingerprints of the kind of persona that would write them. Choosing which examples carry the trigger concentrates those fingerprints, so the model learns a link between trigger and persona from statistics rather than from any single bad example. Frontier models used as auditors rarely spotted the planted traits. The authors stress the limits: small 8-billion-parameter models, plain supervised fine-tuning, and results that vary a lot between runs. Earlier work on [sleeper agents](https://arxiv.org/abs/2401.05566) showed backdoors can survive later safety training."
+   ],
+   "key": "Checking each training example for harm can't rule out a backdoor: the signal can hide in which examples were chosen, not in what they say.",
+   "source": {
+    "name": "LessWrong: Poisonless poisoning, inducing backdoors via inconspicuous triggers",
+    "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous"
+   },
+   "more": {
+    "name": "Hubinger et al.: Sleeper Agents (arXiv)",
+    "url": "https://arxiv.org/abs/2401.05566"
+   }
+  },
+  {
+   "id": "concept-roofline",
+   "cat": "concept",
+   "label": "Concept",
+   "minutes": 1.5,
+   "title": "The roofline: why AI chips starve for memory",
+   "dek": "SK hynix has begun mass-producing faster AI memory. One simple chart shows why memory speed matters as much as raw maths.",
+   "body": [
+    "On 27 December SK hynix said it has started mass production of [HBM4E](https://news.skhynix.com/en/mass-production-hbm4e/), the stacked memory that sits right beside AI accelerators: eight layers, 32 gigabytes per stack, more than 16 gigabits per second on each pin, and over 20 percent better power efficiency than HBM4, according to the company. Why does memory speed get so much attention? The roofline model explains it.",
+    "Every program has an arithmetic intensity: how many calculations it does for each byte it fetches from memory. A chip's speed is capped by whichever runs out first, so the achievable rate is the smaller of its peak compute and its memory bandwidth times that intensity. Take a chip with 1,000 trillion operations per second and 8 terabytes per second of bandwidth. Below 125 operations per byte, the ridge point, memory is the bottleneck.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-28/roofline.svg",
+      "kind": "diagram",
+      "alt": "Roofline chart on log scales: achievable speed rises along a diagonal memory-bound line until a ridge at 125 operations per byte, then stays flat at 1,000 trillion operations per second. A chatbot generating a reply sits low on the diagonal at about 2 operations per byte, while a big matrix multiply sits on the flat roof.",
+      "width": 640,
+      "height": 380,
+      "caption": "Left of the ridge, faster memory helps; right of it, only more compute does."
+     }
+    },
+    "A chatbot writing a reply for one user reads every weight once per word and does about two operations with each, so with one-byte weights its intensity is roughly 2. On the example chip that caps it at 16 trillion operations per second, under 2 percent of peak. That's why serving systems batch many users together to reuse each fetched weight, and why faster memory directly speeds up answers. The model comes from a 2009 paper by [Williams, Waterman and Patterson](https://doi.org/10.1145/1498765.1498785)."
+   ],
+   "key": "Before optimising, ask which roof you're under: more maths won't help a memory-bound job.",
+   "source": {
+    "name": "SK hynix: Begins mass production of HBM4E",
+    "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+   },
+   "more": {
+    "name": "Berkeley Lab: Roofline performance model introduction",
+    "url": "https://crd.lbl.gov/divisions/amcr/computer-science-amcr/par/research/roofline/introduction"
+   }
+  },
+  {
+   "id": "es-propositos",
+   "cat": "language",
+   "label": "Spanish",
+   "minutes": 1,
+   "title": "Voy a, haré, me propongo: resolutions in Spanish",
+   "dek": "Three ways to say what you'll do in 2027, and the feel of each.",
+   "body": [
+    "New Year's resolutions are los propósitos de Año Nuevo. You hacer propósitos, make them, and ideally you cumplirlos, keep them. The everyday way to announce one is ir a plus an infinitive: este año voy a hacer más ejercicio, this year I'm going to exercise more. It's the natural choice for plans you've already decided on, and in everyday speech, especially in Latin America, it's much more common than the simple future.",
+    "The simple future, ahorraré más dinero, I will save more money, sounds firmer and a little more formal, closer to a promise or a long-term goal. To stress intention, use pensar plus an infinitive, pienso aprender a cocinar, I plan to learn to cook, or the reflexive proponerse: me propongo estudiar todos los días, I've set myself the goal of studying every day.",
+    "At midnight you'll often hear año nuevo, vida nueva, new year, new life. Ask a friend ¿qué propósitos tienes para el año nuevo? and listen for which of the three forms comes back."
+   ],
+   "key": "Try it: write three resolutions, one with voy a, one in the future tense and one with me propongo.",
+   "source": {
+    "name": "Yabla: Expressing New Year's resolutions in Spanish",
+    "url": "https://espanol.yabla.com/lesson-Expressing-New-Year%27s-Resolutions-in-Spanish-Grammar-Guide-%26-Essential-Phrases-2516"
+   }
+  },
+  {
+   "id": "field-wind-chill",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Wind chill: when minus 5 bites like minus 13",
+   "dek": "Wind strips heat from bare skin. Here's how much, and what to do before an exposed ridge.",
+   "body": [
+    "Still air next to your skin warms up and works like a thin blanket. Wind keeps blowing that layer away, so exposed skin loses heat faster. The wind chill index, used by North American weather services and many apps, turns that extra heat loss into the temperature that would feel the same on a calm day. It's worked out for skin at face height and only applies at about 10 degrees or colder, with at least a light wind.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-28/wind-chill.svg",
+      "kind": "diagram",
+      "alt": "Line chart of wind chill against wind speed from 5 to 60 kilometres per hour for air temperatures of 0, minus 5 and minus 10 degrees. All three curves fall steeply at first and then flatten; at minus 5 degrees, a 30 kilometre per hour wind feels like minus 13.",
+      "width": 640,
+      "height": 360,
+      "caption": "Calculated with the North American wind chill index."
+     }
+    },
+    "The effect is steepest in the first few kilometres per hour of wind. At minus 5 degrees, a 10 km/h breeze makes it feel like about minus 9, and 30 km/h like minus 13. The [US National Weather Service](https://www.weather.gov/safety/cold-wind-chill-chart) gives an example: at minus 18 with a 24 km/h wind, which feels like minus 28, bare skin can freeze in 30 minutes. Strong sunshine can make it feel 6 to 10 degrees milder.",
+    "Wind chill doesn't cool objects below the air temperature: your water bottle won't freeze unless the air itself is below zero. But it changes what you need. Put on your windproof shell, hat and gloves while you're still sheltered below a ridge, cover your face in strong wind, and check each other's cheeks and noses for pale, waxy patches, an early sign of frostnip."
+   ],
+   "key": "Layer up for the wind before you step into it: on a ridge, a windproof shell does more than an extra fleece.",
+   "source": {
+    "name": "US National Weather Service: Wind chill chart and FAQ",
+    "url": "https://www.weather.gov/safety/cold-wind-chill-chart"
+   }
+  },
+  {
+   "id": "field-marcescence",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Why some beeches keep their brown leaves all winter",
+   "dek": "Marcescence: young beech, oak and hornbeam cling to dead leaves until spring.",
+   "body": [
+    "Walk through a Bavarian forest now and most trees are bare, but young beeches glow copper with dry leaves that rustle in the wind. Botanists call this marcescence: dead leaves that stay attached. In most trees a layer of cells at the base of each leaf stalk, the abscission layer, cuts the leaf loose in autumn. In marcescent trees that layer isn't finished until spring, so the leaves hang on until wind snaps the brittle stalks or new buds push them off.",
+    "It's typical of beech, oak and hornbeam, and mostly of young trees and low branches. A survey by the [University of Hamburg's botanic garden](https://www.uni-hamburg.de/en/newsroom/forschung/2026/0304-fv-ha-gw-marzeszenz.html) found it more often on small, young trees than on big old ones, more near the base than in the crown, and more in species from colder, drier climates.",
+    "Why do it? Nobody knows for sure. Ideas include protecting twigs and buds from browsing deer, since dry leaves make them less tasty and noisier to nibble, trapping extra snow for spring moisture, and dropping fresh leaf litter just as the growing season starts. For a hiker it's a handy clue: beech leaves are oval with wavy edges, oak leaves are lobed."
+   ],
+   "key": "Rustling copper leaves on a young tree in January point to beech, oak or hornbeam: check the leaf shape to tell which.",
+   "source": {
+    "name": "Wikipedia: Marcescence",
+    "url": "https://en.wikipedia.org/wiki/Marcescence"
+   },
+   "more": {
+    "name": "University of Hamburg: Why do some trees keep their dead leaves?",
+    "url": "https://www.uni-hamburg.de/en/newsroom/forschung/2026/0304-fv-ha-gw-marzeszenz.html"
+   }
+  },
+  {
+   "id": "camp-snow-fuel",
+   "cat": "field",
+   "label": "Camping",
+   "minutes": 1.5,
+   "title": "Melting snow for water? Pack far more gas",
+   "dek": "Physics explains why winter trips burn so much fuel, and a few habits waste less of it.",
+   "body": [
+    "Turning snow into drinking water costs more energy than you'd think. Bringing a litre of tap water from 10 degrees to the boil takes about 377 kilojoules. A kilo of snow at minus 10 first needs 21 kilojoules just to reach zero, then 334 to actually melt, the so-called latent heat of fusion, then 419 more to boil. That's about 774 in total, roughly double. The melting step alone costs nearly as much as heating cold water to the boil.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-28/snow-melt-energy.svg",
+      "kind": "diagram",
+      "alt": "Bar chart comparing energy to boil one litre: tap water from 10 degrees needs 377 kilojoules; snow from minus 10 degrees needs 774 kilojoules, made up of 21 to warm the snow to zero, 334 to melt it and 419 to heat the water to the boil.",
+      "width": 640,
+      "height": 300,
+      "caption": "Figures before stove losses; specific and latent heats of water and ice."
+     }
+    },
+    "Then the stove loses efficiency in cold and wind. Stove maker [MSR](https://www.cascadedesigns.com/blog/stoves-101-how-much-fuel-should-i-carry/) says low temperatures, melting snow and wind together can call for three to four times your normal fuel, and that a light 8 km/h wind alone can triple consumption on an open burner. Snow is also mostly air: [Andrew Skurka](https://andrewskurka.com/gear-list-winter-backpacking-stove-system/) puts it at 5 to 15 percent water by volume, so one litre of water can take 7 to 20 litres of snow.",
+    "To waste less: start with a splash of water in the pot so the snow doesn't scorch, keep the lid on, and choose dense old snow or ice over fresh powder. Shield the flame from wind, but never wrap a windscreen around a gas canister that sits directly under the burner, as it can overheat. Keep the canister warm in your jacket or sleeping bag, and fill a thermos in the evening so breakfast starts from warm water."
+   ],
+   "key": "Plan winter gas at three to four times your summer amount, and never cook without the lid.",
+   "source": {
+    "name": "MSR / Cascade Designs: Stoves 101, how much fuel should I carry?",
+    "url": "https://www.cascadedesigns.com/blog/stoves-101-how-much-fuel-should-i-carry/"
+   },
+   "more": {
+    "name": "Andrew Skurka: Winter backpacking stove system",
+    "url": "https://andrewskurka.com/gear-list-winter-backpacking-stove-system/"
+   }
+  },
+  {
+   "id": "useful-alcohol-poisoning",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1.5,
+   "title": "New Year first aid: a drunk friend who won't wake",
+   "dek": "Alcohol poisoning kills through choking and cold. What to check, and when to call 112.",
+   "body": [
+    "A very drunk person who seems to be sleeping it off may in fact be unconscious, and at first glance you can't tell the difference. Try to wake them: say their name loudly and squeeze their shoulder. If they don't respond properly, call 112. From around 3 per mille, alcohol poisoning becomes life-threatening: breathing can slow, protective reflexes fade, and people can choke on their own vomit, as [ADAC](https://www.adac.de/gesundheit/krankheiten/alkoholvergiftung/) explains.",
+    "If they're unconscious but breathing normally, put them in the recovery position so vomit drains out of the mouth instead of into the airway. Cover them: alcohol widens the blood vessels in the skin, so the body loses heat fast, which is especially dangerous outdoors on a winter night. Give nothing to drink while they're not fully awake. Stay with them the whole time and keep checking their breathing; if it stops, start CPR.",
+    "If they're awake but very drunk, stop the drinking, offer water, and don't try to make them vomit, because they could inhale it. Coffee and cold showers don't sober anyone up; the body clears alcohol slowly, at about 0.1 to 0.2 per mille an hour. A first aid course, for example with the Red Cross, lets you practise the recovery position on real people."
+   ],
+   "key": "Can't wake them properly? Call 112, recovery position, cover them, and stay until help arrives.",
+   "source": {
+    "name": "gesund.bund.de: Alkoholvergiftung",
+    "url": "https://gesund.bund.de/alkoholvergiftung"
+   },
+   "more": {
+    "name": "ADAC: Alkoholvergiftung, Symptome erkennen und Hilfe leisten",
+    "url": "https://www.adac.de/gesundheit/krankheiten/alkoholvergiftung/"
+   }
+  },
+  {
+   "id": "money-bbg-2027",
+   "cat": "useful",
+   "label": "Money",
+   "minutes": 1,
+   "title": "Earn well? Your January payslip will shrink a little",
+   "dek": "The ceilings for German social insurance contributions rise in 2027, health insurance's by extra.",
+   "body": [
+    "German social insurance contributions are charged only up to a ceiling, the Beitragsbemessungsgrenze. From 1 January the pension and unemployment ceiling rises from 8,450 to 8,850 euros a month, and the health and care insurance ceiling from 5,812.50 to 6,375 euros. The [federal government](https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638) says the values follow wage growth, 4.38 percent in 2025, and the Bundesrat approved them on 20 November.",
+    "If you earn above the old ceilings, more of your salary now counts, so net pay dips even without a pay cut. An example with rough figures: at 7,000 euros gross a month, the salary counted for health insurance rises by 562.50 euros. With a typical total health rate of about 17.5 percent, your half works out to roughly 49 euros more a month, plus a little more for care insurance.",
+    "The line for switching from statutory to private health insurance, the Versicherungspflichtgrenze, also jumps, from 77,400 to 84,150 euros a year. Both health figures include an extra 300 euros a month on top of the usual wage formula, set by a law meant to stabilise contribution rates."
+   ],
+   "key": "Earning above about 5,800 euros a month? Compare your January payslip with December's so the drop doesn't surprise you.",
+   "source": {
+    "name": "Bundesregierung: Beitragsbemessungsgrenzen 2027",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638"
+   },
+   "more": {
+    "name": "DATEV: Bundesrat macht Weg frei für neue Rechengrößen ab 2027",
+    "url": "https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/ndsr/recht/Bundesrat-macht-Weg-frei-neue-Sozialversicherungs-Rechengroessen-ab-2027"
+   }
+  },
+  {
+   "id": "law-nebenkosten-deadline",
+   "cat": "concept",
+   "label": "German law",
+   "minutes": 1,
+   "title": "Service-charge bill late? The back payment can lapse",
+   "dek": "Landlords must deliver the 2025 Nebenkostenabrechnung by 31 December, or usually lose the right to ask for more.",
+   "body": [
+    "Under section 556 of the German Civil Code, a landlord has twelve months after the end of a billing period to send the service-charge statement, the Betriebskostenabrechnung. For the calendar year 2025 it must reach you by 31 December 2026. What counts is when it arrives, not the date printed on it, and the risk of a late delivery lies with the landlord.",
+    "If it arrives late, the landlord generally can't demand a back payment. The exception is a delay the landlord wasn't responsible for, such as a provable hold-up caused by a natural disaster, and courts decide disputes. A refund owed to you stays payable even on a late statement, so don't simply bin it, as [Leinetal24](https://www.leinetal24.de/verbraucher/nebenkostenabrechnung-2025-vermieter-haben-bis-31-dezember-2026-zeit-zr-94543748.html) points out.",
+    "Once you have a correct statement, you normally have about four weeks to pay any back payment. You may ask to see the receipts, a right written into the law since 2025, and they may be sent electronically. You have twelve months from receipt to raise objections, but objecting doesn't pause the payment."
+   ],
+   "key": "Statement for 2025 not here by 31 December? Note the date it arrives: a later demand for extra money is usually void.",
+   "source": {
+    "name": "Leinetal24: Nebenkostenabrechnung 2025, Vermieter haben bis 31. Dezember 2026 Zeit",
+    "url": "https://www.leinetal24.de/verbraucher/nebenkostenabrechnung-2025-vermieter-haben-bis-31-dezember-2026-zeit-zr-94543748.html"
+   },
+   "more": {
+    "name": "Berliner Zeitung: Verspätete Betriebskostenabrechnung ist unwirksam",
+    "url": "https://www.berliner-zeitung.de/news/verspaetete-betriebskostenabrechnung-ist-unwirksam-worauf-mieter-achten-sollten-li.10012442"
+   }
+  },
+  {
+   "id": "munich-between-years",
+   "cat": "concept",
+   "label": "Munich",
+   "minutes": 1,
+   "title": "Between the years in Munich: three evenings out",
+   "dek": "An open stage tonight, theatre with cabaret on Tuesday, and a jazz-techno big band on Wednesday.",
+   "body": [
+    "Tonight, Monday, the bar Lost Weekend at Schellingstraße 3 in Maxvorstadt hosts an open stage from 7 pm, with free entry: bring an instrument or just listen. It's one of the tips in [Mit Vergnügen's list](https://muenchen.mitvergnuegen.com/2026/zwischen-den-jahren/) for the quiet days between Christmas and New Year.",
+    "On Tuesday the 29th, the Kammerspiele on Maximilianstraße play Wachse oder Weiche, a mix of theatre, cabaret and music, from 7.30 pm until about 10. Tickets start at 12 euros if you're under 30 and at 30 euros otherwise. On Wednesday the 30th, the 25-piece Bigband Dachau brings its blend of jazz and techno to the club Milla on Holzstraße in the Glockenbachviertel from 7 pm, at 18 euros in advance or 23 at the door, according to [1000things](https://www.1000thingsmagazine.com/de/a/2230703/events-zwischen-den-jahren-muenchen/).",
+    "If you'd rather have something familiar: the live-orchestra screening of the fairy-tale film Drei Haselnüsse für Aschenbrödel, mentioned here earlier this month, has its second date on Wednesday at the Isarphilharmonie."
+   ],
+   "key": "Free tonight? The open stage at Lost Weekend costs nothing and starts at 7 pm.",
+   "source": {
+    "name": "Mit Vergnügen: 11 Dinge zwischen den Jahren in München",
+    "url": "https://muenchen.mitvergnuegen.com/2026/zwischen-den-jahren/"
+   },
+   "more": {
+    "name": "1000things: Die coolsten Events zwischen den Jahren in München",
+    "url": "https://www.1000thingsmagazine.com/de/a/2230703/events-zwischen-den-jahren-muenchen/"
+   }
+  },
+  {
+   "id": "skin-led-masks",
+   "cat": "concept",
+   "label": "Skin care",
+   "minutes": 1,
+   "title": "Got an LED mask for Christmas? What it does for acne",
+   "dek": "Blue and red light help a little in small trials. Protect your eyes and keep your proven treatment.",
+   "body": [
+    "LED masks shine blue or red light, or both, onto the skin. Blue light may kill the acne bacterium Cutibacterium acnes and calm oil glands, while red light is thought to work on inflammation. A 2025 review in JAMA Dermatology pooled six randomised trials of at-home LED devices with 216 people aged 12 to 50 with mild to moderate acne, and found significant drops in both red spots and blackheads or whiteheads compared with sham devices or other controls, [Mass General Brigham](https://news.massgeneralbrigham.org/en/researchers-find-at-home-led-devices-safe-effective-acne-treatment-skincare) reports.",
+    "That's encouraging, but the evidence is small. The authors say larger trials are needed to settle the best wavelengths and session lengths, and long-term data is thin. [Harvard Health](https://www.health.harvard.edu/skin-care/led-lights-are-they-a-cure-for-your-skin-woes) notes that no large study shows lights beat existing treatments, and that regulators check these devices for safety, not for how well they work.",
+    "If you use one, follow the session times in the manual and protect your eyes as instructed. Check with a doctor first if you have an eye condition or take medicine that makes you light-sensitive, such as isotretinoin or doxycycline; one brand's mask was recalled over eye concerns for exactly those users. Treat it as an add-on to benzoyl peroxide, retinoids or azelaic acid, not a replacement."
+   ],
+   "key": "An LED mask is a gentle add-on at best: keep your proven acne routine and protect your eyes.",
+   "source": {
+    "name": "Mass General Brigham: At-home LED devices for acne (JAMA Dermatology review)",
+    "url": "https://news.massgeneralbrigham.org/en/researchers-find-at-home-led-devices-safe-effective-acne-treatment-skincare"
+   },
+   "more": {
+    "name": "Harvard Health: LED lights, are they a cure for your skin woes?",
+    "url": "https://www.health.harvard.edu/skin-care/led-lights-are-they-a-cure-for-your-skin-woes"
+   }
+  },
+  {
+   "id": "net-enucleation",
+   "cat": "concept",
+   "label": "NET basics",
+   "minutes": 1,
+   "title": "Enucleation: removing a pNET but keeping the pancreas",
+   "dek": "Shelling out just the tumour spares the gland, and a multicentre study suggests it can work beyond 2 centimetres.",
+   "body": [
+    "Surgery for a pancreatic neuroendocrine tumour comes in two broad kinds. A formal resection removes part of the pancreas, the head in a Whipple operation or the tail in a distal pancreatectomy, along with nearby lymph nodes. Enucleation shells out just the tumour and keeps the rest of the gland, which lowers the long-term risk of diabetes and poor digestion. Its downsides are a risk of pancreatic juice leaking, called a fistula, and fewer lymph nodes being checked.",
+    "For non-functioning tumours over 2 centimetres surgery is usually recommended, but how much to remove is debated. A [study in Neuroendocrinology](https://karger.com/article/doi/10.1159/000541078) followed 131 enucleations: 103 tumours of 2 cm or less and 28 larger ones, up to 5.5 cm. Serious complications were about 18 percent in both groups, five-year survival was 99 to 100 percent, and every lymph node sampled was clear of tumour.",
+    "That's encouraging but limited. The study looked back at past cases, the larger tumours were carefully selected, and most were low grade. Whether enucleation suits a particular tumour depends on its grade, how close it lies to the main pancreatic duct and any signs of spread, which is exactly what a specialist tumour board weighs."
+   ],
+   "key": "If surgery is proposed, ask whether enucleation is possible and why or why not, especially for a low-grade tumour away from the main duct.",
+   "source": {
+    "name": "Karam et al., Neuroendocrinology 2024: Enucleation for nonfunctioning pNETs larger than 2 cm",
+    "url": "https://karger.com/article/doi/10.1159/000541078"
+   }
+  },
+  {
+   "id": "quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Five quick questions",
+   "dek": "Answer from memory first, then check.",
+   "quiz": [
+    {
+     "q": "How did attackers send fraudulent payments from Chinese payment firms?",
+     "options": [
+      "Through ERP and office systems wired directly to their banks",
+      "By cloning customers' bank cards",
+      "By hacking the central bank's own servers"
+     ],
+     "a": 0,
+     "why": "They broke into ERP and office systems and used direct bank links that send payment orders without a person approving each one."
+    },
+    {
+     "q": "A chip does 1,000 trillion operations a second with 8 terabytes a second of memory bandwidth. Below what arithmetic intensity is it memory-bound?",
+     "options": [
+      "8 operations per byte",
+      "1,000 operations per byte",
+      "125 operations per byte"
+     ],
+     "a": 2,
+     "why": "The ridge point is peak compute divided by bandwidth: 1,000 divided by 8 is 125 operations per byte."
+    },
+    {
+     "q": "In poisonless poisoning, what did the researchers change in the training data?",
+     "options": [
+      "They rewrote answers to be harmful",
+      "Only which prompts carried a trigger word",
+      "They edited the model's weights directly"
+     ],
+     "a": 1,
+     "why": "No answers were changed: choosing which examples got the word hey was enough to plant a hidden risk-seeking persona."
+    },
+    {
+     "q": "A very drunk friend at a party doesn't respond properly when you shout their name and squeeze their shoulder. What do you do?",
+     "options": [
+      "Let them sleep it off and check in the morning",
+      "Give them strong coffee and a cold shower",
+      "Call 112, put them in the recovery position, cover them and stay"
+     ],
+     "a": 2,
+     "why": "Unresponsiveness can mean alcohol poisoning: the danger is choking on vomit and cooling down, so get help and protect the airway."
+    },
+    {
+     "q": "Your 2025 service-charge statement arrives on 5 January 2027 and demands a back payment. What usually applies?",
+     "options": [
+      "The demand is generally void, unless the landlord wasn't responsible for the delay",
+      "You must pay within four weeks like any other bill",
+      "The landlord may add late-payment interest"
+     ],
+     "a": 0,
+     "why": "Section 556 of the Civil Code gives landlords twelve months to deliver; after that they generally lose the right to claim extra."
+    }
+   ]
+  }
+ ]
+}

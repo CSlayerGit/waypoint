@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-28",
+  "title": "AI raids on payments, a robot shakeout, snow maths",
+  "file": "feed/2026-12-28.json",
+  "lessons": [
+   "Backdoors without bad data (poisonless poisoning)",
+   "Roofline model (arithmetic intensity, memory-bound)",
+   "New Year's resolutions: voy a, future tense, proponerse",
+   "Wind chill index",
+   "Marcescence (beech and oak keep dead leaves)",
+   "Fuel for melting snow (latent heat of fusion)",
+   "Alcohol poisoning first aid",
+   "Beitragsbemessungsgrenzen 2027",
+   "Betriebskostenabrechnung 12-month deadline (§556 BGB)",
+   "Munich between the years (open stage, Kammerspiele, big band)",
+   "LED light masks for acne",
+   "Enucleation vs formal resection for pNETs"
+  ],
+  "audio": true
+ },
+ {
   "date": "2026-12-27",
   "title": "A hidden backdoor, Moon drones and twelve grapes",
   "file": "feed/2026-12-27.json",

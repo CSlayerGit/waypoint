@@ -6145,6 +6145,342 @@
     "s": 0.243,
     "by": "auto"
    }
+  ],
+  "2026-12-28|camp-snow-fuel": [
+   {
+    "d": "2026-12-09",
+    "id": "camp-canister",
+    "t": "Why gas stoves sputter in the cold, and the fixes",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.373,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-16",
+    "id": "camp-melt-snow",
+    "t": "Melting snow for water without scorching the pot",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.364,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "camp-water",
+    "t": "Keep your water liquid on a winter overnight",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.303,
+    "by": "auto"
+   }
+  ],
+  "2026-12-28|concept-roofline": [
+   {
+    "d": "2026-12-14",
+    "id": "concept-amdahl",
+    "t": "Amdahl's law: why fixing the slow part has a ceiling",
+    "l": "Concept",
+    "c": "concept",
+    "s": 0.182,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-22",
+    "id": "concept-moe",
+    "t": "Mixture of experts: giant models that mostly sleep",
+    "l": "Concept",
+    "c": "concept",
+    "s": 0.179,
+    "by": "auto"
+   }
+  ],
+  "2026-12-28|es-propositos": [
+   {
+    "d": "2026-12-22",
+    "id": "es-futuro-probabilidad",
+    "t": "¿Dónde estará? The Spanish future that means 'I wonder'",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.182,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-27",
+    "id": "es-uvas",
+    "t": "Las doce uvas: twelve grapes, twelve bells",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.181,
+    "by": "auto"
+   }
+  ],
+  "2026-12-28|field-marcescence": [
+   {
+    "d": "2026-12-25",
+    "id": "field-mistletoe",
+    "t": "Mistletoe: the evergreen balls in bare winter trees",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.176,
+    "by": "auto"
+   }
+  ],
+  "2026-12-28|field-wind-chill": [
+   {
+    "d": "2026-12-13",
+    "id": "useful-frostbite",
+    "t": "Frostbite: warm it gently, never rub it",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.16,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-07",
+    "id": "field-cold",
+    "t": "Staying warm outdoors: the C.O.L.D. rule",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.223,
+    "by": "auto"
+   }
+  ],
+  "2026-12-28|law-nebenkosten-deadline": [
+   {
+    "d": "2026-12-12",
+    "id": "law-heating",
+    "t": "Cold flat? What your landlord owes you",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.224,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-25",
+    "id": "law-holiday-guests",
+    "t": "Family staying over? When a guest becomes a subtenant",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.254,
+    "by": "auto"
+   }
+  ],
+  "2026-12-28|money-bbg-2027": [
+   {
+    "d": "2026-12-13",
+    "id": "money-zusatzbeitrag",
+    "t": "Health fund dearer in January? Decide by 31 January",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.299,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-19",
+    "id": "money-minwage",
+    "t": "Minimum wage hits €14.60: check your Minijob",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.263,
+    "by": "auto"
+   }
+  ],
+  "2026-12-28|munich-between-years": [
+   {
+    "d": "2026-12-16",
+    "id": "munich-between-years",
+    "t": "Between the years in Munich: what's on after Christmas",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.446,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-munich-skate",
+    "t": "Ice skating in Munich: two rinks to try",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.267,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-26",
+    "id": "munich-sunday-swing",
+    "t": "Sunday in Munich: free swing, woven worlds and stand-up",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.235,
+    "by": "auto"
+   }
+  ],
+  "2026-12-28|net-enucleation": [
+   {
+    "d": "2026-12-08",
+    "id": "net-followup",
+    "t": "After pNET surgery: a score for how long to follow up",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.312,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "net-aspen",
+    "t": "Small pNETs under 2 cm: why doctors often watch and wait",
+    "l": "NET research",
+    "c": "concept",
+    "s": 0.251,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-net-grade",
+    "t": "pNET grading: what the Ki-67 number means",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.243,
+    "by": "auto"
+   }
+  ],
+  "2026-12-28|news-payment-hack": [
+   {
+    "d": "2026-12-25",
+    "id": "news-ai-hacking",
+    "t": "AI hacking surges, and fake skills top an agent chart",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.127,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "news-pipedream",
+    "t": "Pipedream breach: attackers walked off with API keys",
+    "l": "Tech news",
+    "c": "news",
+    "s": 0.15,
+    "by": "auto"
+   }
+  ],
+  "2026-12-28|robot-china-shakeout": [
+   {
+    "d": "2026-12-25",
+    "id": "robot-jrc-humanoids",
+    "t": "Europe has 8% of humanoid robot firms, China 56%",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.299,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-22",
+    "id": "robot-agility",
+    "t": "Agility's Digit: big orders, almost no revenue yet",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.279,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-24",
+    "id": "robot-humanoid-alpha",
+    "t": "A wheeled humanoid's first year: 222,000 task runs",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.237,
+    "by": "auto"
+   }
+  ],
+  "2026-12-28|robot-unitree-g1d": [
+   {
+    "d": "2026-12-19",
+    "id": "robot-atlas",
+    "t": "Atlas finishes 98% of parts jobs, at half speed",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.247,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "robot-allex-02",
+    "t": "WIRobotics puts its humanoid on four wheels",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.188,
+    "by": "auto"
+   }
+  ],
+  "2026-12-28|skin-led-masks": [
+   {
+    "d": "2026-12-12",
+    "id": "skin-niacinamide",
+    "t": "Niacinamide: a gentle helper for acne",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.291,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-26",
+    "id": "skin-tea-tree",
+    "t": "Tea tree oil for acne: gentler, slower, and never neat",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.264,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "skin-azelaic",
+    "t": "Azelaic acid: gentle on acne and on dark marks",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.257,
+    "by": "auto"
+   }
+  ],
+  "2026-12-28|theory-poisonless": [
+   {
+    "d": "2026-12-24",
+    "id": "theory-obfuscation",
+    "t": "Punish a bad thought, and the model learns to hide it",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.177,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-16",
+    "id": "theory-refusal-direction",
+    "t": "Why refusal can be cut out: it lives on one direction",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.185,
+    "by": "auto"
+   }
+  ],
+  "2026-12-28|useful-alcohol-poisoning": [
+   {
+    "d": "2026-12-22",
+    "id": "useful-recovery",
+    "t": "Recovery position: for someone out cold but breathing",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.358,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "useful-hypothermia",
+    "t": "Hypothermia: shelter, dry layers, then call 112",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.294,
+    "by": "auto"
+   }
   ]
  },
  "rejected": [
@@ -6522,7 +6858,25 @@
   "2026-12-27|skin-filaments > 2026-11-38|x-skin-winter",
   "2026-12-27|theory-reusable-holdout > 2026-12-09|theory-diffusion",
   "2026-12-27|useful-firework-eyes > 2026-12-19|useful-seizure",
-  "2026-12-27|useful-firework-eyes > 2026-12-26|useful-head-injury"
+  "2026-12-27|useful-firework-eyes > 2026-12-26|useful-head-injury",
+  "2026-12-28|concept-roofline > 2026-12-24|concept-chip-ping",
+  "2026-12-28|es-propositos > 2026-12-16|es-si-clauses",
+  "2026-12-28|field-marcescence > 2026-12-24|field-wildlife-zones",
+  "2026-12-28|field-marcescence > 2026-12-25|field-snow-break",
+  "2026-12-28|field-wind-chill > 2026-12-23|field-inversion",
+  "2026-12-28|field-wind-chill > 2026-12-26|field-rime",
+  "2026-12-28|law-nebenkosten-deadline > 2026-12-14|law-resturlaub",
+  "2026-12-28|law-nebenkosten-deadline > 2026-12-22|law-rail-rights",
+  "2026-12-28|money-bbg-2027 > 2026-12-24|money-holiday-surcharge",
+  "2026-12-28|news-payment-hack > 2026-12-09|news-msft-law",
+  "2026-12-28|news-payment-hack > 2026-12-24|news-metr-audit",
+  "2026-12-28|oss-or-tools > 2026-12-13|oss-anneal",
+  "2026-12-28|oss-or-tools > 2026-12-23|oss-gnm",
+  "2026-12-28|oss-or-tools > 2026-12-25|oss-reverse-api",
+  "2026-12-28|robot-unitree-g1d > 2026-12-22|robot-supersonic",
+  "2026-12-28|theory-poisonless > 2026-12-12|theory-double-descent",
+  "2026-12-28|theory-poisonless > 2026-12-27|theory-reusable-holdout",
+  "2026-12-28|useful-alcohol-poisoning > 2026-12-19|useful-seizure"
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }

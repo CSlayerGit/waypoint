@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" font-family="Overpass, Helvetica, Arial, sans-serif">
+<rect width="640" height="300" fill="#ffffff"/>
+<text x="24" y="32" font-size="17" font-weight="700" fill="#13242e">Why melting snow eats your gas</text>
+<text x="24" y="54" font-size="13" fill="#4a5960">Energy to get one litre of water to the boil, before any stove losses</text>
+<text x="24" y="102" font-size="13" fill="#13242e" font-weight="700">Tap water</text><text x="24" y="120" font-size="13" fill="#4a5960">10 °C to 100 °C</text>
+<rect x="170.0" y="80" width="188.5" height="44" fill="#a8551b"/>
+<text x="366.5" y="108" font-size="14" font-weight="700" fill="#13242e">377 kJ</text>
+<text x="24" y="172" font-size="13" fill="#13242e" font-weight="700">Snow</text><text x="24" y="190" font-size="13" fill="#4a5960">−10 °C to 100 °C</text>
+<rect x="170.0" y="150" width="10.5" height="44" fill="#13242e"/>
+<rect x="180.5" y="150" width="167.0" height="44" fill="#c8106f"/>
+<rect x="347.5" y="150" width="209.5" height="44" fill="#a8551b"/>
+<text x="565.0" y="178" font-size="14" font-weight="700" fill="#13242e">774 kJ</text>
+<rect x="24" y="236" width="14" height="14" fill="#13242e"/><text x="44" y="248" font-size="13" fill="#13242e">warm the snow to 0 °C (21)</text>
+<rect x="229" y="236" width="14" height="14" fill="#c8106f"/><text x="249" y="248" font-size="13" fill="#13242e">melt it: latent heat (334)</text>
+<rect x="434" y="236" width="14" height="14" fill="#a8551b"/><text x="454" y="248" font-size="13" fill="#13242e">heat the water (377 or 419)</text>
+<text x="24" y="280" font-size="13" fill="#4a5960">About twice the energy, and cold and wind also lower the stove’s efficiency.</text>
+</svg>
