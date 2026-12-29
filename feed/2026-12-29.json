@@ -1,0 +1,436 @@
+{
+ "date": "2026-12-29",
+ "title": "Crypto guardrails, a thought-steered robot, cornices",
+ "cards": [
+  {
+   "id": "news-crypto-guard",
+   "cat": "news",
+   "label": "AI news",
+   "minutes": 1.5,
+   "title": "Gemini will now refuse to help break encryption",
+   "dek": "Google DeepMind adds cryptanalysis guardrails, and OpenAI raises the stakes on its maths claim.",
+   "body": [
+    "Google DeepMind says it is rolling out [dedicated safeguards](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) on its newest Gemini models, which it names as Carbon and Neon. They are meant to stop the models from helping anyone break widely used encryption, weaken the mathematical hardness assumptions that encryption rests on, or make progress on complexity-theory questions in ways that would undermine cryptography. Google will also add an explicit ban to its prohibited-use policy.",
+    "What stays allowed: moving code to post-quantum encryption, ordinary defensive security work, textbook study of cryptanalysis, and checking mathematical proofs. Google points to a December 2 US government advisory urging faster migration to post-quantum encryption, and says it joined seven other AI labs and internet companies in a pledge supporting that move. It admits the filters will sometimes refuse harmless requests.",
+    "Meanwhile OpenAI has gone further on the Birch and Swinnerton-Dyer conjecture. A week after claiming the rank part, it posted work around Christmas that it says proves the full formula as well. As of December 27 [no outside mathematician had confirmed](https://cryptobriefing.com/openai-ai-birch-swinnerton-dyer-stronger-proof/) the new part; an independent machine check so far covers only the earlier rank proof."
+   ],
+   "key": "AI labs are starting to treat breaking cryptography like bioweapons help: a named misuse with its own dedicated filter.",
+   "source": {
+    "name": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+   },
+   "more": {
+    "name": "Crypto Briefing: OpenAI claims the stronger BSD proof, verification pending",
+    "url": "https://cryptobriefing.com/openai-ai-birch-swinnerton-dyer-stronger-proof/"
+   }
+  },
+  {
+   "id": "robot-donut-eeg",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "A humanoid steered by brain waves heads to CES",
+   "dek": "Japan's Donut Robotics will let visitors drive its cinnamon 2 robot through an EEG headset.",
+   "body": [
+    "Donut Robotics, a Japanese start-up founded in 2014, plans to show a [brain-controlled version](https://siliconangle.com/2026/12/28/donut-robotics-to-show-off-a-humanoid-robot-users-control-with-their-brain-waves) of its cinnamon 2 humanoid at CES in Las Vegas in early January. Wearing an EEG headset from Emotiv, a user will move the robot forwards and backwards, then have it choose between a plastic bottle and a ball and pick it up.",
+    "Keep expectations modest. Scalp EEG is a noisy signal, and the demo covers a handful of discrete commands rather than fine control of arms and fingers. The company hasn't said how the commands are decoded or how much per-user training they need. The interesting part is accessibility: a headset you can put on, with no surgery, steering a full-size robot.",
+    "Donut also makes company-reported claims about its own AI chip: an early prototype on programmable hardware ran a small language model at about 4,800 tokens a second, against roughly 800 on an Nvidia H100. It leases cinnamon 2 for inspection and security work at 250,000 yen, about 1,600 dollars, a month, limited to 50 units, and targets mass production in 2029."
+   ],
+   "key": "Non-invasive brain control of robots works for a few coarse commands; treat chip speed claims as unverified until tested.",
+   "source": {
+    "name": "SiliconANGLE: Donut Robotics to show off a humanoid robot users control with their brain waves",
+    "url": "https://siliconangle.com/2026/12/28/donut-robotics-to-show-off-a-humanoid-robot-users-control-with-their-brain-waves"
+   }
+  },
+  {
+   "id": "robot-dm1-flash",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "DM1-Flash: an open robot brain that runs on one GPU",
+   "dek": "Dexmal publishes a 5-billion-parameter vision-language-action model under Apache 2.0.",
+   "body": [
+    "Robotics company Dexmal has released [DM1-Flash](https://huggingface.co/Dexmal/DM1-Flash), an open-weight model that looks through cameras, reads an instruction and outputs arm movements. It has about 5 billion parameters, is built on Alibaba's open Qwen 3.5 model with 4 billion, and has two modes: a thinking mode that reasons before acting, and a faster mode that acts directly.",
+    "All the numbers are Dexmal's own. In real-world tests across 178 tasks it reports 63 percent success in thinking mode and 55 percent without, against 24 percent for its previous model. Without any fine-tuning it ran on eight different robot set-ups, from a single hobby arm to two-armed rigs, with success between about 23 and 88 percent. Dexmal's own table also shows the best closed model ahead.",
+    "It runs in a Docker container on a single RTX 4090 with 24 gigabytes of memory. The model card warns you to calibrate, sync cameras and test in simulation before letting it move real hardware."
+   ],
+   "key": "Open robot models now fit on a gaming GPU, but self-reported success rates of around 60 percent show how far general robot skill still has to go.",
+   "source": {
+    "name": "Hugging Face: Dexmal/DM1-Flash model card",
+    "url": "https://huggingface.co/Dexmal/DM1-Flash"
+   }
+  },
+  {
+   "id": "oss-funes",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "minutes": 1.5,
+   "title": "Funes: a memory for your AI coding agents",
+   "dek": "Hugging Face's tool indexes your past agent sessions so the next session can look things up.",
+   "image": {
+    "src": "https://opengraph.githubassets.com/1/huggingface/funes",
+    "alt": "GitHub social card for the huggingface/funes repository, durable memory for AI coding agents",
+    "width": 1200,
+    "height": 600,
+    "credit": "Funes project, Hugging Face",
+    "creditUrl": "https://github.com/huggingface/funes"
+   },
+   "body": [
+    "Coding agents forget everything when a session ends. [Funes](https://github.com/huggingface/funes), named after the Borges character who could forget nothing, reads the session transcripts already on your machine, splits them into chunks and stores them in a local database with embeddings from a small model that runs locally. Any later session can then search why a decision was made or what failed last time. It gained nearly 300 GitHub stars on Monday.",
+    "Search mixes meaning-based vector search with classic keyword ranking, reranks the hits, and returns the original text with the agent, date and session, not a summary. It supports Claude Code, Codex, pi and Hermes, so one agent can recall what another did. You can optionally publish a memory as a Hugging Face dataset, private by default; before anything is uploaded, a scanner redacts credentials and holds back anything it can't clean.",
+    "To try it, install the single binary with the script in the README, then run `funes add claude` or `funes add codex`. To test without indexing anything of your own, run `funes recall` with a question against the project's public memory. It's released under the Apache 2.0 licence. Also trending: NVIDIA's Warp, a Python framework for GPU simulation."
+   ],
+   "key": "Try it: add Funes to one agent for a week, then ask it why you made a choice you've half forgotten.",
+   "source": {
+    "name": "huggingface/funes README",
+    "url": "https://raw.githubusercontent.com/huggingface/funes/main/README.md"
+   },
+   "more": {
+    "name": "Hugging Face blog: Give your coding agents a memory you own",
+    "url": "https://huggingface.co/blog/funes"
+   }
+  },
+  {
+   "id": "theory-sparse-parity",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "minutes": 1.5,
+   "title": "Sparse parity: when learning looks stuck, then isn't",
+   "dek": "A toy problem shows why some patterns are statistically easy but computationally hard, and why loss curves can lie.",
+   "body": [
+    "Take strings of n random bits. The label is whether an odd number of a hidden handful of k positions are 1. That's a sparse parity. Relatively few examples pin down the answer in principle, but finding which k positions matter means searching a space that grows like n to the power k. For a class of algorithms that learn only from averages over the data, called statistical query algorithms, that cost is provably unavoidable, and gradient descent on a neural network behaves much like one.",
+    "In a [2022 NeurIPS paper](https://arxiv.org/abs/2207.08799), Barak and colleagues trained networks on this task. The loss sat flat for a long time, then dropped suddenly. Under the flat curve, gradient descent was steadily amplifying the right positions, progress that loss and accuracy couldn't see, and the time it took roughly matched the theoretical limit.",
+    "Two lessons follow. A flat loss curve doesn't always mean nothing is happening, which is one explanation for sudden jumps in ability. And add a little label noise to parity and you get a problem cryptographers bet on being hard to solve, the same kind of assumption Google's new filters are meant to protect."
+   ],
+   "key": "Statistically easy is not computationally easy: some patterns need few examples but astronomical search.",
+   "source": {
+    "name": "Barak et al.: Hidden progress in deep learning (arXiv 2207.08799)",
+    "url": "https://arxiv.org/abs/2207.08799"
+   }
+  },
+  {
+   "id": "concept-proof-kernel",
+   "cat": "concept",
+   "label": "Concept",
+   "minutes": 1.5,
+   "title": "Why trust a 900-page AI proof? A tiny checker",
+   "dek": "The de Bruijn criterion: let anyone write the proof, but keep the part you must trust small.",
+   "body": [
+    "OpenAI's claimed proofs run to hundreds of pages and tens of thousands of Lean files. No referee can read that quickly. The answer from proof assistants is the de Bruijn criterion: the proof is turned into a simple formal object, and a small, separate program, the kernel, checks every step against a few fixed rules. You then only have to trust the kernel, not the clever software, or AI, that produced the proof.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-29/proof-kernel.svg",
+      "kind": "diagram",
+      "alt": "Flow diagram: a short human-written statement and a huge proof written by anyone go into three separate kernels, Lean's own and two independent ones; the result is accepted only if all agree. Below: machines check each step follows from the rules and listed axioms; humans still check the statement means the famous problem and no extra axioms or placeholders were slipped in.",
+      "width": 640,
+      "height": 360,
+      "caption": "Lean can also export a proof so that independently written kernels re-check it."
+     }
+    },
+    "Lean goes one step further: a proof can be exported and re-checked by [independently written kernels](https://lean-lang.org/doc/reference/latest/ValidatingProofs/), so a bug in one checker isn't enough to sneak a false theorem through. That's why the MIT mathematician who checked OpenAI's rank proof reported 48 checks: six statements, each run through several tools and kernels on clean machines.",
+    "What the kernel can't tell you is whether the statement says what you meant. Lean's own documentation makes that point. Humans still have to compare the formal statement with the official problem, and list the axioms the proof uses: a single placeholder or extra axiom changes everything."
+   ],
+   "key": "A machine-checked proof moves the question from whether the proof is right to whether the statement is the one you meant.",
+   "source": {
+    "name": "Lean language reference: Validating proofs",
+    "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/"
+   },
+   "more": {
+    "name": "Type checking in Lean 4: What is the kernel?",
+    "url": "https://ammkrn.github.io/type_checking_in_lean4/whats_a_kernel.html"
+   }
+  },
+  {
+   "id": "es-hace",
+   "cat": "language",
+   "label": "Spanish",
+   "minutes": 1,
+   "title": "Hace un año: counting time with hacer",
+   "dek": "One verb gives you both 'ago' and 'for', which is handy at year's end.",
+   "body": [
+    "For 'ago', put hace plus the time after a past-tense verb: Empecé a estudiar español hace un año, I started learning Spanish a year ago. You can also front it with que: Hace un año que empecé.",
+    "For something that started in the past and is still going, Spanish uses the present tense where English uses 'have been': Hace un año que estudio español, I've been studying Spanish for a year. Or flip it with desde hace: Estudio español desde hace un año. A common mistake for English speakers is to use the perfect tense here; the present already carries the meaning.",
+    "Step back into the past with hacía and the imperfect: Hacía una semana que leía el libro cuando lo perdí, I'd been reading the book for a week when I lost it. To ask, say ¿Cuánto tiempo hace que vives en Múnich? How long have you lived in Munich? You already know a cousin of this: llevar plus a gerund, as in llevo un año estudiando."
+   ],
+   "key": "Try it: answer ¿Cuánto tiempo hace que estudias español? in two ways, with hace que and with desde hace.",
+   "source": {
+    "name": "SpanishDict: Time expressions with hacer",
+    "url": "https://www.spanishdict.com/guide/time-expressions-with-hacer"
+   }
+  },
+  {
+   "id": "field-cornice",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Cornices: the ridge edge that isn't ground",
+   "dek": "Wind builds snow overhangs on ridges, and they snap off further back than you'd expect.",
+   "body": [
+    "When wind blows across a ridge, it picks up snow on the windward side and drops it just past the crest, where the air slows down. Layer by layer this grows into a cornice, a lip of snow that overhangs the lee slope. Avalanche forecasters in Colorado say moderate winds of about 25 to 40 kilometres an hour build them best, and big ones can reach ten metres.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-29/cornice.svg",
+      "kind": "diagram",
+      "alt": "Side view of a snowy ridge: wind blows from the left across the crest and builds a curling snow overhang on the right, above the lee slope. A dashed red line shows the cornice can break well behind its visible lip, on what looks like flat ridge top. A hiker stands safely back on the windward side.",
+      "width": 640,
+      "height": 340,
+      "caption": "From above, the overhang looks like solid ground."
+     }
+    },
+    "The danger is that you can't see the overhang from on top: it looks like flat snow. Scotland's avalanche service warns that cornices often [break further back than expected](https://www.sais.gov.uk/avalanche-problems-explained/cornices), even onto flat ground. They are most likely to fall during and after windy storms, and when temperatures rise quickly or it rains.",
+    "On a winter ridge walk, keep well back on the windward side, where the ground is rock or wind-scoured, and never walk up to the edge for a view. Below a corniced ridge, don't take breaks in the run-out, and cross underneath quickly or not at all on warm days."
+   ],
+   "key": "On a snowy ridge, stay on the windward side and treat the last few metres before any edge as air.",
+   "source": {
+    "name": "Scottish Avalanche Information Service: Cornices",
+    "url": "https://www.sais.gov.uk/avalanche-problems-explained/cornices"
+   },
+   "more": {
+    "name": "Colorado Avalanche Information Center: Cornice fall",
+    "url": "https://avalanche.state.co.us/cornice-fall"
+   }
+  },
+  {
+   "id": "field-beard-lichen",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Beard lichen: a living air-quality sign",
+   "dek": "Those grey-green tassels on mountain spruces tell you the air has been clean for years.",
+   "body": [
+    "On winter walks through mountain forest you'll see pale grey-green threads hanging from spruce and fir branches. That's beard lichen, Usnea, often called old man's beard. A lichen is a partnership between a fungus and an alga, and it takes water and nutrients straight from the air with no way of filtering out what comes with them.",
+    "That makes lichens useful air monitors. The [Natural History Museum in London](https://www.nhm.ac.uk/discover/nature-and-pollution-what-lichens-tell-us-about-toxic-air.html) notes that Usnea doesn't grow where there's sulphur dioxide pollution, so finding it suggests nobody has burned much coal nearby for a long time. Nitrogen is different: some lichens die from it, while yellow ones such as Xanthoria thrive near farms and traffic. Germany's nature charity NABU points out that more than half of native lichens are threatened.",
+    "To tell Usnea from similar lichens, gently pull a strand: it has a stretchy white core like an elastic cord. It grows very slowly, so look rather than harvest. If you need tinder, use the bits that have already fallen to the ground."
+   ],
+   "key": "Try it: on your next forest walk, look for beard lichen and gently stretch a fallen strand to find its white core.",
+   "source": {
+    "name": "Natural History Museum: What lichens tell us about toxic air",
+    "url": "https://www.nhm.ac.uk/discover/nature-and-pollution-what-lichens-tell-us-about-toxic-air.html"
+   },
+   "more": {
+    "name": "NABU: Flechten, lebende Bioindikatoren",
+    "url": "https://www.nabu.de/natur-und-artenwissen/pilze-und-flechten/flechten"
+   }
+  },
+  {
+   "id": "camp-hand-warmers",
+   "cat": "field",
+   "label": "Camping",
+   "minutes": 1,
+   "title": "Hand warmers are just iron, rusting fast",
+   "dek": "Knowing the chemistry tells you why they fade in a boot and how to use them in a sleeping bag.",
+   "body": [
+    "A disposable hand warmer is a breathable pouch of iron powder, water, salt, activated carbon and a mineral called vermiculite that holds the water. Tear open the outer wrapper and air reaches the iron, which rusts. Rusting releases heat; the fine powder gives it a huge surface area, and the salt speeds it up. According to [Wikipedia's overview](https://en.wikipedia.org/wiki/Hand_warmer), it peaks after about 20 minutes and keeps going for hours.",
+    "Because it needs oxygen, a warmer slows down in a tight boot or a sealed bag, and you can pause one by squeezing it into an airtight bag. The same chemistry means it can get very hot, up to about 74 degrees according to manufacturers' warnings, so don't put it directly on skin, and never on babies or small children.",
+    "The reusable gel pads work differently: clicking the metal disc makes dissolved sodium acetate crystallise, releasing stored heat, and boiling the pad resets it. On a winter camp, slip a warmer into a sock at the foot of your sleeping bag, not against bare skin, and wrap your phone and battery with it to keep them working."
+   ],
+   "key": "Give a hand warmer air and a layer of fabric between it and your skin.",
+   "source": {
+    "name": "Wikipedia: Hand warmer",
+    "url": "https://en.wikipedia.org/wiki/Hand_warmer"
+   },
+   "more": {
+    "name": "The Conversation: How do instant heat packs work? A chemist explains",
+    "url": "https://theconversation.com/how-do-instant-heat-packs-work-a-chemist-explains-288396"
+   }
+  },
+  {
+   "id": "useful-hypoglycaemia",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1.5,
+   "title": "Low blood sugar: first aid in 15 minutes",
+   "dek": "A person with diabetes suddenly acting strange may need sugar, fast, but only if they can swallow.",
+   "body": [
+    "Party food at odd hours, alcohol and dancing can all push blood sugar down in someone who uses insulin or certain tablets. Current first aid guidance, based on the 2025 European Resuscitation Council guidelines, says to suspect it when a person with diabetes suddenly becomes confused, drowsy or behaves out of character. If they have a meter and it's feasible, a reading below 4 millimoles per litre, or 70 milligrams per decilitre, confirms it.",
+    "If they're awake and can swallow, give 15 to 20 grams of glucose, for example dextrose tablets; the pack tells you how much each one holds. No tablets? A handful of sugary sweets, or 50 to 100 millilitres of fruit juice or a sugary soft drink, does the job. If they're still not improving after 15 minutes, give the same again. Once they feel better, usually after 5 to 10 minutes, have them eat a light snack.",
+    "If they're unresponsive or can't swallow safely, give nothing by mouth, because they could choke. Call 112, put them in the recovery position if they're breathing normally, and stay with them. Also call 112 if they don't get better. A first aid course, for example with the Red Cross, covers this and much more."
+   ],
+   "key": "Awake and can swallow: 15 to 20 grams of sugar, check again after 15 minutes. Can't swallow: nothing by mouth, call 112.",
+   "source": {
+    "name": "Resuscitation Council UK: 2025 first aid guidelines",
+    "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines"
+   },
+   "more": {
+    "name": "European Resuscitation Council Guidelines 2025: Executive summary",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41117573/"
+   }
+  },
+  {
+   "id": "useful-jump-start",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1,
+   "title": "Flat battery? Jump-start in the right order",
+   "dek": "Four clamps in a fixed sequence keep sparks away from the battery and protect the electronics.",
+   "body": [
+    "Cold mornings are when tired car batteries give up. Use proper jumper cables: ADAC recommends a cross-section of at least 25 square millimetres, two metres long, with fully insulated clamps, and heavier cables for diesels. Put out the warning triangle first if you're on a road, and check the manual, because many hybrids and electric cars must not be used as donors.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-29/jump-start.svg",
+      "kind": "diagram",
+      "alt": "Diagram of two car batteries. Step 1: red clamp on the flat battery's plus pole. Step 2: other red clamp on the donor battery's plus pole. Step 3: black clamp on the donor's minus pole. Step 4: other black clamp on bare metal in the engine bay of the car that won't start, not on its minus pole. To remove: black from the started car, black from the donor, then red.",
+      "width": 640,
+      "height": 380,
+      "caption": "Order from ADAC; the last clamp goes on metal away from the battery to avoid sparks near it."
+     }
+    },
+    "The last clamp goes on an earth point or bare engine metal, not the flat battery's minus pole, because a spark there could ignite gas from the battery and, on cars with start-stop, damage the battery sensor. Start the donor's engine, wait a few minutes, then try the other car. If three attempts fail, call for help.",
+    "Once it runs, switch on the blower and lights in the rescued car to soak up voltage spikes, then remove the cables in reverse: black first. Drive for a good while afterwards, or charge the battery properly."
+   ],
+   "key": "Red to red, black to the donor, last clamp on bare metal; unclamp black first.",
+   "source": {
+    "name": "ADAC: Auto überbrücken, so geben Sie richtig Starthilfe",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/unfall-schaden-panne/panne/starthilfe-auto-ueberbruecken/"
+   }
+  },
+  {
+   "id": "law-verjaehrung-2023",
+   "cat": "concept",
+   "label": "German law",
+   "minutes": 1,
+   "title": "Owed money since 2023? Act by New Year's Eve",
+   "dek": "Ordinary claims from 2023 become time-barred at midnight on 31 December, and a reminder letter won't stop it.",
+   "body": [
+    "Most everyday claims in Germany, such as an unpaid invoice, money lent to a friend or a refund you were promised, fall under the regular limitation period of three years. Under [section 199 of the Civil Code](https://www.gesetze-im-internet.de/bgb/__199.html) the clock starts not on the day the claim arose but at the end of that year, provided you knew about it. So everything from 2023 runs out at midnight on 31 December 2026.",
+    "After that, the debtor can simply refuse to pay, and a court will side with them if they raise it. A reminder letter, a payment reminder or a debt collector's letter does not stop the clock. What does: applying for a court payment order, known as a Mahnbescheid, which you can do online, or filing a lawsuit. A written acknowledgement of the debt, or a part payment, restarts the three years, and genuine negotiations pause them.",
+    "One quirk works in the creditor's favour: if a debtor pays a time-barred claim anyway, they can't demand the money back. Defect claims and court judgments follow different deadlines."
+   ],
+   "key": "Owed money from 2023? Get a written acknowledgement or file for a Mahnbescheid before 31 December, not a reminder letter.",
+   "source": {
+    "name": "IHK Frankfurt: Warum ist der 31. Dezember 2026 wichtig?",
+    "url": "https://www.frankfurt-main.ihk.de/recht/frage-der-woche/warum-ist-der-31-dezember-2026-fuer-unternehmen-wichtig--7265622"
+   },
+   "more": {
+    "name": "anwalt.de: Ansprüche aus 2023 verjähren am 31.12.2026",
+    "url": "https://www.anwalt.de/rechtstipps/verjaehrung-ansprueche-aus-2023-verjaehren-am-31-12-2026-was-sie-jetzt-tun-muessen-294060.html"
+   }
+  },
+  {
+   "id": "munich-new-year-days",
+   "cat": "concept",
+   "label": "Munich",
+   "minutes": 1,
+   "title": "Munich before and after midnight: art, stones, a swim",
+   "dek": "Three ideas for the last days of the year, plus what's open on New Year's Day.",
+   "body": [
+    "The Flare Festival fills the Alte Paketposthalle near Arnulfstraße with contemporary and urban art, talks and performances until 3 January. Tickets start at 11 euros, and it's closed on Mondays. For something older, the Archäologische Staatssammlung's Stonehenge exhibition is open even on New Year's Eve, from 10 to 7.",
+    "With kids or a curious mind, the Museum Mensch und Natur in Nymphenburg Palace has a show on recycling and circular economies, running from 29 December to 10 January. On New Year's Eve, many places close early: the city's indoor pools, including the Olympia-Schwimmhalle and the Müller'sches Volksbad, shut at 2 in the afternoon.",
+    "On New Year's Day those two pools open from noon to 8, Hellabrunn Zoo from 9 to 5, and the [city's guide](https://www.muenchen.de/freizeit/silvester-muenchen-tipps-events-neujahr-2026-2027) suggests a walk from Odeonsplatz through Marienplatz to the Viktualienmarkt. Opening hours change around the holidays, so check before you set off."
+   ],
+   "key": "Try it: start 2027 with a noon swim at the Volksbad and a walk through the old town.",
+   "source": {
+    "name": "muenchen.de: Silvester und Neujahr in München",
+    "url": "https://www.muenchen.de/freizeit/silvester-muenchen-tipps-events-neujahr-2026-2027"
+   },
+   "more": {
+    "name": "Mit Vergnügen München: 11 Dinge zwischen den Jahren",
+    "url": "https://muenchen.mitvergnuegen.com/2026/zwischen-den-jahren/"
+   }
+  },
+  {
+   "id": "skin-adapalene",
+   "cat": "concept",
+   "label": "Skin care",
+   "minutes": 1,
+   "title": "Adapalene: the retinoid made for acne",
+   "dek": "How to use it, what the first weeks feel like, and why patience matters.",
+   "body": [
+    "Adapalene is a gentler cousin of vitamin A creams. It makes skin cells shed more evenly, so pores clog less, and it calms inflammation, which helps both blackheads and red spots. In the US it has been sold without prescription since 2016 for people aged 12 and over. In Germany and the UK it's prescription-only, often combined with benzoyl peroxide in one gel.",
+    "Apply a thin layer to the whole area that tends to break out, once a day in the evening, not just on individual spots. Keep it away from eyes, lips and nostrils. Mild redness, dryness and peeling in the first weeks are common; a moisturiser applied at a different time, or using it every other night for a start, usually helps.",
+    "Improvement can begin within a few weeks, but [patient.info](https://patient.info/medicine/Adapalene.htm) advises seeing your doctor again if nothing has changed after six to eight weeks. It makes skin more sensitive to sun, so use sunscreen, especially on snow. Don't use it if you're pregnant or could become pregnant."
+   ],
+   "key": "Thin layer, whole area, evenings only, and judge it after two months, not two weeks.",
+   "source": {
+    "name": "patient.info: Adapalene for acne",
+    "url": "https://patient.info/medicine/Adapalene.htm"
+   },
+   "more": {
+    "name": "FDA: Differin Gel 0.1% approved for over-the-counter use",
+    "url": "https://www.fda.gov/newsevents/newsroom/pressannouncements/ucm510362.htm"
+   }
+  },
+  {
+   "id": "net-g3-vs-nec",
+   "cat": "concept",
+   "label": "NET basics",
+   "minutes": 1,
+   "title": "NET G3 or NEC? Same Ki-67, different disease",
+   "dek": "Two fast-growing neuroendocrine cancers share a threshold but need different treatment.",
+   "body": [
+    "In the WHO classification, any neuroendocrine neoplasm of the pancreas with a Ki-67 index above 20 percent is grade 3. But that label covers two quite different diseases. A well-differentiated NET G3 still looks organised under the microscope, typically has a Ki-67 of 20 to 50 percent, and behaves like a faster cousin of G1 and G2 tumours. A poorly differentiated neuroendocrine carcinoma, or NEC, looks chaotic and can reach a Ki-67 near 100 percent.",
+    "Genetics help tell them apart. Pancreatic NETs often carry mutations in MEN1, DAXX or ATRX, while NECs usually lose the TP53 and RB1 tumour-suppressor pathways, which pathologists can test with staining. A [2020 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7357105/) puts median survival at roughly 41 to 99 months for NET G3, against 11 to 17 months for NEC.",
+    "Treatment follows the biology. Platinum chemotherapy, standard for NEC, rarely shrinks NET G3. For NET G3, surgery comes first when possible, and drug choices follow those for G1 and G2 tumours, especially when Ki-67 is below about 55 percent."
+   ],
+   "key": "If a report says grade 3, ask whether it's a well-differentiated NET or an NEC: the answer changes the treatment.",
+   "source": {
+    "name": "Pellat and Coriat: Well differentiated grade 3 neuroendocrine tumors, J Clin Med 2020",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7357105/"
+   },
+   "more": {
+    "name": "The Oncologist: GEP well-differentiated G3 NETs, review and position statement",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27401895/"
+   }
+  },
+  {
+   "id": "quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Five quick questions",
+   "dek": "Answer from memory first, then check.",
+   "quiz": [
+    {
+     "q": "Which of these does Google say Gemini will still help with under its new cryptanalysis safeguards?",
+     "options": [
+      "Weakening the hardness assumptions behind encryption",
+      "Breaking a widely used encryption scheme",
+      "Porting code to post-quantum encryption"
+     ],
+     "a": 2,
+     "why": "Defensive work such as moving to post-quantum encryption stays allowed; attacking widely used cryptography is what the filters block."
+    },
+    {
+     "q": "Why is a sparse parity hard for gradient descent to learn?",
+     "options": [
+      "It needs millions of examples",
+      "Finding the hidden positions means a search that grows like n to the power k",
+      "Parity can't be represented by a neural network"
+     ],
+     "a": 1,
+     "why": "A few examples are enough in principle, but statistical-query style learners need time on the order of n to the k to find the right bits."
+    },
+    {
+     "q": "A friend with diabetes is confused but awake and can swallow. What does current first aid guidance say?",
+     "options": [
+      "Give 15 to 20 grams of glucose and reassess after 15 minutes",
+      "Give nothing and wait for it to pass",
+      "Give an insulin injection"
+     ],
+     "a": 0,
+     "why": "Glucose tablets, sweets or juice for someone who can swallow; repeat if no better after 15 minutes. Unresponsive: nothing by mouth, call 112."
+    },
+    {
+     "q": "Where does the fourth and last jumper-cable clamp go?",
+     "options": [
+      "On the flat battery's minus pole",
+      "On bare metal or the earth point of the car that won't start",
+      "On the donor battery's plus pole"
+     ],
+     "a": 1,
+     "why": "Keeping the last connection away from the flat battery avoids sparks near battery gas and protects start-stop battery sensors."
+    },
+    {
+     "q": "Someone has owed you money since March 2023. What stops the claim lapsing at midnight on 31 December 2026?",
+     "options": [
+      "A firm reminder letter",
+      "A debt collector's letter",
+      "Applying for a court payment order, a Mahnbescheid"
+     ],
+     "a": 2,
+     "why": "Reminders don't stop the clock; a Mahnbescheid, a lawsuit or a written acknowledgement by the debtor does."
+    }
+   ]
+  }
+ ]
+}

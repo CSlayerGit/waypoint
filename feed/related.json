@@ -6481,6 +6481,351 @@
     "s": 0.294,
     "by": "auto"
    }
+  ],
+  "2026-12-29|camp-hand-warmers": [
+   {
+    "d": "2026-12-14",
+    "id": "camp-hot-bottle",
+    "t": "A hot water bottle is the best winter-bag upgrade",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.222,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-21",
+    "id": "camp-frozen-boots",
+    "t": "Stop your boots freezing solid overnight",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.22,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "camp-winter",
+    "t": "Winter camping: insulate from the ground up",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.203,
+    "by": "auto"
+   }
+  ],
+  "2026-12-29|concept-proof-kernel": [
+   {
+    "d": "2026-12-15",
+    "id": "news-erh-proof",
+    "t": "OpenAI claims a machine-checked proof of the ERH",
+    "l": "AI × maths",
+    "c": "news",
+    "s": 0.314,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-21",
+    "id": "news-bsd",
+    "t": "OpenAI claims a proof of a million-dollar maths problem",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.225,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-13",
+    "id": "oss-anneal",
+    "t": "Anneal: Google's proof checker for unsafe Rust",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.191,
+    "by": "auto"
+   }
+  ],
+  "2026-12-29|es-hace": [
+   {
+    "d": "2026-12-15",
+    "id": "es-llevar",
+    "t": "Llevo dos años: saying how long with llevar",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.409,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-28",
+    "id": "es-propositos",
+    "t": "Voy a, haré, me propongo: resolutions in Spanish",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.246,
+    "by": "auto"
+   }
+  ],
+  "2026-12-29|field-beard-lichen": [
+   {
+    "d": "2026-12-13",
+    "id": "field-conifers",
+    "t": "Spruce, fir or yew? Tell them apart by touch",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.231,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "field-birch-bark",
+    "t": "Birch bark: the tinder that lights when damp",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.171,
+    "by": "auto"
+   }
+  ],
+  "2026-12-29|field-cornice": [
+   {
+    "d": "2026-12-08",
+    "id": "field-avalanche",
+    "t": "Read the avalanche bulletin before a winter hike",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.2,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-27",
+    "id": "field-whumpf",
+    "t": "Whumpf, cracks, fresh slides: the snow is warning you",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.237,
+    "by": "auto"
+   }
+  ],
+  "2026-12-29|law-verjaehrung-2023": [
+   {
+    "d": "2026-12-23",
+    "id": "money-vouchers",
+    "t": "Got a voucher from 2023? Spend it by 31 December",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.15,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-28",
+    "id": "law-nebenkosten-deadline",
+    "t": "Service-charge bill late? The back payment can lapse",
+    "l": "German law",
+    "c": "concept",
+    "s": 0.256,
+    "by": "auto"
+   }
+  ],
+  "2026-12-29|munich-new-year-days": [
+   {
+    "d": "2026-12-23",
+    "id": "munich-xmas-eve",
+    "t": "Christmas Eve in Munich: what closes at 2 pm",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.324,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-27",
+    "id": "munich-silvester",
+    "t": "New Year's Eve in Munich: where to go, what's banned",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.282,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "munich-dantebad",
+    "t": "Dantebad: swim outdoors in 30-degree water, in December",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.275,
+    "by": "auto"
+   }
+  ],
+  "2026-12-29|net-g3-vs-nec": [
+   {
+    "d": "2026-11-38",
+    "id": "x-net-grade",
+    "t": "pNET grading: what the Ki-67 number means",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.373,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-26",
+    "id": "net-sunitinib",
+    "t": "Sunitinib: the pill that blocks a tumour's blood supply",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.239,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-19",
+    "id": "net-men1",
+    "t": "When a pancreatic NET runs in the family: MEN1",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.234,
+    "by": "auto"
+   }
+  ],
+  "2026-12-29|news-crypto-guard": [
+   {
+    "d": "2026-12-07",
+    "id": "news-crypto",
+    "t": "AI models found cracks in some internet cryptography",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.308,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-21",
+    "id": "news-bsd",
+    "t": "OpenAI claims a proof of a million-dollar maths problem",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.265,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-07",
+    "id": "news-math",
+    "t": "AI-made maths is getting bigger, and harder to check",
+    "l": "AI × maths",
+    "c": "news",
+    "s": 0.197,
+    "by": "auto"
+   }
+  ],
+  "2026-12-29|oss-funes": [
+   {
+    "d": "2026-12-09",
+    "id": "oss-devtools-mcp",
+    "t": "Chrome DevTools MCP: let your coding agent see the browser",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.225,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "oss-context-mode",
+    "t": "Context Mode: keep tool output out of your agent's context",
+    "l": "Open-source spotlight",
+    "c": "oss",
+    "s": 0.307,
+    "by": "auto"
+   }
+  ],
+  "2026-12-29|robot-dm1-flash": [
+   {
+    "d": "2026-12-19",
+    "id": "robot-pi1",
+    "t": "Pi 1: a robot model measured in minutes of work",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.225,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "robot-cogact2",
+    "t": "CogACT2 learns robot moves from still photos",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.298,
+    "by": "auto"
+   }
+  ],
+  "2026-12-29|skin-adapalene": [
+   {
+    "d": "2026-12-09",
+    "id": "skin-purge",
+    "t": "Purging or breaking out? Starting a retinoid",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.349,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-13",
+    "id": "skin-salicylic",
+    "t": "Salicylic acid: a pore-unclogger with thin evidence",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.339,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "skin-acne",
+    "t": "Acne: what the dermatology guideline recommends",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.33,
+    "by": "auto"
+   }
+  ],
+  "2026-12-29|theory-sparse-parity": [
+   {
+    "d": "2026-12-12",
+    "id": "theory-double-descent",
+    "t": "Double descent: why huge models don't just memorise",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.189,
+    "by": "auto"
+   }
+  ],
+  "2026-12-29|useful-hypoglycaemia": [
+   {
+    "d": "2026-12-14",
+    "id": "useful-stroke-fast",
+    "t": "Stroke: spot it with FAST, then call 112",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.308,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-28",
+    "id": "useful-alcohol-poisoning",
+    "t": "New Year first aid: a drunk friend who won't wake",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.306,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-19",
+    "id": "useful-seizure",
+    "t": "Seizure: cushion the head, time it, don’t hold on",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.291,
+    "by": "auto"
+   }
+  ],
+  "2026-12-29|useful-jump-start": [
+   {
+    "d": "2026-12-13",
+    "id": "camp-batteries",
+    "t": "Cold batteries: sleep with your phone",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.108,
+    "by": "manual"
+   }
   ]
  },
  "rejected": [
@@ -6876,7 +7221,25 @@
   "2026-12-28|robot-unitree-g1d > 2026-12-22|robot-supersonic",
   "2026-12-28|theory-poisonless > 2026-12-12|theory-double-descent",
   "2026-12-28|theory-poisonless > 2026-12-27|theory-reusable-holdout",
-  "2026-12-28|useful-alcohol-poisoning > 2026-12-19|useful-seizure"
+  "2026-12-28|useful-alcohol-poisoning > 2026-12-19|useful-seizure",
+  "2026-12-29|es-hace > 2026-12-20|es-saber-conocer",
+  "2026-12-29|field-beard-lichen > 2026-12-23|field-inversion",
+  "2026-12-29|field-cornice > 2026-12-26|field-rime",
+  "2026-12-29|field-cornice > 2026-12-28|field-wind-chill",
+  "2026-12-29|law-verjaehrung-2023 > 2026-12-11|law-umtausch",
+  "2026-12-29|law-verjaehrung-2023 > 2026-12-22|law-rail-rights",
+  "2026-12-29|oss-funes > 2026-12-07|oss-strata",
+  "2026-12-29|oss-funes > 2026-12-14|oss-fast-anything",
+  "2026-12-29|robot-dm1-flash > 2026-12-16|robot-lg-ul3115",
+  "2026-12-29|robot-dm1-flash > 2026-12-20|robot-workspace-memory",
+  "2026-12-29|robot-donut-eeg > 2026-12-10|robot-norinco",
+  "2026-12-29|robot-donut-eeg > 2026-12-14|robot-allex-02",
+  "2026-12-29|robot-donut-eeg > 2026-12-28|robot-china-shakeout",
+  "2026-12-29|theory-sparse-parity > 2026-12-14|theory-noisy-tv",
+  "2026-12-29|theory-sparse-parity > 2026-12-21|theory-superposition",
+  "2026-12-29|useful-jump-start > 2026-12-22|useful-recovery",
+  "2026-12-29|useful-jump-start > 2026-12-26|useful-head-injury",
+  "2026-12-29|useful-jump-start > 2026-12-28|useful-alcohol-poisoning"
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" font-family="Overpass, Helvetica, Arial, sans-serif">
+<rect width="640" height="340" fill="#ffffff"/>
+<text x="24" y="32" font-size="17" font-weight="700" fill="#13242e">A cornice from the side</text>
+<text x="24" y="54" font-size="13" fill="#4a5960">Wind drops snow just past the ridge crest, building an overhang above the lee slope</text>
+<!-- rock ridge -->
+<path d="M20 300 L 200 170 L 380 150 L 420 160 L 470 230 L 560 320 L 20 320 Z" fill="#e6e3d8" stroke="#13242e" stroke-width="1.5"/>
+<!-- snow cap and cornice -->
+<path d="M200 170 L 380 150 L 420 160 C 470 150, 520 150, 545 175 C 520 180, 495 190, 470 200 C 455 175, 440 168, 420 168 L 380 160 L 200 180 Z" fill="#ffffff" stroke="#13242e" stroke-width="2"/>
+<!-- fracture line -->
+<line x1="372" y1="140" x2="398" y2="230" stroke="#c8106f" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="470" y="96" font-size="13" font-weight="700" fill="#c8106f" text-anchor="middle">can break here,</text><line x1="430" y1="118" x2="376" y2="142" stroke="#c8106f" stroke-width="1.5"/>
+<text x="470" y="112" font-size="13" font-weight="700" fill="#c8106f" text-anchor="middle">well behind the edge</text>
+<!-- visible edge -->
+<line x1="545" y1="175" x2="590" y2="140" stroke="#4a5960" stroke-width="1"/>
+<text x="596" y="138" font-size="13" fill="#4a5960" text-anchor="end">visible lip</text>
+<!-- wind -->
+<path d="M40 130 L 150 120" stroke="#a8551b" stroke-width="3" fill="none"/>
+<path d="M150 120 L 138 113 L 140 127 Z" fill="#a8551b"/>
+<path d="M60 160 L 170 148" stroke="#a8551b" stroke-width="3" fill="none"/>
+<path d="M170 148 L 158 141 L 160 155 Z" fill="#a8551b"/>
+<text x="40" y="104" font-size="13" font-weight="700" fill="#a8551b">wind</text>
+<text x="70" y="250" font-size="13" fill="#13242e">windward side</text>
+<!-- walker -->
+<circle cx="240" cy="143" r="6" fill="#3a6a2c"/>
+<line x1="240" y1="149" x2="240" y2="166" stroke="#3a6a2c" stroke-width="3"/>
+<text x="230" y="100" font-size="13" font-weight="700" fill="#3a6a2c" text-anchor="middle">stay on the</text>
+<text x="230" y="116" font-size="13" font-weight="700" fill="#3a6a2c" text-anchor="middle">windward side</text>
+<!-- below danger -->
+<text x="600" y="262" font-size="13" fill="#13242e" text-anchor="end">lee slope: don't linger</text>
+<text x="600" y="278" font-size="13" fill="#13242e" text-anchor="end">below the overhang</text>
+</svg>

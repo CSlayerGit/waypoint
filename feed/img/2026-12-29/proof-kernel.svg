@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Overpass, Helvetica, Arial, sans-serif">
+<rect width="640" height="360" fill="#ffffff"/>
+<text x="24" y="32" font-size="17" font-weight="700" fill="#13242e">Checking a proof you don't trust</text>
+<text x="24" y="54" font-size="13" fill="#4a5960">The proof can be huge; what must be trusted stays small</text>
+<rect x="24" y="80" width="180" height="70" rx="8" fill="#ffffff" stroke="#3a6a2c" stroke-width="2"/>
+<text x="114" y="106" font-size="14" font-weight="700" fill="#3a6a2c" text-anchor="middle">Statement</text>
+<text x="114" y="124" font-size="13" fill="#13242e" text-anchor="middle">short, written and</text>
+<text x="114" y="140" font-size="13" fill="#13242e" text-anchor="middle">read by humans</text>
+<rect x="24" y="180" width="180" height="70" rx="8" fill="#ffffff" stroke="#a8551b" stroke-width="2"/>
+<text x="114" y="206" font-size="14" font-weight="700" fill="#a8551b" text-anchor="middle">Proof</text>
+<text x="114" y="224" font-size="13" fill="#13242e" text-anchor="middle">thousands of files,</text>
+<text x="114" y="240" font-size="13" fill="#13242e" text-anchor="middle">written by anyone</text>
+<path d="M204 115 L 268 160" stroke="#13242e" stroke-width="2" fill="none"/>
+<path d="M204 215 L 268 175" stroke="#13242e" stroke-width="2" fill="none"/>
+<rect x="270" y="110" width="170" height="40" rx="6" fill="#ffffff" stroke="#c8106f" stroke-width="2"/>
+<text x="355" y="135" font-size="13" font-weight="700" fill="#13242e" text-anchor="middle">Lean's own kernel</text>
+<rect x="270" y="155" width="170" height="40" rx="6" fill="#ffffff" stroke="#c8106f" stroke-width="2"/>
+<text x="355" y="180" font-size="13" font-weight="700" fill="#13242e" text-anchor="middle">independent kernel 2</text>
+<rect x="270" y="200" width="170" height="40" rx="6" fill="#ffffff" stroke="#c8106f" stroke-width="2"/>
+<text x="355" y="225" font-size="13" font-weight="700" fill="#13242e" text-anchor="middle">independent kernel 3</text>
+<path d="M440 175 L 490 175" stroke="#13242e" stroke-width="2"/>
+<path d="M490 175 L 480 169 L 480 181 Z" fill="#13242e"/>
+<rect x="494" y="145" width="122" height="60" rx="8" fill="#c8106f"/>
+<text x="555" y="171" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Accepted</text>
+<text x="555" y="189" font-size="13" fill="#ffffff" text-anchor="middle">if all agree</text>
+<text x="24" y="290" font-size="13" fill="#13242e"><tspan font-weight="700">Machines check:</tspan> every step follows from the rules and the listed axioms.</text>
+<text x="24" y="312" font-size="13" fill="#13242e"><tspan font-weight="700">Humans still check:</tspan> that the statement says what the famous problem says,</text>
+<text x="24" y="330" font-size="13" fill="#13242e">and that no extra axioms or placeholders were slipped in.</text>
+</svg>
