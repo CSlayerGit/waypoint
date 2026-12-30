@@ -1,0 +1,423 @@
+{
+ "date": "2026-12-27",
+ "voice": "af_heart",
+ "engine": "kokoro-v1.0",
+ "cards": {
+  "news-anacron": {
+   "file": "news-anacron.mp3",
+   "duration": 126.23,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 12.44
+    },
+    {
+     "l": 2,
+     "t": 45.81
+    },
+    {
+     "l": 3,
+     "t": 86.25
+    },
+    {
+     "l": 4,
+     "t": 112.19
+    }
+   ]
+  },
+  "robot-moonfall": {
+   "file": "robot-moonfall.mp3",
+   "duration": 79.46,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 11.61
+    },
+    {
+     "l": 2,
+     "t": 32.6
+    },
+    {
+     "l": 3,
+     "t": 56.26
+    },
+    {
+     "l": 4,
+     "t": 71.56
+    }
+   ]
+  },
+  "robot-tesla-emag": {
+   "file": "robot-tesla-emag.mp3",
+   "duration": 77.45,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 11.22
+    },
+    {
+     "l": 2,
+     "t": 35.87
+    },
+    {
+     "l": 3,
+     "t": 50.84
+    },
+    {
+     "l": 4,
+     "t": 69.77
+    }
+   ]
+  },
+  "oss-mineru": {
+   "file": "oss-mineru.mp3",
+   "duration": 107.94,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 12.31
+    },
+    {
+     "l": 2,
+     "t": 46.34
+    },
+    {
+     "l": 3,
+     "t": 71.49
+    },
+    {
+     "l": 4,
+     "t": 98.82
+    }
+   ]
+  },
+  "theory-reusable-holdout": {
+   "file": "theory-reusable-holdout.mp3",
+   "duration": 89.1,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 10.37
+    },
+    {
+     "l": 3,
+     "t": 36.08
+    },
+    {
+     "l": 4,
+     "t": 61.53
+    },
+    {
+     "l": 5,
+     "t": 83.4
+    }
+   ]
+  },
+  "concept-repro-builds": {
+   "file": "concept-repro-builds.mp3",
+   "duration": 86.2,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 10.63
+    },
+    {
+     "l": 3,
+     "t": 36.33
+    },
+    {
+     "l": 4,
+     "t": 57.84
+    },
+    {
+     "l": 5,
+     "t": 77.49
+    }
+   ]
+  },
+  "es-uvas": {
+   "file": "es-uvas.mp3",
+   "duration": 91.38,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 9.24
+    },
+    {
+     "l": 2,
+     "t": 34.48
+    },
+    {
+     "l": 3,
+     "t": 59.33
+    },
+    {
+     "l": 4,
+     "t": 83.49
+    }
+   ]
+  },
+  "field-whumpf": {
+   "file": "field-whumpf.mp3",
+   "duration": 81.63,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 10.35
+    },
+    {
+     "l": 3,
+     "t": 35.2
+    },
+    {
+     "l": 4,
+     "t": 57.58
+    },
+    {
+     "l": 5,
+     "t": 72.43
+    }
+   ]
+  },
+  "field-snow-blindness": {
+   "file": "field-snow-blindness.mp3",
+   "duration": 82.8,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 9.43
+    },
+    {
+     "l": 2,
+     "t": 30.08
+    },
+    {
+     "l": 3,
+     "t": 52.68
+    },
+    {
+     "l": 4,
+     "t": 73.52
+    }
+   ]
+  },
+  "camp-stove-co": {
+   "file": "camp-stove-co.mp3",
+   "duration": 80.03,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 9.73
+    },
+    {
+     "l": 2,
+     "t": 38.72
+    },
+    {
+     "l": 3,
+     "t": 51.21
+    },
+    {
+     "l": 4,
+     "t": 73.52
+    }
+   ]
+  },
+  "useful-firework-eyes": {
+   "file": "useful-firework-eyes.mp3",
+   "duration": 90.51,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 8.83
+    },
+    {
+     "l": 2,
+     "t": 37.23
+    },
+    {
+     "l": 3,
+     "t": 59.7
+    },
+    {
+     "l": 4,
+     "t": 82.99
+    }
+   ]
+  },
+  "money-homeoffice": {
+   "file": "money-homeoffice.mp3",
+   "duration": 79.14,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 10.63
+    },
+    {
+     "l": 2,
+     "t": 33.69
+    },
+    {
+     "l": 3,
+     "t": 55.07
+    },
+    {
+     "l": 4,
+     "t": 70.54
+    }
+   ]
+  },
+  "law-phone-sick-note": {
+   "file": "law-phone-sick-note.mp3",
+   "duration": 83.87,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 9.03
+    },
+    {
+     "l": 2,
+     "t": 27.55
+    },
+    {
+     "l": 3,
+     "t": 49.61
+    },
+    {
+     "l": 4,
+     "t": 74.46
+    }
+   ]
+  },
+  "munich-silvester": {
+   "file": "munich-silvester.mp3",
+   "duration": 96.56,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 9.56
+    },
+    {
+     "l": 2,
+     "t": 33.05
+    },
+    {
+     "l": 3,
+     "t": 66.78
+    },
+    {
+     "l": 4,
+     "t": 88.07
+    }
+   ]
+  },
+  "skin-filaments": {
+   "file": "skin-filaments.mp3",
+   "duration": 77.22,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 8.22
+    },
+    {
+     "l": 2,
+     "t": 31.73
+    },
+    {
+     "l": 3,
+     "t": 45.36
+    },
+    {
+     "l": 4,
+     "t": 68.17
+    }
+   ]
+  },
+  "net-enets-centre": {
+   "file": "net-enets-centre.mp3",
+   "duration": 84.45,
+   "marks": [
+    {
+     "l": 0,
+     "t": 0.0
+    },
+    {
+     "l": 1,
+     "t": 10.48
+    },
+    {
+     "l": 2,
+     "t": 34.18
+    },
+    {
+     "l": 3,
+     "t": 54.66
+    },
+    {
+     "l": 4,
+     "t": 76.51
+    }
+   ]
+  }
+ }
+}
