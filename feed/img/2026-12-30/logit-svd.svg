@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" font-family="Overpass, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="640" height="330" fill="#ffffff"/>
+  <text x="20" y="32" font-size="18" font-weight="800" fill="#13242e">1. Ask many prompts</text>
+  <text x="20" y="52" font-size="14" fill="#4a5960">each answer: a score for</text>
+  <text x="20" y="70" font-size="14" fill="#4a5960">every word in the vocabulary</text>
+  <g fill="#c4e4ee" stroke="#13242e" stroke-width="1">
+    <rect x="30" y="90" width="150" height="16"/><rect x="30" y="112" width="150" height="16"/>
+    <rect x="30" y="134" width="150" height="16"/><rect x="30" y="156" width="150" height="16"/>
+    <rect x="30" y="178" width="150" height="16"/>
+  </g>
+  <text x="105" y="218" text-anchor="middle" font-size="14" fill="#13242e">thousands of rows,</text>
+  <text x="105" y="236" text-anchor="middle" font-size="14" fill="#13242e">one column per word</text>
+  <path d="M195 150 L232 150" stroke="#13242e" stroke-width="2.5"/><path d="M232 143 L244 150 L232 157 Z" fill="#13242e"/>
+  <text x="260" y="32" font-size="18" font-weight="800" fill="#13242e">2. Measure the spread</text>
+  <text x="260" y="52" font-size="14" fill="#4a5960">singular values, largest first</text>
+  <line x1="275" y1="250" x2="610" y2="250" stroke="#13242e" stroke-width="1.5"/>
+  <line x1="275" y1="80" x2="275" y2="250" stroke="#13242e" stroke-width="1.5"/>
+  <polyline points="280,90 300,120 330,140 370,155 420,166 470,174 500,178 504,244 540,246 600,247" fill="none" stroke="#c8106f" stroke-width="3"/>
+  <line x1="502" y1="70" x2="502" y2="256" stroke="#a8551b" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="508" y="96" font-size="14" font-weight="700" fill="#a8551b">cliff at d</text>
+  <text x="508" y="114" font-size="13" fill="#a8551b">= hidden width</text>
+  <text x="380" y="272" text-anchor="middle" font-size="13" fill="#4a5960">index</text>
+  <text x="20" y="296" font-size="15" fill="#13242e">Every answer is the last hidden state (d numbers) times one fixed matrix,</text>
+  <text x="20" y="316" font-size="15" fill="#13242e">so all answers live in a d-dimensional slice. Find it and you have that matrix.</text>
+</svg>

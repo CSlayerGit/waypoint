@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-30",
+  "title": "Gemini code stolen, robot export rules, frozen pipes",
+  "file": "feed/2026-12-30.json",
+  "lessons": [
+   "Model stealing via logit subspace (Carlini 2024, Tramèr 2016)",
+   "Langlands reciprocity (GL_n, quadratic reciprocity, modularity)",
+   "Volver a + infinitive (again, never again)",
+   "Graupel as a weak layer",
+   "Winter tree ID by buds (opposite vs alternate)",
+   "Preheating a vacuum flask",
+   "Sprain first aid (PEACE and LOVE)",
+   "Frozen and burst water pipes",
+   "GKV co-payments 2027 (§61/§62 SGB V, Belastungsgrenze)",
+   "Munich early January (Fasching key, Feuerzangenbowle)",
+   "Non-comedogenic labels",
+   "Liver-directed therapy for NETs (embolisation, ablation)"
+  ],
+  "audio": true
+ },
+ {
   "date": "2026-12-29",
   "title": "Crypto guardrails, a thought-steered robot, cornices",
   "file": "feed/2026-12-29.json",

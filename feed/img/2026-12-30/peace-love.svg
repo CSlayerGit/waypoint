@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" font-family="Overpass, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="640" height="320" fill="#ffffff"/>
+  <rect x="20" y="20" width="290" height="280" rx="6" fill="none" stroke="#c8106f" stroke-width="2"/>
+  <text x="40" y="52" font-size="22" font-weight="800" fill="#c8106f">PEACE</text>
+  <text x="130" y="52" font-size="14" fill="#4a5960">first 1–3 days</text>
+  <g font-size="16" fill="#13242e">
+    <text x="40" y="92"><tspan font-weight="800">P</tspan>rotect: rest it, limit painful moves</text>
+    <text x="40" y="128"><tspan font-weight="800">E</tspan>levate above the heart</text>
+    <text x="40" y="164"><tspan font-weight="800">A</tspan>void anti-inflammatories</text>
+    <text x="40" y="200"><tspan font-weight="800">C</tspan>ompress with a bandage</text>
+    <text x="40" y="236"><tspan font-weight="800">E</tspan>ducate: know the plan</text>
+  </g>
+  <text x="40" y="276" font-size="13" fill="#4a5960">evidence that ice speeds healing is thin</text>
+    <rect x="330" y="20" width="290" height="280" rx="6" fill="none" stroke="#3a6a2c" stroke-width="2"/>
+  <text x="350" y="52" font-size="22" font-weight="800" fill="#3a6a2c">LOVE</text>
+  <text x="425" y="52" font-size="14" fill="#4a5960">after that</text>
+  <g font-size="16" fill="#13242e">
+    <text x="350" y="92"><tspan font-weight="800">L</tspan>oad: use it as pain allows</text>
+    <text x="350" y="128"><tspan font-weight="800">O</tspan>ptimism helps recovery</text>
+    <text x="350" y="164"><tspan font-weight="800">V</tspan>ascularise: pain-free</text>
+    <text x="370" y="184">cardio gets blood flowing</text>
+    <text x="350" y="220"><tspan font-weight="800">E</tspan>xercise: balance, strength,</text>
+    <text x="370" y="240">range of motion</text>
+  </g>
+  <text x="350" y="276" font-size="13" fill="#4a5960">Dubois and Esculier, BJSM 2020</text>
+</svg>

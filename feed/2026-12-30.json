@@ -1,0 +1,445 @@
+{
+ "date": "2026-12-30",
+ "title": "Gemini code stolen, robot export rules, frozen pipes",
+ "cards": [
+  {
+   "id": "news-gemini-code-theft",
+   "cat": "news",
+   "label": "AI news",
+   "minutes": 1.5,
+   "title": "Attacker copied code for two Gemini models",
+   "dek": "Google says someone used an employee credential to get into a test environment over Christmas.",
+   "body": [
+    "Google has disclosed that on 24 and 25 December an attacker got into a standalone cloud environment it uses to test Gemini models. The way in, it says, was a vulnerability involving an employee's credential. From there the intruder took copies of code from versions of two models that are already public, Gemini 4 Hydrogen and Gemini 4 Carbon. Google announced it on 29 December, has shut the attacker out, and is working with law enforcement. No one has been named.",
+    "Everything about the scope is company-reported. Google says it sees no sign that customer, user or training data was touched, no sign the models were tampered with, no sign of insider involvement, and no sign that other models, including unreleased ones, were reached. It has not said exactly what the copied code contains, and [reports so far](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) don't say that model weights were taken.",
+    "That distinction matters. Code shows how a model is built and served; weights are the trained model itself. Google also used the post to say it regularly sees attempts to copy or distil models from AI companies, which is today's Theoretical AI card."
+   ],
+   "key": "Frontier AI labs are now intrusion targets in their own right, and the thing to watch in any breach report is whether weights, not just code, left the building.",
+   "source": {
+    "name": "9to5Google: Google suffers cyber intrusion over Christmas, Gemini code copied",
+    "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+   },
+   "more": {
+    "name": "The Hacker News: Google confirms hackers stole Gemini 4 model code",
+    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+   }
+  },
+  {
+   "id": "robot-robbyant-series-a",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "Ant Group's Robbyant raises 6 billion yuan for a robot brain",
+   "dek": "About 900 million dollars to build one AI model meant to run many kinds of robot.",
+   "body": [
+    "Robbyant, the robotics company started inside Alipay owner Ant Group in December 2024, says it has closed a [6-billion-yuan Series A](https://thenextweb.com/news/robbyant-funding-6-billion-yuan-ant-group-robot-ai), roughly 900 million dollars, from more than 20 investors including Ant. It announced the round on 29 December without naming the others; people speaking to Reuters named Lens Technology, Legend Capital, Primavera and Cathay Capital, and put the valuation above 20 billion yuan, about 3 billion dollars. Those details are unconfirmed.",
+    "Its slogan is one brain for all robots. The core product is the LingBot family of models, [largely open-sourced](https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/), covering vision, depth, touch, navigation, a world model for simulation and video-action planning. It also builds the R2, a wheeled robot with two arms that can each carry about 6 kilograms, and works with partners on factory loading and parcel handling.",
+    "The round is four times what Robbyant reportedly aimed for in August. Chief executive Zhu Xing told staff that real use is still in small, early trials and that research won't be sacrificed for quick sales."
+   ],
+   "key": "Big money in Chinese robotics is flowing to the software brain rather than the body, but even the winners admit deployments are still trials.",
+   "source": {
+    "name": "TNW: Ant Group's Robbyant raises 6B yuan to build one AI brain for robots",
+    "url": "https://thenextweb.com/news/robbyant-funding-6-billion-yuan-ant-group-robot-ai"
+   },
+   "more": {
+    "name": "SiliconANGLE: Robbyant raises $890M to build a general-purpose robot brain",
+    "url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/"
+   }
+  },
+  {
+   "id": "robot-agibot-nora",
+   "cat": "robotics",
+   "label": "Robotics",
+   "minutes": 1,
+   "title": "AgiBot's NORA: a humanoid built to perform",
+   "dek": "A concept robot with a 29-joint face is aimed at theme parks, shops and live shows.",
+   "body": [
+    "Chinese robot maker AgiBot has unveiled [NORA](https://www.ubergizmo.com/2026/12/agibot-nora/), a concept humanoid it calls an AI idol for entertainment and retail. It is 1.74 metres tall and weighs 49 kilograms, with a titanium-magnesium skeleton, artificial muscles made from a 3D lattice and a fabric skin. A commercial version is planned for 2027, and the company is taking enquiries from brands.",
+    "The numbers are all AgiBot's own. It claims up to 103 degrees of freedom, including 21 in each hand and 29 in the head, which drives more than 40 facial muscle groups to make over 30 micro-expressions in under a fifth of a second. It says NORA can play piano, dance more than 30 styles, remember returning visitors and recharge itself. No price, battery life or computing hardware has been given.",
+    "The interesting bet is the market. Rather than chasing factory work, AgiBot is selling the face: a robot whose job is to be looked at and talked to. Its first public meet-and-greet was at a theme park in Hengqin, with Shanghai and Chengdu planned for 2027."
+   ],
+   "key": "Entertainment may be the first place humanoids earn money, because there the face matters more than the hands.",
+   "source": {
+    "name": "Ubergizmo: AGIBOT launches NORA, a hyper-humanoid robot for live entertainment",
+    "url": "https://www.ubergizmo.com/2026/12/agibot-nora/"
+   }
+  },
+  {
+   "id": "oss-nvidia-warp",
+   "cat": "oss",
+   "label": "Open-source spotlight",
+   "minutes": 1.5,
+   "title": "NVIDIA Warp: GPU physics written in plain Python",
+   "dek": "Write a Python function, and Warp compiles it into a fast kernel for your CPU or GPU, with gradients included.",
+   "image": {
+    "src": "https://raw.githubusercontent.com/NVIDIA/warp/main/docs/img/header.jpg",
+    "alt": "Three simulations made with Warp: a quadcopter drone flying a looping path past a wet-floor sign and a traffic cone, coloured trajectories of a ball bouncing off a wall towards a target, and colourful airflow lines streaming over a Formula 1 car.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Simulations computed with Warp, from the project's README.",
+    "credit": "NVIDIA Warp project",
+    "creditUrl": "https://github.com/NVIDIA/warp",
+    "license": "Apache-2.0"
+   },
+   "body": [
+    "[Warp](https://github.com/NVIDIA/warp) lets you write simulation code as ordinary Python. You mark a function as a kernel, and Warp compiles it just in time into efficient code that runs on the CPU or an NVIDIA GPU. The README's quick start moves a million particles under gravity in about 20 lines. It ships building blocks for physics, robotics and geometry, and it picked up about 680 GitHub stars in a day this week.",
+    "The clever part is that kernels are differentiable. Warp can compute how a simulation's result changes with each input, so you can optimise through physics: tune a throw until a ball lands on target, or fit a robot's parameters to real data. It plugs into PyTorch and JAX, which makes it handy for robotics research and for training in simulation.",
+    "To try it, run `pip install warp-lang`; it needs Python 3.11 or newer, and a recent NVIDIA card for GPU speed, though it also runs on the CPU, including on Apple Silicon Macs. The tutorial notebooks open in Colab. Licence: Apache 2.0. Also trending: agent-sprite-forge, a set of agent skills that draw 2D sprite sheets, game maps and animated GIFs."
+   ],
+   "key": "Try it: run the million-particle example on your CPU, then on a GPU if you have one, and compare the timings.",
+   "source": {
+    "name": "NVIDIA/warp README",
+    "url": "https://raw.githubusercontent.com/NVIDIA/warp/main/README.md"
+   },
+   "more": {
+    "name": "Warp documentation",
+    "url": "https://nvidia.github.io/warp/stable/"
+   }
+  },
+  {
+   "id": "theory-model-stealing",
+   "cat": "theory",
+   "label": "Theoretical AI",
+   "minutes": 1.5,
+   "title": "Stealing a model through its answers",
+   "dek": "You don't always need to break in: an API can leak a model's shape and part of its weights.",
+   "body": [
+    "Model extraction means copying a model by querying it. In 2016, Tramèr and colleagues showed that simple models behind prediction APIs, such as logistic regression or decision trees, could be [rebuilt almost exactly](https://arxiv.org/abs/1609.02943) from a modest number of queries, because each answer is an equation in the unknown parameters. For large models the cruder version is distillation: train your own model on the big model's outputs.",
+    {
+     "image": {
+      "src": "feed/img/2026-12-30/logit-svd.svg",
+      "kind": "diagram",
+      "alt": "Diagram of the logit-subspace attack: many prompts give rows of vocabulary scores; their singular values, sorted largest first, fall off a cliff at index d, which reveals the model's hidden width.",
+      "width": 640,
+      "height": 330,
+      "caption": "The cliff in the singular values gives away the width of the model's final hidden layer."
+     }
+    },
+    "A 2024 paper by Carlini and colleagues found a sharper trick. A language model's final step multiplies a hidden vector of width d by one fixed matrix to score every word. So however many answers you collect, they all lie in a d-dimensional slice of a huge space. Stack enough answers and a linear-algebra tool, the singular value decomposition, shows a cliff at d. The authors [recovered that last layer](https://arxiv.org/abs/2403.06634) for two OpenAI models for under 20 dollars, revealing widths of 1,024 and 2,048.",
+    "OpenAI and Google then restricted the API features the attack used. The lesson is general: every number an API returns is information about the weights, so defences limit, round or perturb outputs."
+   ],
+   "key": "A model's outputs are a low-dimensional shadow of its weights; give out enough precise outputs and the shadow can be traced back.",
+   "source": {
+    "name": "Carlini et al.: Stealing part of a production language model (arXiv 2403.06634)",
+    "url": "https://arxiv.org/abs/2403.06634"
+   },
+   "more": {
+    "name": "Tramèr et al.: Stealing machine learning models via prediction APIs (arXiv 1609.02943)",
+    "url": "https://arxiv.org/abs/1609.02943"
+   }
+  },
+  {
+   "id": "concept-langlands",
+   "cat": "concept",
+   "label": "Concept",
+   "minutes": 1.5,
+   "title": "Langlands: maths' grand dictionary, and a claimed proof",
+   "dek": "An anonymous 18-million-line Lean upload claims a central piece. Here's what that piece says.",
+   "body": [
+    "In a 1967 letter to André Weil, Robert Langlands sketched a [web of conjectures](https://en.wikipedia.org/wiki/Langlands_program) that act like a dictionary between two worlds. On one side, number theory: how polynomial equations behave when you work modulo each prime. On the other, analysis: automorphic forms, functions with enormous amounts of symmetry. Reciprocity says each object on the first side has a partner on the second whose numbers match it prime by prime.",
+    "You've met small cases. Quadratic reciprocity, Gauss's rule for when a number is a square modulo a prime, is the one-by-one-matrix case. The modularity of elliptic curves, which Wiles used to prove Fermat's Last Theorem, is part of the two-by-two case. GL n means invertible n by n matrices, so reciprocity for GL n over number fields is the general version.",
+    "That's what an anonymous GitHub account, [constantterm](https://github.com/constantterm/gln), now claims, along with the Riemann hypothesis and more, in about 18 million lines of Lean, reportedly written with AI help. MIT's Andrew Sutherland is running independent checks. As of 29 December, five of eight had passed and none had failed, but his checks can't confirm that the definitions mean what their names say. Treat it as unverified."
+   ],
+   "key": "Langlands reciprocity matches equations to symmetric functions prime by prime; if this claim holds up, it would be one of the biggest results in mathematics, so wait for the checks.",
+   "source": {
+    "name": "RuntimeWire: GitHub account posts 18 million lines of Lean for a claimed Langlands proof",
+    "url": "https://runtimewire.com/article/github-account-posts-more-than-18-million-lines-of-lean-for-a-claimed-proof-of"
+   },
+   "more": {
+    "name": "Wikipedia: Langlands program",
+    "url": "https://en.wikipedia.org/wiki/Langlands_program"
+   }
+  },
+  {
+   "id": "es-volver-a",
+   "cat": "language",
+   "label": "Spanish",
+   "minutes": 1,
+   "title": "Volver a: the Spanish way to say 'again'",
+   "dek": "One construction for doing things again, or never again, which suits New Year's Eve.",
+   "body": [
+    "To say you do something again, conjugate volver, keep the little word a, and add the infinitive: Vuelvo a intentarlo, I'm trying again. Mañana vuelvo a correr, tomorrow I'll go running again. Leave out the a and the meaning changes: Volvió al gimnasio means she went back to the gym, while Volvió a entrenar means she trained again.",
+    "It works in every tense. Past: Anoche volví a soñar con la playa, last night I dreamt of the beach again. Perfect: No he vuelto a verla, I haven't seen her since. Future plans: El año que viene voy a volver a estudiar alemán.",
+    "Add no, and often nunca, for 'never again', the classic morning-after resolution: No vuelvo a beber tanto, I'm never drinking that much again. Object pronouns go on the end of the infinitive or in front of volver: Vuelve a llamarme or Me vuelve a llamar, he's calling me again. It's often more natural than adding otra vez or de nuevo."
+   ],
+   "key": "Try it: make two resolutions, one with vuelvo a and one with no vuelvo a, before midnight tomorrow.",
+   "source": {
+    "name": "Kwiziq Spanish: Using volver a + infinitive to express repetition",
+    "url": "https://spanish.kwiziq.com/revision/grammar/using-volver-a-infinitive-to-express-repetition-of-an-action"
+   }
+  },
+  {
+   "id": "field-graupel",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Graupel: snow pellets that act like ball bearings",
+   "dek": "Soft, round pellets from showery winter weather can form a slippery weak layer in the snowpack.",
+   "body": [
+    "Graupel forms when snowflakes fall through cloud full of supercooled droplets, which freeze onto them as rime until the flake becomes a soft, round pellet a few millimetres across. It looks like tiny polystyrene beads. Unlike hail, which is hard ice from summer thunderstorms, graupel crumbles when you squeeze it, and it tends to fall in short, showery bursts, often around cold fronts.",
+    "On the ground the pellets roll. They collect in pockets and hollows, often at the foot of steep slopes, and form a porous, poorly bonded layer. Once new snow buries them, that layer can act like ball bearings under a slab and fail. Because it rolled into pockets, the layer is patchy, so one test pit may miss it.",
+    "The good news: a graupel layer usually bonds within a couple of days or less. If you saw graupel showers followed by fresh snow, give steep slopes that time, and read the [avalanche bulletin](https://www.lawinenwarndienst-bayern.de/), which often mentions such layers."
+   ],
+   "key": "If it graupels and then snows, treat steep slopes as suspect for a couple of days and remember the weak layer may hide in pockets.",
+   "source": {
+    "name": "Avalanche Center glossary: Graupel",
+    "url": "https://avalanche-center.org/Education/glossary/graupel.php"
+   },
+   "more": {
+    "name": "Avalanche.org encyclopedia: Weak layer",
+    "url": "https://avalanche.org/avalanche-encyclopedia/snowpack/weak-layer"
+   }
+  },
+  {
+   "id": "field-winter-buds",
+   "cat": "field",
+   "label": "Outdoors",
+   "minutes": 1,
+   "title": "Name bare trees by their buds",
+   "dek": "No leaves? Look at how the buds sit and what colour they are.",
+   "image": {
+    "src": "feed/img/2026-12-30/winter-buds.svg",
+    "kind": "diagram",
+    "alt": "Two twigs compared. Left, ash: buds sit in opposite pairs and the tip bud is black. Right, beech: buds alternate in a zig-zag and are long, thin and cigar-shaped.",
+    "width": 640,
+    "height": 360,
+    "caption": "First question for any bare twig: do the buds come in pairs or one at a time?"
+   },
+   "body": [
+    "In winter every twig already holds next spring's leaves, packed in buds. The first thing to check is the arrangement. Opposite means buds sit in pairs facing each other; alternate means they come one at a time, offset along the twig. Few common trees are opposite, mainly ash, maples and horse chestnut, so that one look narrows things a lot.",
+    "Among the opposite ones, [ash](https://www.nabu.de/natur-und-artenwissen/pflanzen/pflanzenwissen/im-winter-knospen-von-gehoelzen-erkennen) is easy: its buds are black. Sycamore maple has yellowish to olive-green buds, Norway maple reddish ones, and horse chestnut big sticky buds coated in resin.",
+    "Among the alternate ones, beech has long, thin, pointed, reddish-brown buds set in two rows, and smooth grey bark. Hornbeam looks similar but its buds are shorter and stubbier, and its trunk looks fluted, as if muscles ran under the bark. Oak clusters several buds at the tip of the twig."
+   ],
+   "key": "Try it: on your next walk, sort five bare trees into opposite or alternate, then look for one black-budded ash.",
+   "source": {
+    "name": "Waldwissen.net: Recognising broadleaved trees in winter",
+    "url": "https://www.waldwissen.net/de/lebensraum-wald/baeume-und-waldpflanzen/laubbaeume/laubbaeume-im-winter-erkennen"
+   },
+   "more": {
+    "name": "NABU: Recognising buds of trees and shrubs in winter",
+    "url": "https://www.nabu.de/natur-und-artenwissen/pflanzen/pflanzenwissen/im-winter-knospen-von-gehoelzen-erkennen"
+   }
+  },
+  {
+   "id": "camp-thermos-preheat",
+   "cat": "field",
+   "label": "Camping",
+   "minutes": 1,
+   "title": "Preheat your flask and your tea stays hot for hours",
+   "dek": "Five minutes with boiling water keeps the steel wall from stealing your drink's heat.",
+   "body": [
+    "A vacuum flask stops heat leaving by conduction and convection, but its inner steel wall still has to warm up. Pour hot tea into a cold flask and the first thing it does is heat the steel, losing several degrees at once. So fill it about three-quarters with boiling water, put the lid on loosely and wait about five minutes. [Thermos says](https://thermos.com/blogs/news/how-to-keep-food-hot-in-a-thermos%C2%AE-food-jar-including-the-preheat-trick-that-makes-all-the-difference) a quick 30-second rinse isn't enough.",
+    "Then tip that water out and fill straight away, right up to just below the stopper: air cools faster than liquid, and the stopper is the flask's weakest spot. Keep it closed; every opening swaps hot air for cold. For food jars, heat food to above 74 degrees before packing.",
+    "Thermos's own figures say skipping the preheat or filling only partly can cut hot time by 30 to 50 percent. On a winter hike, that's the difference between hot and lukewarm at the summit. Works for cold drinks too: pre-chill with ice water."
+   ],
+   "key": "Try it: before tomorrow's walk, preheat the flask for five minutes, fill it to the top and don't open it until you stop.",
+   "source": {
+    "name": "Thermos: How to keep food hot, including the preheat trick",
+    "url": "https://thermos.com/blogs/news/how-to-keep-food-hot-in-a-thermos%C2%AE-food-jar-including-the-preheat-trick-that-makes-all-the-difference"
+   }
+  },
+  {
+   "id": "useful-peace-love",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1.5,
+   "title": "Twisted an ankle on the ice? Think PEACE, then LOVE",
+   "dek": "The newer first-aid acronym for sprains goes beyond rest and ice.",
+   "body": [
+    "Icy pavements mean sprained ankles. The old advice was RICE: rest, ice, compression, elevation. In 2020, physiotherapists Blaise Dubois and Jean-François Esculier argued in the British Journal of Sports Medicine that it only covers the first moments, and proposed [PEACE and LOVE](https://blogs.bmj.com/bjsm/2019/04/26/soft-tissue-injuries-simply-need-peace-love/).",
+    {
+     "image": {
+      "src": "feed/img/2026-12-30/peace-love.svg",
+      "kind": "diagram",
+      "alt": "Two boxes. PEACE, for the first one to three days: Protect, Elevate, Avoid anti-inflammatories, Compress, Educate. LOVE, after that: Load, Optimism, Vascularise with pain-free cardio, Exercise for balance, strength and range of motion.",
+      "width": 640,
+      "height": 320,
+      "caption": "Immediate care first, then gradual loading as pain allows."
+     }
+    },
+    "For the first one to three days: protect the joint by limiting painful movement, keep it raised, compress it with an elastic bandage, and learn what recovery looks like. The A is the surprise: avoid anti-inflammatory painkillers early on, because inflammation is part of healing; the authors also see little evidence that ice speeds healing. Then comes LOVE: load it gradually as pain allows, stay optimistic, keep your blood flowing with pain-free cardio, and rebuild balance and strength.",
+    "Get it checked if you can't take four steps, the bone itself is tender, or the foot is numb or misshapen. For a serious injury call 112, and a first-aid course with the Red Cross covers all this hands-on."
+   ],
+   "key": "For a sprain: protect, elevate and compress for a few days, go easy on anti-inflammatories, then start moving it as pain allows.",
+   "source": {
+    "name": "BJSM blog: Soft tissue injuries simply need PEACE and LOVE",
+    "url": "https://blogs.bmj.com/bjsm/2019/04/26/soft-tissue-injuries-simply-need-peace-love/"
+   },
+   "more": {
+    "name": "Dubois and Esculier, BJSM 2020 (full paper)",
+    "url": "https://bjsm.bmj.com/content/bjsports/54/2/72.full.pdf"
+   }
+  },
+  {
+   "id": "useful-frozen-pipes",
+   "cat": "useful",
+   "label": "Useful human",
+   "minutes": 1,
+   "title": "Frozen pipe: thaw it gently, and know where the stopcock is",
+   "dek": "A hair dryer is fine, a flame is not, and a burst pipe starts with one valve.",
+   "body": [
+    "Water expands by about a tenth as it freezes, which is why a frozen pipe can split. Prevention is cheap: insulate pipes in unheated rooms with at least two centimetres of lagging, don't let a flat drop below about 16 degrees even when you're away, and shut and drain outdoor taps, closing their indoor valve first.",
+    "If a tap gives no water in a cold snap, turn off the water first, in case the pipe has already cracked, and have a bucket ready. Open the tap, then warm the pipe slowly with a hair dryer or hot cloths, working from the tap back towards the frozen part so meltwater can escape. [Never use a flame](https://www.energie-fachberater.de/ratgeber/winter/frostschaeden-eingefrorene-wasserleitungen-vorsichtig-auftauen.php): it can start a fire and wreck joints. If that fails, call a plumber.",
+    "If it bursts: close the main stopcock, the Hauptwasserhahn, at once. Switch off power to wet areas and never touch wet sockets. Move valuables, take photos and tell your insurer promptly. Building insurance covers the pipes and walls; household contents insurance covers your things."
+   ],
+   "key": "Try it: find your main stopcock today and check it turns, so you're not looking for it with water on the floor.",
+   "source": {
+    "name": "ADAC: Burst water pipe, what to do and which insurance pays",
+    "url": "https://www.adac.de/rund-ums-haus/wohnen/haushalt/wasserrohrbruch/"
+   },
+   "more": {
+    "name": "Energie-Fachberater: Thawing frozen water pipes carefully",
+    "url": "https://www.energie-fachberater.de/ratgeber/winter/frostschaeden-eingefrorene-wasserleitungen-vorsichtig-auftauen.php"
+   }
+  },
+  {
+   "id": "law-zuzahlung-2027",
+   "cat": "concept",
+   "label": "German law",
+   "minutes": 1,
+   "title": "Prescriptions cost more from 1 January",
+   "dek": "Statutory health insurance co-payments go up: up to 15 euros per medicine.",
+   "body": [
+    "From 1 January, the co-payment for a prescription medicine under statutory health insurance rises to 10 percent of the price, with a minimum of 7.50 euros and a maximum of 15 euros, up from 5 and 10 euros. You never pay more than the medicine costs. A hospital stay goes from 10 to 15 euros a day, still for at most 28 days a year, and therapies such as physiotherapy cost 10 percent plus 15 euros per prescription.",
+    "It comes from a law to stabilise health insurance contributions, which amends section 61 of the Social Code, Book Five. The same law stops statutory insurers paying for homeopathy. Co-payments are charged when the pharmacy hands over the medicine, so a prescription you already hold and fill tomorrow still costs the old amount.",
+    "There's a cap. Under section 62, nobody pays more than 2 percent of their gross household income a year in co-payments, or 1 percent if chronically ill. Keep the receipts, and once you reach the limit your insurer can exempt you for the rest of the year."
+   ],
+   "key": "Try it: start a folder for 2027 pharmacy receipts now, so you can claim the exemption if you hit the 2 percent cap.",
+   "source": {
+    "name": "inFranken: What changes in 2027 for consumers",
+    "url": "https://www.infranken.de/ratgeber/verbraucher/neue-gesetze-fristen-preise-das-aendert-sich-2027-fuer-verbraucher-art-6420327"
+   },
+   "more": {
+    "name": "Verbraucherzentrale NRW: New year, new laws, what changes in 2027",
+    "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+   }
+  },
+  {
+   "id": "munich-early-january",
+   "cat": "concept",
+   "label": "Munich",
+   "minutes": 1,
+   "title": "Munich's first week: Fasching keys and fire punch",
+   "dek": "Before the city goes quiet, a few things worth catching up to Epiphany.",
+   "body": [
+    "On 5 January, Munich's carnival prince and princess, Tobias the First and Julia the Second, receive the city key at Marienplatz, which the city calls the official start of [Fasching](https://www.muenchen.de/fasching). The big balls follow from mid-January, and the parade of the Damische Ritter winds through the old town on 31 January.",
+    "Until 6 January, the [Münchner Feuerzangenbowle](https://www.muenchner-feuerzangenbowle.de/) still fills the inner courtyard of the Isartor with flaming rum-soaked sugar loaves over mulled wine. Circus Krone's winter programme has been running since Christmas and continues into April.",
+    "If you'd rather sit down: The Nutcracker plays the Prinzregententheater from 7 to 10 January, and Holiday on Ice comes to the Olympiahalle in the same week. The city's and the tourist board's listings give slightly different dates, so check before you buy."
+   ],
+   "key": "Try it: pick one, the key handover on 5 January or a last Feuerzangenbowle before the 6th, and put it in your calendar now.",
+   "source": {
+    "name": "muenchen.de: Event highlights 2027",
+    "url": "https://www.muenchen.de/veranstaltungen/top-events-highlights-2027-muenchen"
+   },
+   "more": {
+    "name": "Munich tourist board: January event calendar",
+    "url": "https://www.munich.travel/artikel/veranstaltungskalender/januar-muenchen"
+   }
+  },
+  {
+   "id": "skin-noncomedogenic",
+   "cat": "concept",
+   "label": "Skin care",
+   "minutes": 1,
+   "title": "Non-comedogenic: a useful filter, not a guarantee",
+   "dek": "What the label on your sunscreen or moisturiser does and doesn't promise.",
+   "body": [
+    "Comedones are clogged pores, the start of blackheads and whiteheads. The [American Academy of Dermatology](https://www.aad.org/public/diseases/acne/skin-care/habits-stop) advises people with acne to use makeup, sunscreen, skin and hair products labelled non-comedogenic or 'won't clog pores', because these don't cause breakouts in most people. Most, not all.",
+    "There's no single official test behind the word, and skin varies, so a product can carry the label and still clog your pores. Two habits matter as much as the label. Even non-comedogenic makeup can cause acne if you sleep in it. And oil from hair or hair products can cause breakouts along the forehead and hairline.",
+    "In winter, when you may switch to a richer cream, change one product at a time. Use it for a couple of weeks and watch the areas you usually break out in; if new bumps appear, you know which product to drop."
+   ],
+   "key": "Pick non-comedogenic products, introduce them one at a time, and always take makeup off before bed.",
+   "source": {
+    "name": "AAD: Acne, 10 skin care habits that can worsen acne",
+    "url": "https://www.aad.org/public/diseases/acne/skin-care/habits-stop"
+   },
+   "more": {
+    "name": "AAD: Acne, tips for managing",
+    "url": "https://www.aad.org/public/diseases/acne/skin-care/tips"
+   }
+  },
+  {
+   "id": "net-liver-directed",
+   "cat": "concept",
+   "label": "NET basics",
+   "minutes": 1,
+   "title": "Treating NET in the liver without major surgery",
+   "dek": "Embolisation and ablation attack liver metastases through a blood vessel or a needle.",
+   "body": [
+    "The liver is the most common place for pancreatic neuroendocrine tumours to spread. When surgery can't remove everything, doctors often use liver-directed therapy. It works because of plumbing: liver tumours get most of their blood from the hepatic artery, while healthy liver relies mainly on the portal vein. So blocking the artery's branches starves tumours and largely spares the rest of the liver.",
+    "Through a thin catheter from the groin, an interventional radiologist can inject particles alone, called bland embolisation, or with chemotherapy such as doxorubicin, called chemoembolisation. A third option, radioembolisation, delivers tiny radioactive yttrium-90 beads. Small tumours can instead be destroyed by heat from a needle, called [radiofrequency ablation](https://cancer.ca/en/cancer-information/cancer-types/neuroendocrine/treatment/liver-directed-therapy).",
+    "The aims are to control hormone symptoms, slow growth or shrink tumours before surgery. Expect pain, fever, nausea and tiredness for some days afterwards. People with hormone-producing tumours are often given a somatostatin analogue around the procedure. Which option fits is a tumour-board decision."
+   ],
+   "key": "Liver-directed therapy exploits the liver's double blood supply to hit tumours while sparing most healthy tissue.",
+   "source": {
+    "name": "Canadian Cancer Society: Liver-directed therapy for neuroendocrine cancer",
+    "url": "https://cancer.ca/en/cancer-information/cancer-types/neuroendocrine/treatment/liver-directed-therapy"
+   }
+  },
+  {
+   "id": "quiz",
+   "cat": "quiz",
+   "label": "Recall",
+   "minutes": 1,
+   "title": "Five quick questions",
+   "dek": "Check what stuck from today's stops.",
+   "quiz": [
+    {
+     "q": "In the 2024 attack on language-model APIs, what reveals a model's hidden width?",
+     "options": [
+      "The length of its answers",
+      "A cliff in the singular values of many collected outputs",
+      "The time each answer takes",
+      "The number of tokens in its vocabulary"
+     ],
+     "a": 1,
+     "why": "All outputs lie in a d-dimensional slice, so the singular values drop sharply after d."
+    },
+    {
+     "q": "What does 'Vuelvo a intentarlo' mean?",
+     "options": [
+      "I'm going back to try it",
+      "I'm trying it again",
+      "I never try it",
+      "I tried it yesterday"
+     ],
+     "a": 1,
+     "why": "Volver a plus an infinitive means doing something again."
+    },
+    {
+     "q": "Which tree has black buds in opposite pairs?",
+     "options": [
+      "Beech",
+      "Hornbeam",
+      "Ash",
+      "Oak"
+     ],
+     "a": 2,
+     "why": "Ash buds are black and sit in pairs; beech and hornbeam buds alternate."
+    },
+    {
+     "q": "In PEACE and LOVE, what does the A in PEACE stand for?",
+     "options": [
+      "Apply ice",
+      "Avoid anti-inflammatories",
+      "Activate early",
+      "Assess the bone"
+     ],
+     "a": 1,
+     "why": "The authors argue early anti-inflammatories may hinder tissue repair."
+    },
+    {
+     "q": "What's the first step when a water pipe bursts?",
+     "options": [
+      "Call the insurer",
+      "Thaw it with a hair dryer",
+      "Close the main stopcock",
+      "Open all taps"
+     ],
+     "a": 2,
+     "why": "Shutting the Hauptwasserhahn stops the flood; then power, plumber and insurer."
+    }
+   ]
+  }
+ ]
+}

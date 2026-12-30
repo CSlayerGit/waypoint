@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Overpass, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <text x="160" y="34" text-anchor="middle" font-size="19" font-weight="800" fill="#13242e">Opposite buds</text>
+  <text x="160" y="56" text-anchor="middle" font-size="14" fill="#4a5960">in pairs, facing each other</text>
+  <text x="480" y="34" text-anchor="middle" font-size="19" font-weight="800" fill="#13242e">Alternate buds</text>
+  <text x="480" y="56" text-anchor="middle" font-size="14" fill="#4a5960">one at a time, zig-zagging</text>
+  <line x1="320" y1="20" x2="320" y2="340" stroke="#dedfd2" stroke-width="2"/>
+  <!-- opposite twig: ash -->
+  <line x1="160" y1="272" x2="160" y2="92" stroke="#a8551b" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="160" cy="84" rx="11" ry="15" fill="#13242e"/>
+  <ellipse cx="143" cy="104" rx="6" ry="7" fill="#13242e"/>
+  <ellipse cx="177" cy="104" rx="6" ry="7" fill="#13242e"/>
+  <ellipse cx="146" cy="175" rx="7" ry="9" fill="#13242e" transform="rotate(-35 146 175)"/>
+  <ellipse cx="174" cy="175" rx="7" ry="9" fill="#13242e" transform="rotate(35 174 175)"/>
+  <ellipse cx="146" cy="250" rx="7" ry="9" fill="#13242e" transform="rotate(-35 146 250)"/>
+  <ellipse cx="174" cy="250" rx="7" ry="9" fill="#13242e" transform="rotate(35 174 250)"/>
+  <text x="200" y="88" font-size="14" fill="#13242e">black, velvety</text>
+  <text x="200" y="106" font-size="14" fill="#13242e">tip bud</text>
+  <text x="40" y="300" font-size="15" font-weight="700" fill="#c8106f">Ash (Esche)</text>
+  <text x="40" y="320" font-size="13" fill="#4a5960">Maples too: green or</text>
+  <text x="40" y="337" font-size="13" fill="#4a5960">reddish buds, also in pairs</text>
+  <!-- alternate twig: beech -->
+  <polyline points="480,272 474,232 486,192 474,152 480,122" fill="none" stroke="#a8551b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M480 122 L474 104 L480 76 L486 104 Z" fill="#a8551b"/>
+  <path d="M474 234 L452 224 L430 210 L454 216 Z" fill="#a8551b"/>
+  <path d="M486 194 L508 184 L530 170 L506 176 Z" fill="#a8551b"/>
+  <path d="M474 154 L452 144 L430 130 L454 136 Z" fill="#a8551b"/>
+  <text x="500" y="96" font-size="14" fill="#13242e">long, thin,</text>
+  <text x="500" y="114" font-size="14" fill="#13242e">cigar-shaped</text>
+  <text x="372" y="300" font-size="15" font-weight="700" fill="#3a6a2c">Beech (Rotbuche)</text>
+  <text x="372" y="320" font-size="13" fill="#4a5960">Hornbeam: same zig-zag,</text>
+  <text x="372" y="337" font-size="13" fill="#4a5960">but shorter, stubbier buds</text>
+</svg>

@@ -6826,6 +6826,371 @@
     "s": 0.108,
     "by": "manual"
    }
+  ],
+  "2026-12-30|camp-thermos-preheat": [
+   {
+    "d": "2026-12-14",
+    "id": "camp-hot-bottle",
+    "t": "A hot water bottle is the best winter-bag upgrade",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.224,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-10",
+    "id": "camp-water",
+    "t": "Keep your water liquid on a winter overnight",
+    "l": "Camping",
+    "c": "field",
+    "s": 0.215,
+    "by": "auto"
+   }
+  ],
+  "2026-12-30|concept-langlands": [
+   {
+    "d": "2026-12-15",
+    "id": "concept-riemann",
+    "t": "The Riemann hypothesis, in one picture",
+    "l": "Concept",
+    "c": "concept",
+    "s": 0.249,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-21",
+    "id": "news-bsd",
+    "t": "OpenAI claims a proof of a million-dollar maths problem",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.246,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "news-erh-proof",
+    "t": "OpenAI claims a machine-checked proof of the ERH",
+    "l": "AI × maths",
+    "c": "news",
+    "s": 0.23,
+    "by": "auto"
+   }
+  ],
+  "2026-12-30|es-volver-a": [
+   {
+    "d": "2026-12-25",
+    "id": "es-acabar-de",
+    "t": "¡Acabo de abrir mi regalo! Saying you've just done it",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.173,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-28",
+    "id": "es-propositos",
+    "t": "Voy a, haré, me propongo: resolutions in Spanish",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.281,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-29",
+    "id": "es-hace",
+    "t": "Hace un año: counting time with hacer",
+    "l": "Spanish",
+    "c": "language",
+    "s": 0.184,
+    "by": "auto"
+   }
+  ],
+  "2026-12-30|field-graupel": [
+   {
+    "d": "2026-12-27",
+    "id": "field-whumpf",
+    "t": "Whumpf, cracks, fresh slides: the snow is warning you",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.29,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-26",
+    "id": "field-sun-after-snow",
+    "t": "Sun after a metre of snow: the Alps stay dangerous",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.23,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "field-avalanche",
+    "t": "Read the avalanche bulletin before a winter hike",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.215,
+    "by": "auto"
+   }
+  ],
+  "2026-12-30|field-winter-buds": [
+   {
+    "d": "2026-12-28",
+    "id": "field-marcescence",
+    "t": "Why some beeches keep their brown leaves all winter",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.3,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-13",
+    "id": "field-conifers",
+    "t": "Spruce, fir or yew? Tell them apart by touch",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.211,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-25",
+    "id": "field-mistletoe",
+    "t": "Mistletoe: the evergreen balls in bare winter trees",
+    "l": "Outdoors",
+    "c": "field",
+    "s": 0.192,
+    "by": "auto"
+   }
+  ],
+  "2026-12-30|law-zuzahlung-2027": [
+   {
+    "d": "2026-12-13",
+    "id": "money-zusatzbeitrag",
+    "t": "Health fund dearer in January? Decide by 31 January",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.162,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-28",
+    "id": "money-bbg-2027",
+    "t": "Earn well? Your January payslip will shrink a little",
+    "l": "Money",
+    "c": "useful",
+    "s": 0.333,
+    "by": "auto"
+   }
+  ],
+  "2026-12-30|munich-early-january": [
+   {
+    "d": "2026-12-16",
+    "id": "munich-between-years",
+    "t": "Between the years in Munich: what's on after Christmas",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.291,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "munich-dec",
+    "t": "Munich this December: markets, Krampus and Tollwood",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.189,
+    "by": "auto"
+   },
+   {
+    "d": "2026-11-38",
+    "id": "x-munich-skate",
+    "t": "Ice skating in Munich: two rinks to try",
+    "l": "Munich",
+    "c": "concept",
+    "s": 0.188,
+    "by": "auto"
+   }
+  ],
+  "2026-12-30|net-liver-directed": [
+   {
+    "d": "2026-12-27",
+    "id": "net-enets-centre",
+    "t": "Rare tumour, specialist team: ENETS centres",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.214,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-26",
+    "id": "net-sunitinib",
+    "t": "Sunitinib: the pill that blocks a tumour's blood supply",
+    "l": "NET basics",
+    "c": "concept",
+    "s": 0.285,
+    "by": "auto"
+   }
+  ],
+  "2026-12-30|news-gemini-code-theft": [
+   {
+    "d": "2026-12-29",
+    "id": "news-crypto-guard",
+    "t": "Gemini will now refuse to help break encryption",
+    "l": "AI news",
+    "c": "news",
+    "s": 0.226,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-08",
+    "id": "news-pipedream",
+    "t": "Pipedream breach: attackers walked off with API keys",
+    "l": "Tech news",
+    "c": "news",
+    "s": 0.213,
+    "by": "auto"
+   }
+  ],
+  "2026-12-30|oss-nvidia-warp": [
+   {
+    "d": "2026-12-09",
+    "id": "robot-amd-robotec",
+    "t": "AMD buys Robotec.ai to test robots in simulation",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.107,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "concept-sim2real",
+    "t": "Sim-to-real: why robots train in a messy fake world",
+    "l": "Concept",
+    "c": "concept",
+    "s": 0.065,
+    "by": "manual"
+   }
+  ],
+  "2026-12-30|robot-agibot-nora": [
+   {
+    "d": "2026-12-28",
+    "id": "robot-china-shakeout",
+    "t": "China's humanoid boom meets its first shakeout",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.199,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-26",
+    "id": "robot-knr-giant",
+    "t": "A 2.9-metre, two-tonne humanoid for heavy industry",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.188,
+    "by": "auto"
+   }
+  ],
+  "2026-12-30|robot-robbyant-series-a": [
+   {
+    "d": "2026-12-28",
+    "id": "robot-china-shakeout",
+    "t": "China's humanoid boom meets its first shakeout",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.185,
+    "by": "manual"
+   },
+   {
+    "d": "2026-12-29",
+    "id": "robot-dm1-flash",
+    "t": "DM1-Flash: an open robot brain that runs on one GPU",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.229,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-11",
+    "id": "robot-world-mechanics",
+    "t": "World Mechanics raises $30M to look inside robot AI",
+    "l": "Robotics",
+    "c": "robotics",
+    "s": 0.221,
+    "by": "auto"
+   }
+  ],
+  "2026-12-30|skin-noncomedogenic": [
+   {
+    "d": "2026-11-38",
+    "id": "x-skin-winter",
+    "t": "Acne in winter: keep treating, keep the skin calm",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.391,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-21",
+    "id": "skin-snow-spf",
+    "t": "Acne cream and a ski trip: pack sunscreen",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.298,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-19",
+    "id": "skin-malassezia",
+    "t": "Itchy, identical bumps? It may not be acne",
+    "l": "Skin care",
+    "c": "concept",
+    "s": 0.269,
+    "by": "auto"
+   }
+  ],
+  "2026-12-30|theory-model-stealing": [
+   {
+    "d": "2026-12-16",
+    "id": "theory-refusal-direction",
+    "t": "Why refusal can be cut out: it lives on one direction",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.203,
+    "by": "auto"
+   },
+   {
+    "d": "2026-12-28",
+    "id": "theory-poisonless",
+    "t": "Backdoors without bad data: poisonless poisoning",
+    "l": "Theoretical AI",
+    "c": "theory",
+    "s": 0.182,
+    "by": "auto"
+   }
+  ],
+  "2026-12-30|useful-frozen-pipes": [
+   {
+    "d": "2026-12-20",
+    "id": "useful-radiator",
+    "t": "Gurgling radiator? Let the air out in five minutes",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.217,
+    "by": "auto"
+   }
+  ],
+  "2026-12-30|useful-peace-love": [
+   {
+    "d": "2026-12-26",
+    "id": "useful-head-injury",
+    "t": "Slipped on the ice and hit your head? Know the red flags",
+    "l": "Useful human",
+    "c": "useful",
+    "s": 0.187,
+    "by": "auto"
+   }
   ]
  },
  "rejected": [
@@ -7239,7 +7604,24 @@
   "2026-12-29|theory-sparse-parity > 2026-12-21|theory-superposition",
   "2026-12-29|useful-jump-start > 2026-12-22|useful-recovery",
   "2026-12-29|useful-jump-start > 2026-12-26|useful-head-injury",
-  "2026-12-29|useful-jump-start > 2026-12-28|useful-alcohol-poisoning"
+  "2026-12-29|useful-jump-start > 2026-12-28|useful-alcohol-poisoning",
+  "2026-12-30|camp-thermos-preheat > 2026-12-09|camp-canister",
+  "2026-12-30|es-volver-a > 2026-12-22|es-futuro-probabilidad",
+  "2026-12-30|law-zuzahlung-2027 > 2026-12-10|law-tyres",
+  "2026-12-30|law-zuzahlung-2027 > 2026-12-28|law-nebenkosten-deadline",
+  "2026-12-30|net-liver-directed > 2026-12-24|net-vipoma",
+  "2026-12-30|net-liver-directed > 2026-12-25|net-somatostatinoma",
+  "2026-12-30|news-gemini-code-theft > 2026-12-14|news-game-decoys",
+  "2026-12-30|oss-nvidia-warp > 2026-11-38|x-oss-magnitude",
+  "2026-12-30|oss-nvidia-warp > 2026-12-15|oss-nvdriver",
+  "2026-12-30|oss-nvidia-warp > 2026-12-29|oss-funes",
+  "2026-12-30|robot-agibot-nora > 2026-12-14|robot-allex-02",
+  "2026-12-30|robot-robbyant-series-a > 2026-12-16|robot-lg-ul3115",
+  "2026-12-30|theory-model-stealing > 2026-12-23|theory-specdec",
+  "2026-12-30|useful-frozen-pipes > 2026-12-13|useful-frostbite",
+  "2026-12-30|useful-frozen-pipes > 2026-12-21|useful-goose",
+  "2026-12-30|useful-peace-love > 2026-11-38|x-useful-burns",
+  "2026-12-30|useful-peace-love > 2026-12-28|useful-alcohol-poisoning"
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }
